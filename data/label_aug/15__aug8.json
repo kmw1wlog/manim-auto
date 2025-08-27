@@ -1,0 +1,138 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "description": "Introduction to the Pythagorean theorem and examples of Pythagorean triples.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Present the Pythagorean theorem using a right triangle diagram labeled with sides a, b, and hypotenuse c.",
+          "id": "S1-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Pythagorean triples are sets of three positive integers a, b, and c that satisfy the equation a² + b² = c². For example, the pairs 3-4-5 and 5-12-13 are classic triples, where 5 and 13 are the hypotenuses in their respective right triangles.",
+          "id": "S1-2",
+          "narration": ""
+        }
+      ],
+      "id": "S1",
+      "goal": ""
+    },
+    {
+      "scene_id": 2,
+      "description": "Fermat's Last Theorem and the uniqueness of Pythagorean triples.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Fermat's Last Theorem states that there are no three positive integers a, b, and c that can satisfy the equation \\(a^n + b^n = c^n\\) for any integer value of \\(n\\) greater than 2, highlighting the limitations of integer solutions in higher powers.",
+          "id": "S2-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explore how Pythagorean triples relate to integer solutions.",
+          "id": "S2-2",
+          "narration": ""
+        }
+      ],
+      "id": "S2",
+      "goal": ""
+    },
+    {
+      "scene_id": 3,
+      "description": "Finding lattice points and their connection to Pythagorean triples.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Display a grid of lattice points, highlighting (3,4) and (12,5).",
+          "id": "S3-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Describe how these points connect to distances from the origin.",
+          "id": "S3-2",
+          "narration": ""
+        }
+      ],
+      "id": "S3",
+      "goal": ""
+    },
+    {
+      "scene_id": 4,
+      "description": "Using complex numbers to generate Pythagorean triples.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explore complex numbers and their squares, illustrating their connection to Pythagorean triples.",
+          "id": "S4-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Describe how to square complex numbers to create new triples.",
+          "id": "S4-2",
+          "narration": ""
+        }
+      ],
+      "id": "S4",
+      "goal": ""
+    },
+    {
+      "scene_id": 5,
+      "description": "Visualizing the generation of Pythagorean triples on the complex plane.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the transformation of points on the complex plane as they are squared.",
+          "id": "S5-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explore the patterns found in the generated Pythagorean triples.",
+          "id": "S5-2",
+          "narration": ""
+        }
+      ],
+      "id": "S5",
+      "goal": ""
+    },
+    {
+      "scene_id": 6,
+      "description": "Conclusion and the completeness of the method.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "The method effectively includes all Pythagorean triples by systematically generating them through specific formulas or techniques.",
+          "id": "S6-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Display the unit circle and its rational points, linking them to the Pythagorean theorem.",
+          "id": "S6-2",
+          "narration": ""
+        }
+      ],
+      "id": "S6",
+      "goal": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

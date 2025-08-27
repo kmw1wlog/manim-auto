@@ -1,0 +1,116 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "description": "Introduction to Towers of Hanoi",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Present the Towers of Hanoi puzzle featuring three pegs with disks neatly arranged on one peg.",
+          "id": "S1-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "You can only move one disk at a time, and you can't place a larger disk on top of a smaller one.",
+          "id": "S1-2",
+          "narration": ""
+        }
+      ],
+      "id": "S1",
+      "goal": ""
+    },
+    {
+      "scene_id": 2,
+      "description": "Explaining Binary Counting",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Imagine counting in base 10 and watch as we move from 9 to 10.",
+          "id": "S2-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the transition to binary counting, highlighting the rollovers from 1 to 10 in binary.",
+          "id": "S2-2",
+          "narration": ""
+        }
+      ],
+      "id": "S2",
+      "goal": ""
+    },
+    {
+      "scene_id": 3,
+      "description": "Connecting Binary Counting to Towers of Hanoi",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Demonstrate the rhythm of binary counting and its relation to the movement of disks in the Towers of Hanoi.",
+          "id": "S3-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the disk movements as binary numbers are counted, focusing on disks 0, 1, and 2.",
+          "id": "S3-2",
+          "narration": ""
+        }
+      ],
+      "id": "S3",
+      "goal": ""
+    },
+    {
+      "scene_id": 4,
+      "description": "Recursive Perspective on the Puzzle",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show how the problem is recursive by demonstrating that each disk needs the disks above it to be moved first.",
+          "id": "S4-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Imagine the recursive process of moving disks, focusing on the approach of 'everyone above me, step aside.",
+          "id": "S4-2",
+          "narration": ""
+        }
+      ],
+      "id": "S4",
+      "goal": ""
+    },
+    {
+      "scene_id": 5,
+      "description": "Conclusion and Teaser for Next Video",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Binary counting provides a systematic way to represent the moves in the Towers of Hanoi puzzle, where each binary digit corresponds to a specific disk movement, illustrating the optimal solution strategy.",
+          "id": "S5-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Get ready for our next video where we'll dive into Sierpinski's triangle and explore how it connects to the concepts we've discussed!",
+          "id": "S5-2",
+          "narration": ""
+        }
+      ],
+      "id": "S5",
+      "goal": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

@@ -1,0 +1,131 @@
+{
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "Introduction to fake proofs in mathematics.",
+      "shots": [
+        {
+          "id": "1.1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Today I'd like to share with you three fake proofs in increasing order of subtlety.",
+          "narration": ""
+        },
+        {
+          "id": "1.2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "The first proof is for a formula for the surface area of a sphere.",
+          "narration": ""
+        },
+        {
+          "id": "1.3",
+          "manim_preset": "BULLET_POINTS",
+          "content": "We start by subdividing the sphere into vertical slices.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S2",
+      "goal": "Visualizing the first fake proof.",
+      "shots": [
+        {
+          "id": "2.1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Unravel the wedge slices from the northern and southern hemispheres.",
+          "narration": ""
+        },
+        {
+          "id": "2.2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "The base of the shape is 2 pi times the radius, and the height is pi halves times R.",
+          "narration": ""
+        },
+        {
+          "id": "2.3",
+          "manim_preset": "BULLET_POINTS",
+          "content": "This leads to the incorrect conclusion that the surface area is pi squared times R squared.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S3",
+      "goal": "Exploring the second fake proof about pi.",
+      "shots": [
+        {
+          "id": "3.1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Start with a circle of radius 1 and draw a square tangent to it.",
+          "narration": ""
+        },
+        {
+          "id": "3.2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "The perimeter of the square is 8, and we approximate the circle with a sequence of curves.",
+          "narration": ""
+        },
+        {
+          "id": "3.3",
+          "manim_preset": "BULLET_POINTS",
+          "content": "The limit of these curves approaches the circle, but the argument is flawed.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S4",
+      "goal": "Presenting the isosceles triangle proof.",
+      "shots": [
+        {
+          "id": "4.1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Take a triangle with vertices A, B, and C, and draw the perpendicular bisector of BC.",
+          "narration": ""
+        },
+        {
+          "id": "4.2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Draw the angle bisector at A and claim that AB equals AC.",
+          "narration": ""
+        },
+        {
+          "id": "4.3",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Identify the subtle flaw in the proof regarding the position of point E.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S5",
+      "goal": "Conclusion and lessons learned.",
+      "shots": [
+        {
+          "id": "5.1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Visual intuition is helpful, but critical thinking is essential in mathematics.",
+          "narration": ""
+        },
+        {
+          "id": "5.2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Always look out for hidden assumptions and edge cases.",
+          "narration": ""
+        },
+        {
+          "id": "5.3",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Thank you for exploring these fake proofs with me.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

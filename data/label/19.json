@@ -1,0 +1,138 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "description": "Introduction to the pattern observed in prime numbers and polar coordinates.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Introduce the concept of polar coordinates and their significance in visualizing prime numbers.",
+          "id": "S1-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Plot points in polar coordinates where both coordinates are prime numbers.",
+          "id": "S1-2",
+          "narration": ""
+        }
+      ],
+      "id": "S1",
+      "goal": ""
+    },
+    {
+      "scene_id": 2,
+      "description": "Exploring the Archimedean spiral formed by prime numbers.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Demonstrate the Archimedean spiral and highlight the randomness of prime distribution.",
+          "id": "S2-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Zoom out to reveal the galactic spirals and discuss the missing arms.",
+          "id": "S2-2",
+          "narration": ""
+        }
+      ],
+      "id": "S2",
+      "goal": ""
+    },
+    {
+      "scene_id": 3,
+      "description": "Understanding residue classes and their relation to prime numbers.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explain residue classes mod 6 and their significance in the spiral arms.",
+          "id": "S3-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Visualize how counting by 6 radians affects the spiral's appearance.",
+          "id": "S3-2",
+          "narration": ""
+        }
+      ],
+      "id": "S3",
+      "goal": ""
+    },
+    {
+      "scene_id": 4,
+      "description": "Exploring the relationship between primes and residue classes mod 44.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the residue classes mod 44 and their connection to prime distribution.",
+          "id": "S4-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Create a histogram to illustrate the distribution of primes in residue classes.",
+          "id": "S4-2",
+          "narration": ""
+        }
+      ],
+      "id": "S4",
+      "goal": ""
+    },
+    {
+      "scene_id": 5,
+      "description": "Dirichlet's theorem and its implications for prime distribution.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Present Dirichlet's theorem and its significance in number theory.",
+          "id": "S5-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Discuss the role of complex analysis in understanding prime distribution.",
+          "id": "S5-2",
+          "narration": ""
+        }
+      ],
+      "id": "S5",
+      "goal": ""
+    },
+    {
+      "scene_id": 6,
+      "description": "Conclusion and the importance of exploration in mathematics.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Reflect on the journey from a simple question to deep mathematical insights.",
+          "id": "S6-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Encourage viewers to explore mathematics and discover connections on their own.",
+          "id": "S6-2",
+          "narration": ""
+        }
+      ],
+      "id": "S6",
+      "goal": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

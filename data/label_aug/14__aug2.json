@@ -1,0 +1,132 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Let's explore the idea of how incredibly useful mathematics is in understanding the natural sciences.",
+          "id": "S1-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "In Eugene Wigner's paper, he shares a humorous anecdote about a statistician and their friend that illustrates the quirks of probability and statistics.",
+          "id": "S1-2",
+          "narration": ""
+        }
+      ],
+      "id": "S1",
+      "goal": ""
+    },
+    {
+      "scene_id": 2,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Plot the Gaussian distribution and clarify the symbols in the formula.",
+          "id": "S2-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Highlight the chat between the statistician and their friend, focusing on their astonishment about pi.",
+          "id": "S2-2",
+          "narration": ""
+        }
+      ],
+      "id": "S2",
+      "goal": ""
+    },
+    {
+      "scene_id": 3,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the normal distribution formula and emphasize the shaded area beneath the curve.",
+          "id": "S3-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show how the area under the curve connects to the square root of pi.",
+          "id": "S3-2",
+          "narration": ""
+        }
+      ],
+      "id": "S3",
+      "goal": ""
+    },
+    {
+      "scene_id": 4,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Let's explore how integration helps us calculate the area under a bell curve.",
+          "id": "S4-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Finding the volume under a bell-shaped surface involves integrating the surface equation over a specified region. Circular symmetry simplifies this process, allowing us to use polar coordinates to easily compute the volume.",
+          "id": "S4-2",
+          "narration": ""
+        }
+      ],
+      "id": "S4",
+      "goal": ""
+    },
+    {
+      "scene_id": 5,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Demonstrate the integration method to calculate the volume of the bell shape and derive the outcome.",
+          "id": "S5-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "The volume is tied to pi, especially in the context of Gaussian distributions, highlighting how the shape influences probability and data distribution in higher dimensions.",
+          "id": "S5-2",
+          "narration": ""
+        }
+      ],
+      "id": "S5",
+      "goal": ""
+    },
+    {
+      "scene_id": 6,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Meet John Herschel and James Clerk Maxwell, both of whom made significant contributions to the Gaussian distribution.",
+          "id": "S6-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explore how the Herschel-Maxwell derivation relates to the central limit theorem.",
+          "id": "S6-2",
+          "narration": ""
+        }
+      ],
+      "id": "S6",
+      "goal": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

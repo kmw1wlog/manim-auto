@@ -1,0 +1,151 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "description": "Introduction to the beauty of math and the concept of an ellipse.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Math is both beautiful and creative.",
+          "id": "S1-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "An ellipse is a smooth, oval-shaped curve defined by its two focal points.",
+          "id": "S1-2",
+          "narration": ""
+        },
+        {
+          "shot_id": 3,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Display a circle and describe how stretching it can create an ellipse.",
+          "id": "S1-3",
+          "narration": ""
+        }
+      ],
+      "id": "S1",
+      "goal": ""
+    },
+    {
+      "scene_id": 2,
+      "description": "Different definitions of an ellipse.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the thumbtack and string technique.",
+          "id": "S2-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show how slicing a cone creates an ellipse.",
+          "id": "S2-2",
+          "narration": ""
+        },
+        {
+          "shot_id": 3,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Eccentricity measures how much an ellipse deviates from being circular, and it's crucial for defining the shape of the ellipse.",
+          "id": "S2-3",
+          "narration": ""
+        }
+      ],
+      "id": "S2",
+      "goal": ""
+    },
+    {
+      "scene_id": 3,
+      "description": "Connecting the definitions of ellipses.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Display the three definitions next to each other.",
+          "id": "S3-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Let's explore the idea of foci in the thumbtack method!",
+          "id": "S3-2",
+          "narration": ""
+        },
+        {
+          "shot_id": 3,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Establish the proof linking cone slicing to the thumbtack method.",
+          "id": "S3-3",
+          "narration": ""
+        }
+      ],
+      "id": "S3",
+      "goal": ""
+    },
+    {
+      "scene_id": 4,
+      "description": "The proof using Dandelin spheres.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Let's explore Dandelin spheres and their significance in the proof.",
+          "id": "S4-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Display tangent lines from points on the ellipse to the spheres.",
+          "id": "S4-2",
+          "narration": ""
+        },
+        {
+          "shot_id": 3,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show how the total distance remains constant.",
+          "id": "S4-3",
+          "narration": ""
+        }
+      ],
+      "id": "S4",
+      "goal": ""
+    },
+    {
+      "scene_id": 5,
+      "description": "Conclusion and reflection on the proof.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Appreciate the elegance and artistry found in mathematical proofs.",
+          "id": "S5-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Invite viewers to value the relationships within math.",
+          "id": "S5-2",
+          "narration": ""
+        },
+        {
+          "shot_id": 3,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Encourage viewers to dive deeper into ellipses and geometry!",
+          "id": "S5-3",
+          "narration": ""
+        }
+      ],
+      "id": "S5",
+      "goal": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

@@ -1,0 +1,132 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Let's dive into our conversation with Steven Strogatz, a renowned mathematician known for his significant contributions to the field.",
+          "id": "S1-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "The brachistochrone problem involves finding the quickest path between two points under gravity, highlighting its historical importance in the development of calculus and variational principles.",
+          "id": "S1-2",
+          "narration": ""
+        }
+      ],
+      "id": "S1",
+      "goal": ""
+    },
+    {
+      "scene_id": 2,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "A visual depiction of the brachistochrone problem, highlighting points A and B along with the particle's trajectory.",
+          "id": "S2-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the particle's movement down the chute, comparing the straight line to the actual trajectory.",
+          "id": "S2-2",
+          "narration": ""
+        }
+      ],
+      "id": "S2",
+      "goal": ""
+    },
+    {
+      "scene_id": 3,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explore the historical background of the issue, highlighting Galileo's early ideas and Johann Bernoulli's challenge.",
+          "id": "S3-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the competition between Johann and Jacob Bernoulli, highlighting Johann's ambition.",
+          "id": "S3-2",
+          "narration": ""
+        }
+      ],
+      "id": "S3",
+      "goal": ""
+    },
+    {
+      "scene_id": 4,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Fermat's principle of least time states that light travels between two points in the fastest time possible. This principle is applied to the brachistochrone problem, which seeks the curve connecting two points where a particle slides under gravity in the least time.",
+          "id": "S4-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Demonstrate light's behavior using Snell's law and connect it to particle motion.",
+          "id": "S4-2",
+          "narration": ""
+        }
+      ],
+      "id": "S4",
+      "goal": ""
+    },
+    {
+      "scene_id": 5,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Mark Levy offers a geometric perspective on the cycloid, highlighting its role in the brachistochrone problem.",
+          "id": "S5-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Imagine a rolling wheel with a point on its edge, illustrating how it traces out a cycloid path.",
+          "id": "S5-2",
+          "narration": ""
+        }
+      ],
+      "id": "S5",
+      "goal": ""
+    },
+    {
+      "scene_id": 6,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Present the challenge involving the cycloid and the wheel's rotation rate.",
+          "id": "S6-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Invite viewers to discover how the cycloid relates to the brachistochrone problem.",
+          "id": "S6-2",
+          "narration": ""
+        }
+      ],
+      "id": "S6",
+      "goal": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

@@ -1,0 +1,138 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "description": "Introduction to the pattern observed in prime numbers and polar coordinates.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Let's explore polar coordinates and how they help us visualize prime numbers.",
+          "id": "S1-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Plot polar coordinates where both the radius and angle are prime numbers.",
+          "id": "S1-2",
+          "narration": ""
+        }
+      ],
+      "id": "S1",
+      "goal": ""
+    },
+    {
+      "scene_id": 2,
+      "description": "Exploring the Archimedean spiral formed by prime numbers.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the Archimedean spiral and emphasize the randomness in the distribution of primes.",
+          "id": "S2-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Zoom out to showcase the galactic spirals and talk about the absent arms.",
+          "id": "S2-2",
+          "narration": ""
+        }
+      ],
+      "id": "S2",
+      "goal": ""
+    },
+    {
+      "scene_id": 3,
+      "description": "Understanding residue classes and their relation to prime numbers.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Residue classes mod 6 are the distinct remainders you get when dividing integers by 6, which are 0, 1, 2, 3, 4, and 5. These classes help us understand patterns in the spiral arms of galaxies, revealing how stars and other celestial objects are distributed based on their modular relationships.",
+          "id": "S3-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Imagine how counting in 6 radians transforms the look of the spiral.",
+          "id": "S3-2",
+          "narration": ""
+        }
+      ],
+      "id": "S3",
+      "goal": ""
+    },
+    {
+      "scene_id": 4,
+      "description": "Exploring the relationship between primes and residue classes mod 44.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Display the residue classes modulo 44 and how they relate to the distribution of prime numbers.",
+          "id": "S4-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Make a histogram to show the distribution of prime numbers in residue classes.",
+          "id": "S4-2",
+          "narration": ""
+        }
+      ],
+      "id": "S4",
+      "goal": ""
+    },
+    {
+      "scene_id": 5,
+      "description": "Dirichlet's theorem and its implications for prime distribution.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Dirichlet's theorem states that there are infinitely many prime numbers in any arithmetic progression where the first term and the common difference are coprime. Its significance in number theory lies in its demonstration of the distribution of primes beyond the basic set of natural numbers, highlighting the deeper structure of prime numbers.",
+          "id": "S5-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explore how complex analysis aids in comprehending the distribution of primes.",
+          "id": "S5-2",
+          "narration": ""
+        }
+      ],
+      "id": "S5",
+      "goal": ""
+    },
+    {
+      "scene_id": 6,
+      "description": "Conclusion and the importance of exploration in mathematics.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Consider the path from a basic question to profound mathematical discoveries.",
+          "id": "S6-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Invite viewers to dive into mathematics and uncover connections independently.",
+          "id": "S6-2",
+          "narration": ""
+        }
+      ],
+      "id": "S6",
+      "goal": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

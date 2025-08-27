@@ -1,0 +1,120 @@
+{
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "Introduce Moser's Circle Problem",
+      "shots": [
+        {
+          "id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Display a circle with two points connected by a chord, dividing the circle into two regions.",
+          "narration": ""
+        },
+        {
+          "id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Add a third point and show the resulting four regions.",
+          "narration": ""
+        },
+        {
+          "id": 3,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Continue adding points, illustrating the increase in regions up to five points.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S2",
+      "goal": "Explore the Unexpected Result",
+      "shots": [
+        {
+          "id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Add a sixth point and reveal the total regions as one less than a power of two.",
+          "narration": ""
+        },
+        {
+          "id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Discuss the impact of point placement on region count.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S3",
+      "goal": "Count Chords and Intersections",
+      "shots": [
+        {
+          "id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Introduce the concept of counting chords using 'n choose 2'.",
+          "narration": ""
+        },
+        {
+          "id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explain counting intersection points with 'n choose 4'.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S4",
+      "goal": "Apply Euler's Formula",
+      "shots": [
+        {
+          "id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Present Euler's characteristic formula and its application to the circle problem.",
+          "narration": ""
+        },
+        {
+          "id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show how to rearrange Euler's formula to find the number of regions.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S5",
+      "goal": "Connect to Pascal's Triangle",
+      "shots": [
+        {
+          "id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Display Pascal's triangle and relate it to the circle problem.",
+          "narration": ""
+        },
+        {
+          "id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Discuss how the sums in Pascal's triangle relate to powers of two.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S6",
+      "goal": "Conclusion and Insights",
+      "shots": [
+        {
+          "id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Summarize the findings and the cautionary nature of recognizing patterns in mathematics.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

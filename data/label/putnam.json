@@ -1,0 +1,47 @@
+{
+  "title": "Putnam: 구의 중심이 내포될 확률",
+  "language": "ko",
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "대회/문제 훅",
+      "shots": [
+        {"id":"S1-1","narration":"푸트남 대회와 난이도 맥락을 간단히 소개한다.","manim_preset":"TITLE_CARD","notes":"3초 페이드"},
+        {"id":"S1-2","narration":"오늘 문제: 구 위 무작위 네 점으로 만든 사면체가 중심을 포함할 확률은?","manim_preset":"BULLET_POINTS"}
+      ]
+    },
+    {
+      "id": "S2",
+      "goal": "2D 축소",
+      "shots": [
+        {"id":"S2-1","narration":"먼저 원 위 세 점에서 중심 내포 확률을 생각해보자.","manim_preset":"GEOM_DRAW"},
+        {"id":"S2-2","narration":"특정 호에 P3가 있을 때만 중심을 포함한다.","manim_preset":"TRANSFORM"}
+      ]
+    },
+    {
+      "id": "S3",
+      "goal": "평균 아크 비율",
+      "shots": [
+        {"id":"S3-1","narration":"P1,P2의 각도 평균을 이용해 확률이 1/4임을 본다.","manim_preset":"FORMULA_REVEAL"},
+        {"id":"S3-2","narration":"원주 비율 관점으로 1/4 직관을 다시 요약한다.","manim_preset":"BULLET_POINTS"}
+      ]
+    },
+    {
+      "id": "S4",
+      "goal": "3D 일반화",
+      "shots": [
+        {"id":"S4-1","narration":"구의 중심을 지나는 선과 면으로 구를 분할한다.","manim_preset":"GEOM_DRAW"},
+        {"id":"S4-2","narration":"세 선의 동전던지기 프레이밍으로 1/8이 나온다.","manim_preset":"FORMULA_REVEAL"}
+      ]
+    },
+    {
+      "id": "S5",
+      "goal": "메시지 정리",
+      "shots": [
+        {"id":"S5-1","narration":"핵심은 재프레이밍: 추가된 구조로 문제를 다시 정의하라.","manim_preset":"BULLET_POINTS"},
+        {"id":"S5-2","narration":"다음 단계: 스토리보드를 Manim 코드로 자동 변환해 렌더한다.","manim_preset":"BULLET_POINTS"}
+      ]
+    }
+  ],
+  "style": {"tone":"멘토", "pace":"중간"}
+}

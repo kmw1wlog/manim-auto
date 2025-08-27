@@ -1,0 +1,120 @@
+{
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "Introduce the puzzle and problem-solving styles.",
+      "shots": [
+        {
+          "id": "S1-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Introduce the puzzle about the shadow of a cube.",
+          "narration": ""
+        },
+        {
+          "id": "S1-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Introduce Alice and Bob as representatives of different problem-solving styles.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S2",
+      "goal": "Explain the influence of cube size and orientation on shadow area.",
+      "shots": [
+        {
+          "id": "S2-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show a cube in space and discuss how its shadow varies with size and orientation.",
+          "narration": ""
+        },
+        {
+          "id": "S2-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Illustrate the effect of light position on the shadow.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S3",
+      "goal": "Bob's approach to calculating shadow area.",
+      "shots": [
+        {
+          "id": "S3-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Bob considers the angle theta between the normal vector and the vertical.",
+          "narration": ""
+        },
+        {
+          "id": "S3-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show a right triangle to explain the relationship between shadow area and cosine of theta.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S4",
+      "goal": "Alice's generalization and insights.",
+      "shots": [
+        {
+          "id": "S4-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Alice discusses linear transformations and their effect on area.",
+          "narration": ""
+        },
+        {
+          "id": "S4-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explain Alice's insight about the average shadow area being half the sum of face areas.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S5",
+      "goal": "Connect shadow area to surface area and conclude.",
+      "shots": [
+        {
+          "id": "S5-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Discuss the relationship between average shadow area and surface area for convex solids.",
+          "narration": ""
+        },
+        {
+          "id": "S5-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Alice concludes that the average shadow area for a cube is proportional to its surface area.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S6",
+      "goal": "Reflect on the problem-solving approaches of Alice and Bob.",
+      "shots": [
+        {
+          "id": "S6-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Discuss the importance of both problem-solving styles in mathematics.",
+          "narration": ""
+        },
+        {
+          "id": "S6-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Encourage viewers to appreciate the blend of intuition and calculation in problem-solving.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

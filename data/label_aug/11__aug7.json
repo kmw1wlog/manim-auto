@@ -1,0 +1,145 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "description": "Introduction to the video and the main concepts.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "I’ve been looking forward to making this video! It weaves together prime numbers, complex numbers, and pi in a delightful way.",
+          "id": "S1-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "These three seemingly unrelated objects appear together, particularly in modern mathematics.",
+          "id": "S1-2",
+          "narration": ""
+        },
+        {
+          "shot_id": 3,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Whenever pi appears in math, a circle is always nearby.",
+          "id": "S1-3",
+          "narration": ""
+        }
+      ],
+      "id": "S1",
+      "goal": ""
+    },
+    {
+      "scene_id": 2,
+      "description": "Explaining the goal of the video.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "The aim is not only to find this sum but to truly grasp the circle that lies beneath it.",
+          "id": "S2-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Picture having just a pencil, some paper, and a passion for discovering a formula to calculate pi.",
+          "id": "S2-2",
+          "narration": ""
+        }
+      ],
+      "id": "S2",
+      "goal": ""
+    },
+    {
+      "scene_id": 3,
+      "description": "Introduction to lattice points and circles.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "How many lattice points do you think are inside a circle centered at the origin with a radius of 10?",
+          "id": "S3-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "The answer should be close to the circle's area, which is pi r squared.",
+          "id": "S3-2",
+          "narration": ""
+        }
+      ],
+      "id": "S3",
+      "goal": ""
+    },
+    {
+      "scene_id": 4,
+      "description": "Explaining the systematic counting of lattice points.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "We aim to find a systematic method to count the lattice points on a specific ring.",
+          "id": "S4-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "The pattern appears quite chaotic, making it tough to find any order beneath.",
+          "id": "S4-2",
+          "narration": ""
+        }
+      ],
+      "id": "S4",
+      "goal": ""
+    },
+    {
+      "scene_id": 5,
+      "description": "Introduction to Gaussian integers.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Instead of viewing this lattice point as two integer coordinates, consider it as a single complex number.",
+          "id": "S5-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "The set of all lattice points in the form a plus bi, where a and b are integers, is called Gaussian integers.",
+          "id": "S5-2",
+          "narration": ""
+        }
+      ],
+      "id": "S5",
+      "goal": ""
+    },
+    {
+      "scene_id": 6,
+      "description": "Summarizing the connection between lattice points and pi.",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "The total number of lattice points inside a large circle with radius r is approximately π times r squared.",
+          "id": "S6-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "This brings us to an infinite sum that is expected to converge to pi.",
+          "id": "S6-2",
+          "narration": ""
+        }
+      ],
+      "id": "S6",
+      "goal": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

@@ -1,0 +1,121 @@
+{
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "Introduction to the pattern observed in prime numbers and polar coordinates.",
+      "shots": [
+        {
+          "id": "S1-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Introduce the concept of polar coordinates and their significance in visualizing prime numbers.",
+          "narration": ""
+        },
+        {
+          "id": "S1-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Plot points in polar coordinates where both coordinates are prime numbers.",
+          "narration": ""
+        }
+      ],
+      "title": "Introduction to Polar Coordinates and Primes"
+    },
+    {
+      "id": "S2",
+      "goal": "Exploring the Archimedean spiral formed by prime numbers.",
+      "shots": [
+        {
+          "id": "S2-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Demonstrate the Archimedean spiral and highlight the randomness of prime distribution.",
+          "narration": ""
+        },
+        {
+          "id": "S2-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Zoom out to reveal the galactic spirals and discuss the missing arms.",
+          "narration": ""
+        }
+      ],
+      "title": "The Archimedean Spiral and Prime Distribution"
+    },
+    {
+      "id": "S3",
+      "goal": "Understanding residue classes and their relation to prime numbers.",
+      "shots": [
+        {
+          "id": "S3-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explain residue classes mod 6 and their significance in the spiral arms.",
+          "narration": ""
+        },
+        {
+          "id": "S3-2",
+          "manip_preset": "BULLET_POINTS",
+          "content": "Visualize how counting by 6 radians affects the spiral's appearance.",
+          "narration": "",
+          "manim_preset": "BULLET_POINTS"
+        }
+      ],
+      "title": "Residue Classes and Spiral Arms"
+    },
+    {
+      "id": "S4",
+      "goal": "Exploring the relationship between primes and residue classes mod 44.",
+      "shots": [
+        {
+          "id": "S4-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show residue classes mod 44 and their connection to prime distribution.",
+          "narration": ""
+        },
+        {
+          "id": "S4-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Create a histogram to illustrate the distribution of primes in residue classes.",
+          "narration": ""
+        }
+      ],
+      "title": "Primes and Residue Classes Mod 44"
+    },
+    {
+      "id": "S5",
+      "goal": "Dirichlet's theorem and its implications for prime distribution.",
+      "shots": [
+        {
+          "id": "S5-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Present Dirichlet's theorem and its significance in number theory.",
+          "narration": ""
+        },
+        {
+          "id": "S5-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Discuss the role of complex analysis in understanding prime distribution.",
+          "narration": ""
+        }
+      ],
+      "title": "Dirichlet's Theorem and Prime Distribution"
+    },
+    {
+      "id": "S6",
+      "goal": "Conclusion and the importance of exploration in mathematics.",
+      "shots": [
+        {
+          "id": "S6-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Reflect on the journey from a simple question to deep mathematical insights.",
+          "narration": ""
+        },
+        {
+          "id": "S6-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Encourage viewers to explore mathematics and discover connections on their own.",
+          "narration": ""
+        }
+      ],
+      "title": "Conclusion and the Value of Exploration"
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

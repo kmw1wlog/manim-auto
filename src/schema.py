@@ -1,0 +1,27 @@
+﻿STORYBOARD_SCHEMA = {
+  "type":"object",
+  "properties":{
+    "title":{"type":"string"},
+    "language":{"type":"string","enum":["ko","en"]},
+    "scenes":{"type":"array","minItems":4,"maxItems":6,"items":{
+      "type":"object",
+      "properties":{
+        "id":{"type":"string"},
+        "goal":{"type":"string"},
+        "shots":{"type":"array","minItems":2,"maxItems":4,"items":{
+          "type":"object",
+          "properties":{
+            "id":{"type":"string"},
+            "narration":{"type":"string"},
+            "manim_preset":{"type":"string","enum":["TITLE_CARD","BULLET_POINTS","GEOM_DRAW","FORMULA_REVEAL","TRANSFORM","GRAPH_PLOT"]},
+            "notes":{"type":"string"}
+          },
+          "required":["id","narration","manim_preset"]
+        }}
+      },
+      "required":["id","goal","shots"]
+    }},
+    "style":{"type":"object","properties":{"tone":{"type":"string"},"pace":{"type":"string"}}}
+  },
+  "required":["title","language","scenes"]
+}

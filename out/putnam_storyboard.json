@@ -1,0 +1,125 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "manim_preset": "ThreeDScene",
+      "tone": "멘토",
+      "pace": "중간",
+      "shots": [
+        {
+          "shot_id": 1,
+          "description": "Introduce the Putnam competition, showing a visual of the competition format and statistics.",
+          "elements": [
+            "Putnam logo",
+            "timer",
+            "scoreboard"
+          ]
+        },
+        {
+          "shot_id": 2,
+          "description": "Display the median score and emphasize the difficulty of the test.",
+          "elements": [
+            "text: 'Median Score: 1 or 2'",
+            "graph showing score distribution"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "manim_preset": "ThreeDScene",
+      "tone": "멘토",
+      "pace": "중간",
+      "shots": [
+        {
+          "shot_id": 1,
+          "description": "Present the sixth question of the Putnam competition.",
+          "elements": [
+            "text: 'Choose four random points on a sphere...'",
+            "3D sphere with points"
+          ]
+        },
+        {
+          "shot_id": 2,
+          "description": "Visualize the tetrahedron formed by the points and the sphere's center.",
+          "elements": [
+            "3D tetrahedron",
+            "highlighted center of the sphere"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "manim_preset": "ThreeDScene",
+      "tone": "멘토",
+      "pace": "중간",
+      "shots": [
+        {
+          "shot_id": 1,
+          "description": "Transition to the 2D case with three points on a circle.",
+          "elements": [
+            "2D circle",
+            "points P1, P2, P3"
+          ]
+        },
+        {
+          "shot_id": 2,
+          "description": "Show the arcs created by lines from P1 and P2 through the center.",
+          "elements": [
+            "arcs on the circle",
+            "text: 'Which arc contains the center?'"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "manim_preset": "ThreeDScene",
+      "tone": "멘토",
+      "pace": "중간",
+      "shots": [
+        {
+          "shot_id": 1,
+          "description": "Discuss the average size of the relevant arc and its probability.",
+          "elements": [
+            "text: 'Average Probability = 1/4'",
+            "visual of arc length vs circumference"
+          ]
+        },
+        {
+          "shot_id": 2,
+          "description": "Extend the concept to three dimensions with fixed points.",
+          "elements": [
+            "3D sphere with fixed points",
+            "planes dividing the sphere"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "manim_preset": "ThreeDScene",
+      "tone": "멘토",
+      "pace": "중간",
+      "shots": [
+        {
+          "shot_id": 1,
+          "description": "Introduce the probability puzzle from the sponsor, Brilliant.org.",
+          "elements": [
+            "text: 'Expected number of students not cheated on'",
+            "circle of students"
+          ]
+        },
+        {
+          "shot_id": 2,
+          "description": "Encourage viewers to explore Brilliant.org for more problems.",
+          "elements": [
+            "Brilliant.org logo",
+            "text: 'Practice your problem solving!'"
+          ]
+        }
+      ]
+    }
+  ]
+}

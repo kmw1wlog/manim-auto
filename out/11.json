@@ -1,0 +1,126 @@
+{
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "Introduction to the video and the main concepts.",
+      "shots": [
+        {
+          "id": "1.1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "This is a video I've been excited to make for a while now. The story here braids together prime numbers, complex numbers, and pi in a very pleasing trio.",
+          "narration": ""
+        },
+        {
+          "id": "1.2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "These three seemingly unrelated objects show up in unison, especially in modern math.",
+          "narration": ""
+        },
+        {
+          "id": "1.3",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Whenever you see pi show up in math, there's always going to be a circle hiding somewhere.",
+          "narration": ""
+        }
+      ],
+      "title": "Introduction"
+    },
+    {
+      "id": "S2",
+      "goal": "Explaining the goal of the video.",
+      "shots": [
+        {
+          "id": "2.1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "The goal here is not just to discover this sum, but to really understand the circle hiding behind it.",
+          "narration": ""
+        },
+        {
+          "id": "2.2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Imagine yourself with nothing more than a pencil, some paper, and a desire to find a formula for computing pi.",
+          "narration": ""
+        }
+      ],
+      "title": "Goal of the Video"
+    },
+    {
+      "id": "S3",
+      "goal": "Introduction to lattice points and circles.",
+      "shots": [
+        {
+          "id": "3.1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "If you draw a circle centered at the origin, let's say with radius 10, how many lattice points would you guess are inside that circle?",
+          "narration": ""
+        },
+        {
+          "id": "3.2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "The answer should be approximately equal to the area of the circle, pi r squared.",
+          "narration": ""
+        }
+      ],
+      "title": "Lattice Points and Circles"
+    },
+    {
+      "id": "S4",
+      "goal": "Explaining the systematic counting of lattice points.",
+      "shots": [
+        {
+          "id": "4.1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "What we want is a systematic way to count how many lattice points are on a given one of these rings.",
+          "narration": ""
+        },
+        {
+          "id": "4.2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "The pattern seems really chaotic, just very hard to find order under here.",
+          "narration": ""
+        }
+      ],
+      "title": "Counting Lattice Points"
+    },
+    {
+      "id": "S5",
+      "goal": "Introduction to Gaussian integers.",
+      "shots": [
+        {
+          "id": "5.1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Instead of thinking of this lattice point as the pair of integer coordinates, think of it as the single complex number.",
+          "narration": ""
+        },
+        {
+          "id": "5.2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "The collection of all of these lattice points, a plus bi, where a and b are integers, has a special name: Gaussian integers.",
+          "narration": ""
+        }
+      ],
+      "title": "Gaussian Integers"
+    },
+    {
+      "id": "S6",
+      "goal": "Summarizing the connection between lattice points and pi.",
+      "shots": [
+        {
+          "id": "6.1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "The total number of lattice points inside a big circle with radius r should be about pi times r squared.",
+          "narration": ""
+        },
+        {
+          "id": "6.2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "This leads us to an infinite sum that should converge to pi.",
+          "narration": ""
+        }
+      ],
+      "title": "Conclusion"
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

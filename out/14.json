@@ -1,0 +1,121 @@
+{
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "Introduce the concept of the unreasonable effectiveness of mathematics in natural sciences.",
+      "shots": [
+        {
+          "id": "S1-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Introduce the quote by Eugene Wigner about the unreasonable effectiveness of mathematics.",
+          "narration": ""
+        },
+        {
+          "id": "S1-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Visualize the conversation between the statistician and their friend.",
+          "narration": ""
+        }
+      ],
+      "title": "Introduction to the Concept"
+    },
+    {
+      "id": "S2",
+      "goal": "Present the anecdote about the statistician and the Gaussian distribution.",
+      "shots": [
+        {
+          "id": "S2-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the Gaussian distribution and explain the symbols used.",
+          "narration": ""
+        },
+        {
+          "id": "S2-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Illustrate the incredulity of the friend regarding the use of pi.",
+          "narration": ""
+        }
+      ],
+      "title": "Anecdote about the Statistician"
+    },
+    {
+      "id": "S3",
+      "goal": "Explain the area under the normal distribution curve and the origin of pi.",
+      "shots": [
+        {
+          "id": "S3-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Display the formula for the normal distribution.",
+          "narration": ""
+        },
+        {
+          "id": "S3-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Demonstrate how the area under the curve relates to the square root of pi.",
+          "narration": ""
+        }
+      ],
+      "title": "Area Under the Normal Distribution"
+    },
+    {
+      "id": "S4",
+      "goal": "Explore the connection between the normal distribution and the central limit theorem.",
+      "shots": [
+        {
+          "id": "S4-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Visualize the central limit theorem and its relation to the normal distribution.",
+          "narration": ""
+        },
+        {
+          "id": "S4-2",
+          "manip_preset": "BULLET_POINTS",
+          "content": "Discuss why the function e^(-x^2) is special in statistics.",
+          "narration": "",
+          "manim_preset": "BULLET_POINTS"
+        }
+      ],
+      "title": "Connection to Central Limit Theorem"
+    },
+    {
+      "id": "S5",
+      "goal": "Present the classic proof of the area under the bell curve.",
+      "shots": [
+        {
+          "id": "S5-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the integral used to find the area under the curve.",
+          "narration": ""
+        },
+        {
+          "id": "S5-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explain the process of finding the volume under the bell surface.",
+          "narration": ""
+        }
+      ],
+      "title": "Classic Proof of Area"
+    },
+    {
+      "id": "S6",
+      "goal": "Summarize the findings and hint at the next steps.",
+      "shots": [
+        {
+          "id": "S6-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Recap the relationship between pi, the normal distribution, and the central limit theorem.",
+          "narration": ""
+        },
+        {
+          "id": "S6-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Tease the next video about the connection between the Herschel-Maxwell derivation and the central limit theorem.",
+          "narration": ""
+        }
+      ],
+      "title": "Conclusion and Next Steps"
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

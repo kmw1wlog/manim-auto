@@ -1,0 +1,119 @@
+{
+  "title": "Basel Problem via Lighthouses",
+  "language": "en",
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "Hook & statement of the Basel problem",
+      "shots": [
+        {
+          "id": "S1-1",
+          "narration": "What does the sum 1 + 1/4 + 1/9 + 1/16 + ... approach?",
+          "manim_preset": "TITLE_CARD",
+          "notes": "3s fade-in"
+        },
+        {
+          "id": "S1-2",
+          "narration": "Euler's famous answer: it equals \\(\\pi^2/6\\). Why does \\(\\pi\\) appear and why squared?",
+          "manim_preset": "FORMULA_REVEAL"
+        },
+        {
+          "id": "S1-3",
+          "narration": "We'll find a geometric route using a 'lighthouse brightness' model tied to inverse-square law.",
+          "manim_preset": "BULLET_POINTS"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "goal": "Inverse-square model for the series",
+      "shots": [
+        {
+          "id": "S2-1",
+          "narration": "Place identical lighthouses at positive integers on a line from the observer at the origin.",
+          "manim_preset": "GEOM_DRAW",
+          "notes": "Draw number line, observer at 0, lighthouses at x=1,2,3,..."
+        },
+        {
+          "id": "S2-2",
+          "narration": "Apparent brightness obeys the inverse-square law: brightness \\(\\propto 1/r^2\\).",
+          "manim_preset": "FORMULA_REVEAL"
+        },
+        {
+          "id": "S2-3",
+          "narration": "Total received brightness equals 1 + 1/4 + 1/9 + 1/16 + ... — the Basel series.",
+          "manim_preset": "BULLET_POINTS"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "goal": "Inverse Pythagorean split preserves brightness",
+      "shots": [
+        {
+          "id": "S3-1",
+          "narration": "From one lighthouse at distance H, draw the line to the observer and a perpendicular at the source; drop replacement sources where this line hits the axes.",
+          "manim_preset": "GEOM_DRAW",
+          "notes": "Mark distances a and b to the replacements, H to the original."
+        },
+        {
+          "id": "S3-2",
+          "narration": "Inverse Pythagorean theorem: \\(\\frac{1}{a^2}+\\frac{1}{b^2}=\\frac{1}{H^2}\\).",
+          "manim_preset": "FORMULA_REVEAL"
+        },
+        {
+          "id": "S3-3",
+          "narration": "So one source can be replaced by two without changing total brightness at the observer.",
+          "manim_preset": "TRANSFORM"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "goal": "Doubling circles → evenly spaced sources with constant total brightness",
+      "shots": [
+        {
+          "id": "S4-1",
+          "narration": "Stand on a circular lake of circumference 2 opposite a lighthouse. Its apparent brightness is \\(\\pi^2/4\\).",
+          "manim_preset": "FORMULA_REVEAL",
+          "notes": "Use diameter = 2/\\pi → brightness \\(=1/\\text{diam}^2=\\pi^2/4\\)."
+        },
+        {
+          "id": "S4-2",
+          "narration": "Double the circle repeatedly and replace each source by two along diameters through the top point. Right angles ensure the inverse Pythagorean applies each step.",
+          "manim_preset": "GEOM_DRAW"
+        },
+        {
+          "id": "S4-3",
+          "narration": "In the limit this yields an infinite straight line of evenly spaced lighthouses in both directions; total brightness remains \\(\\pi^2/4\\), which equals the sum over all odd integers (positive and negative) of \\(1/n^2\\).",
+          "manim_preset": "BULLET_POINTS"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "goal": "From odds to all integers → final sum \\(\\pi^2/6\\)",
+      "shots": [
+        {
+          "id": "S5-1",
+          "narration": "Restrict to positive odds only: that's half of the two-sided odd sum → \\(\\pi^2/8\\).",
+          "manim_preset": "FORMULA_REVEAL"
+        },
+        {
+          "id": "S5-2",
+          "narration": "Even terms are the whole series scaled by 1/4 (double distances → quarter brightness). Thus odds = \\(\\tfrac{3}{4}\\) of the full positive sum.",
+          "manim_preset": "BULLET_POINTS"
+        },
+        {
+          "id": "S5-3",
+          "narration": "Let \\(S=\\sum_{n=1}^{\\infty}1/n^2\\). Then \\(\\tfrac{3}{4}S=\\pi^2/8\\Rightarrow S=\\tfrac{4}{3}\\cdot\\tfrac{\\pi^2}{8}=\\pi^2/6\\).",
+          "manim_preset": "FORMULA_REVEAL"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "tone": "mentor",
+    "pace": "medium"
+  }
+}

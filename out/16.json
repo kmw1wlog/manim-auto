@@ -1,0 +1,120 @@
+{
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "Introduction to Euler's Formula and Group Theory",
+      "shots": [
+        {
+          "id": "S1-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Introduce Euler's formula e^(pi*i) = -1 and its significance.",
+          "narration": ""
+        },
+        {
+          "id": "S1-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Discuss the connection between group theory and Euler's formula.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S2",
+      "goal": "Understanding Symmetry and Groups",
+      "shots": [
+        {
+          "id": "S2-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show a square and its symmetries.",
+          "narration": ""
+        },
+        {
+          "id": "S2-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explain the dihedral group of order 8.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S3",
+      "goal": "Actions and Compositions in Groups",
+      "shots": [
+        {
+          "id": "S3-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Illustrate rotations on a circle.",
+          "narration": ""
+        },
+        {
+          "id": "S3-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Demonstrate how actions combine in groups.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S4",
+      "goal": "Numbers as Groups",
+      "shots": [
+        {
+          "id": "S4-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the additive group of real numbers.",
+          "narration": ""
+        },
+        {
+          "id": "S4-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Introduce the additive group of complex numbers.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S5",
+      "goal": "Exponentiation and Group Theory",
+      "shots": [
+        {
+          "id": "S5-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explain exponentiation as repeated multiplication.",
+          "narration": ""
+        },
+        {
+          "id": "S5-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Discuss the concept of homomorphisms in group theory.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S6",
+      "goal": "Transforming the Complex Plane with e^x",
+      "shots": [
+        {
+          "id": "S6-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Visualize the complex plane as a cylinder.",
+          "narration": ""
+        },
+        {
+          "id": "S6-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show how e^x transforms the plane.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

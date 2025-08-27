@@ -1,0 +1,119 @@
+{
+  "title": "Basel Problem via Lighthouses",
+  "language": "en",
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "Hook & statement of the Basel problem",
+      "shots": [
+        {
+          "id": "S1-1",
+          "narration": "What value does the series 1 + 1/4 + 1/9 + 1/16 + ... converge to?",
+          "manim_preset": "TITLE_CARD",
+          "notes": "3s fade-in"
+        },
+        {
+          "id": "S1-2",
+          "narration": "Euler's famous result: it equals \\(\\pi^2/6\\). What’s the reason for \\(\\pi\\) showing up and why is it squared?",
+          "manim_preset": "FORMULA_REVEAL"
+        },
+        {
+          "id": "S1-3",
+          "narration": "We'll discover a geometric path using a 'lighthouse brightness' model based on the inverse-square law.",
+          "manim_preset": "BULLET_POINTS"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "goal": "Inverse-square model for the series",
+      "shots": [
+        {
+          "id": "S2-1",
+          "narration": "Position identical lighthouses at positive integer points along a line from the observer at the origin.",
+          "manim_preset": "GEOM_DRAW",
+          "notes": "Draw number line, observer at 0, lighthouses at x=1,2,3,..."
+        },
+        {
+          "id": "S2-2",
+          "narration": "Apparent brightness follows the inverse-square law: brightness \\(\\propto 1/r^2\\).",
+          "manim_preset": "FORMULA_REVEAL"
+        },
+        {
+          "id": "S2-3",
+          "narration": "The total received brightness is the Basel series: 1 + 1/4 + 1/9 + 1/16 + ...",
+          "manim_preset": "BULLET_POINTS"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "goal": "Inverse Pythagorean split preserves brightness",
+      "shots": [
+        {
+          "id": "S3-1",
+          "narration": "From a lighthouse at height H, draw a line to the observer and a perpendicular from the source; place replacement sources where this line intersects the axes.",
+          "manim_preset": "GEOM_DRAW",
+          "notes": "Mark distances a and b to the replacements, H to the original."
+        },
+        {
+          "id": "S3-2",
+          "narration": "Inverse Pythagorean theorem: \\(\\frac{1}{a^2} + \\frac{1}{b^2} = \\frac{1}{H^2}\\).",
+          "manim_preset": "FORMULA_REVEAL"
+        },
+        {
+          "id": "S3-3",
+          "narration": "One source can be swapped for two without affecting the total brightness perceived by the observer.",
+          "manim_preset": "TRANSFORM"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "goal": "Doubling circles → evenly spaced sources with constant total brightness",
+      "shots": [
+        {
+          "id": "S4-1",
+          "narration": "Stand on a circular lake with a circumference of 2, facing a lighthouse. Its apparent brightness is \\(\\pi^2/4\\).",
+          "manim_preset": "FORMULA_REVEAL",
+          "notes": "Use diameter = 2/\\pi → brightness \\(=1/\\text{diam}^2=\\pi^2/4\\)."
+        },
+        {
+          "id": "S4-2",
+          "narration": "Repeatedly double the circle and replace each source with two along the diameters through the top point. Right angles guarantee the inverse Pythagorean theorem applies at each step.",
+          "manim_preset": "GEOM_DRAW"
+        },
+        {
+          "id": "S4-3",
+          "narration": "This results in an infinite line of evenly spaced lighthouses in both directions, with a total brightness of \\(\\pi^2/4\\), matching the sum of \\(1/n^2\\) for all odd integers (both positive and negative).",
+          "manim_preset": "BULLET_POINTS"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "goal": "From odds to all integers → final sum \\(\\pi^2/6\\)",
+      "shots": [
+        {
+          "id": "S5-1",
+          "narration": "Limit to positive odds only: that's half of the total odd sum → \\(\\pi^2/8\\).",
+          "manim_preset": "FORMULA_REVEAL"
+        },
+        {
+          "id": "S5-2",
+          "narration": "Even terms are the entire series scaled by 1/4 (double distances result in quarter brightness), so the odd terms equal \\(\\tfrac{3}{4}\\) of the total positive sum.",
+          "manim_preset": "BULLET_POINTS"
+        },
+        {
+          "id": "S5-3",
+          "narration": "Let \\(S=\\sum_{n=1}^{\\infty} \\frac{1}{n^2}\\). Then, \\(\\frac{3}{4}S=\\frac{\\pi^2}{8}\\) implies \\(S=\\frac{4}{3} \\cdot \\frac{\\pi^2}{8} = \\frac{\\pi^2}{6}\\).",
+          "manim_preset": "FORMULA_REVEAL"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "tone": "mentor",
+    "pace": "medium"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "Introduction to Towers of Hanoi",
+      "shots": [
+        {
+          "id": "S1-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Introduce the Towers of Hanoi puzzle with a visual of three pegs and disks stacked on one peg.",
+          "narration": ""
+        },
+        {
+          "id": "S1-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explain the rules of the puzzle: only one disk can be moved at a time, and a larger disk cannot be placed on a smaller disk.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S2",
+      "goal": "Explaining Binary Counting",
+      "shots": [
+        {
+          "id": "S2-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Visualize counting in base 10, showing the transition from 9 to 10.",
+          "narration": ""
+        },
+        {
+          "id": "S2-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Transition to binary counting, illustrating the rollovers from 1 to 10 in binary.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S3",
+      "goal": "Connecting Binary Counting to Towers of Hanoi",
+      "shots": [
+        {
+          "id": "S3-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the rhythm of binary counting and how it corresponds to moving disks in the Towers of Hanoi.",
+          "narration": ""
+        },
+        {
+          "id": "S3-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Demonstrate the moves of disks as binary numbers are counted, highlighting the movements of disk 0, 1, and 2.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S4",
+      "goal": "Recursive Perspective on the Puzzle",
+      "shots": [
+        {
+          "id": "S4-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Illustrate the recursive nature of the problem, showing how each disk requires the disks above it to move first.",
+          "narration": ""
+        },
+        {
+          "id": "S4-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Summarize the efficiency of the binary solution and its self-similar structure.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    },
+    {
+      "id": "S5",
+      "goal": "Teaser for Next Video",
+      "shots": [
+        {
+          "id": "S5-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Mention the connection to Sierpinski's triangle and tease the next video.",
+          "narration": ""
+        },
+        {
+          "id": "S5-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show a visual of Sierpinski's triangle as a preview.",
+          "narration": ""
+        }
+      ],
+      "title": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

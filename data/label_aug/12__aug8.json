@@ -1,0 +1,146 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Let's explore the idea of connections in math as we dive into the stolen necklace problem.",
+          "id": "S1-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the title: 'The Stolen Necklace Problem'.",
+          "id": "S1-2",
+          "narration": ""
+        },
+        {
+          "shot_id": 3,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Imagine a necklace adorned with a mix of sapphires, emeralds, diamonds, and rubies.",
+          "id": "S1-3",
+          "narration": ""
+        }
+      ],
+      "id": "S1",
+      "goal": ""
+    },
+    {
+      "scene_id": 2,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "The aim is to split the jewels evenly with as few cuts as possible.",
+          "id": "S2-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Display the necklace being sliced into pieces.",
+          "id": "S2-2",
+          "narration": ""
+        },
+        {
+          "shot_id": 3,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show the jewel distribution post-cuts.",
+          "id": "S2-3",
+          "narration": ""
+        }
+      ],
+      "id": "S2",
+      "goal": ""
+    },
+    {
+      "scene_id": 3,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "The Borsuk-Ulam theorem states that any continuous function mapping points on a sphere to Euclidean space must have at least one pair of antipodal points that map to the same point. This theorem is significant in various fields, including topology and combinatorial geometry, as it highlights fundamental properties of continuous functions.",
+          "id": "S3-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Imagine a sphere and its opposite points on the surface.",
+          "id": "S3-2",
+          "narration": ""
+        },
+        {
+          "shot_id": 3,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show how to project points from a sphere onto a plane.",
+          "id": "S3-3",
+          "narration": ""
+        }
+      ],
+      "id": "S3",
+      "goal": ""
+    },
+    {
+      "scene_id": 4,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Describe the continuous mapping and its significance for the necklace problem.",
+          "id": "S4-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Display a line that represents the continuous version of the necklace.",
+          "id": "S4-2",
+          "narration": ""
+        },
+        {
+          "shot_id": 3,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show how cuts relate to points on the sphere.",
+          "id": "S4-3",
+          "narration": ""
+        }
+      ],
+      "id": "S4",
+      "goal": ""
+    },
+    {
+      "scene_id": 5,
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "The necklace problem relates to the Borsuk-Ulam theorem by illustrating how a continuous function on a sphere can guarantee points that are equidistant from a central point, similar to how the theorem ensures pairs of antipodal points share the same value.",
+          "id": "S5-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Present the final equitable distribution of the necklace.",
+          "id": "S5-2",
+          "narration": ""
+        },
+        {
+          "shot_id": 3,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Wrap up by highlighting the significance of these mathematical concepts.",
+          "id": "S5-3",
+          "narration": ""
+        }
+      ],
+      "id": "S5",
+      "goal": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

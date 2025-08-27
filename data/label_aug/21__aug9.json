@@ -1,0 +1,145 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "description": "Introduction to Moser's Circle Problem",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Moser's circle problem involves a circle and two points connected by a chord.",
+          "id": "S1-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Introduce a third point to divide the circle into four sections.",
+          "id": "S1-2",
+          "narration": ""
+        },
+        {
+          "shot_id": 3,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Keep adding points to show the growth in regions, ultimately reaching five points and creating sixteen regions.",
+          "id": "S1-3",
+          "narration": ""
+        }
+      ],
+      "id": "S1",
+      "goal": ""
+    },
+    {
+      "scene_id": 2,
+      "description": "Exploring the Pattern",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explore how adding a sixth point yields an unexpected outcome, resulting in a number that is one less than a power of two.",
+          "id": "S2-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show how symmetrical point placement influences outcomes and highlight the significance of preventing the intersection of three lines.",
+          "id": "S2-2",
+          "narration": ""
+        }
+      ],
+      "id": "S2",
+      "goal": ""
+    },
+    {
+      "scene_id": 3,
+      "description": "Counting Chords and Intersections",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Let's explore counting chords using the 'n choose 2' concept, which is expressed by the formula C(n, 2) = n! / (2!(n - 2)!). This formula helps us determine how many ways we can select 2 points from n points on a circle to form chords.",
+          "id": "S3-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Let's talk about counting intersection points and introduce the concept of 'n choose 4' for quadruplets.",
+          "id": "S3-2",
+          "narration": ""
+        }
+      ],
+      "id": "S3",
+      "goal": ""
+    },
+    {
+      "scene_id": 4,
+      "description": "Euler's Characteristic Formula",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Euler's formula states that for any connected planar graph, the relationship between the number of vertices (V), edges (E), and faces (F) is given by V - E + F = 2. This formula helps us understand the structure of planar graphs.",
+          "id": "S4-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Demonstrate how to modify Euler's formula to calculate the number of regions within the circle.",
+          "id": "S4-2",
+          "narration": ""
+        }
+      ],
+      "id": "S4",
+      "goal": ""
+    },
+    {
+      "scene_id": 5,
+      "description": "Connecting to Pascal's Triangle",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Let's explore Pascal's triangle and how it connects to the problem at hand.",
+          "id": "S5-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explore how the sums of the rows in Pascal's triangle connect to the powers of two.",
+          "id": "S5-2",
+          "narration": ""
+        }
+      ],
+      "id": "S5",
+      "goal": ""
+    },
+    {
+      "scene_id": 6,
+      "description": "Conclusion and Insights",
+      "shots": [
+        {
+          "shot_id": 1,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Highlight the key findings while emphasizing the importance of being cautious when identifying patterns in mathematics.",
+          "id": "S6-1",
+          "narration": ""
+        },
+        {
+          "shot_id": 2,
+          "manim_preset": "BULLET_POINTS",
+          "content": "Invite viewers to dive deeper and discover the intricate connections in mathematics.",
+          "id": "S6-2",
+          "narration": ""
+        }
+      ],
+      "id": "S6",
+      "goal": ""
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

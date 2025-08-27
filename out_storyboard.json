@@ -1,0 +1,101 @@
+{
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "Introduce derivatives and their significance.",
+      "shots": [
+        {
+          "id": "S1-1-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "What is a derivative? It's the rate of change of a function at a point."
+        },
+        {
+          "id": "S1-1-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Derivatives are fundamental in understanding how functions behave."
+        },
+        {
+          "id": "S1-1-3",
+          "manim_preset": "BULLET_POINTS",
+          "content": "They help us understand trends, optimize functions, and model real-world situations."
+        }
+      ],
+      "title": "Introduction to Derivatives"
+    },
+    {
+      "id": "S2",
+      "goal": "Visualize the derivative of x^2 at specific points.",
+      "shots": [
+        {
+          "id": "S2-1-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Consider the function f(x) = x^2. Let's find the derivative at x = 1."
+        },
+        {
+          "id": "S2-1-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "The slope of the tangent line at this point represents the derivative."
+        },
+        {
+          "id": "S2-1-3",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Now, let's evaluate the derivative at x = 3 and compare the slopes."
+        }
+      ],
+      "title": "Derivatives of x^2"
+    },
+    {
+      "id": "S3",
+      "goal": "Explore the transformational view of derivatives.",
+      "shots": [
+        {
+          "id": "S3-1-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Derivatives can be viewed as transformations of the original function."
+        },
+        {
+          "id": "S3-1-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "This perspective helps in understanding how functions change."
+        }
+      ],
+      "title": "Transformational View"
+    },
+    {
+      "id": "S4",
+      "goal": "Discuss the stability of 1 + 1/x near φ.",
+      "shots": [
+        {
+          "id": "S4-1-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "The function 1 + 1/x approaches stability as x approaches φ."
+        },
+        {
+          "id": "S4-1-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "This stability is crucial in various mathematical contexts."
+        }
+      ],
+      "title": "Stability Near φ"
+    },
+    {
+      "id": "S5",
+      "goal": "Summarize the importance of derivatives.",
+      "shots": [
+        {
+          "id": "S5-1-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "In conclusion, derivatives are essential tools in mathematics."
+        },
+        {
+          "id": "S5-1-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "They provide insights into the behavior of functions and are widely used in applications."
+        }
+      ],
+      "title": "Conclusion"
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

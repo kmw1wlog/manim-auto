@@ -1,0 +1,91 @@
+{
+  "title": "Putnam: 구의 중심이 내포될 확률",
+  "language": "ko",
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "대회/문제 훅",
+      "shots": [
+        {
+          "id": "S1-1",
+          "narration": "Let's briefly introduce the Putnam Competition and its difficulty context.",
+          "manim_preset": "TITLE_CARD",
+          "notes": "3초 페이드"
+        },
+        {
+          "id": "S1-2",
+          "narration": "Today's question: What is the probability that a tetrahedron formed by four random points on a sphere contains the center?",
+          "manim_preset": "BULLET_POINTS"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "goal": "2D 축소",
+      "shots": [
+        {
+          "id": "S2-1",
+          "narration": "Let's first consider the central inclusion probability for three points on a circle.",
+          "manim_preset": "GEOM_DRAW"
+        },
+        {
+          "id": "S2-2",
+          "narration": "The center is included only when P3 is present at a specific port.",
+          "manim_preset": "TRANSFORM"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "goal": "평균 아크 비율",
+      "shots": [
+        {
+          "id": "S3-1",
+          "narration": "By averaging the angles of P1 and P2, we find a probability of 1/4.",
+          "manim_preset": "FORMULA_REVEAL"
+        },
+        {
+          "id": "S3-2",
+          "narration": "Summarize the 1/4 intuition from a perspective of the ratio of the circle.",
+          "manim_preset": "BULLET_POINTS"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "goal": "3D 일반화",
+      "shots": [
+        {
+          "id": "S4-1",
+          "narration": "Divide the sphere using lines and planes that pass through its center.",
+          "manim_preset": "GEOM_DRAW"
+        },
+        {
+          "id": "S4-2",
+          "narration": "The three-coin toss framing results in 1/8.",
+          "manim_preset": "FORMULA_REVEAL"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "goal": "메시지 정리",
+      "shots": [
+        {
+          "id": "S5-1",
+          "narration": "The key is reframing: redefine the problem with added structure.",
+          "manim_preset": "BULLET_POINTS"
+        },
+        {
+          "id": "S5-2",
+          "narration": "Next step: Automatically convert the storyboard into Manim code for rendering.",
+          "manim_preset": "BULLET_POINTS"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "tone": "멘토",
+    "pace": "중간"
+  }
+}

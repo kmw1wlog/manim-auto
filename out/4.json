@@ -1,0 +1,120 @@
+{
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "Introduce the connection between music and measure theory.",
+      "shots": [
+        {
+          "id": "S1-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Introduce the concept of musical harmony and the role of frequency ratios.",
+          "narration": ""
+        },
+        {
+          "id": "S1-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explain the significance of the ratio R in determining harmony.",
+          "narration": ""
+        }
+      ],
+      "title": "Introduction to Music and Ratios"
+    },
+    {
+      "id": "S2",
+      "goal": "Explore the relationship between rational ratios and musical harmony.",
+      "shots": [
+        {
+          "id": "S2-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Visualize the frequencies of notes at 220 Hz and the second note at R times 220 Hz.",
+          "narration": ""
+        },
+        {
+          "id": "S2-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Discuss why rational ratios sound harmonious while irrational ratios may not.",
+          "narration": ""
+        }
+      ],
+      "title": "Rational vs. Irrational Ratios"
+    },
+    {
+      "id": "S3",
+      "goal": "Demonstrate the complexity of rational numbers in music.",
+      "shots": [
+        {
+          "id": "S3-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show examples of harmonious and cacophonous ratios.",
+          "narration": ""
+        },
+        {
+          "id": "S3-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Explain the role of denominator size in perceived harmony.",
+          "narration": ""
+        }
+      ],
+      "title": "Complexity of Rational Numbers"
+    },
+    {
+      "id": "S4",
+      "goal": "Introduce the challenge of covering rational numbers with open intervals.",
+      "shots": [
+        {
+          "id": "S4-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Visualize the rational numbers between 0 and 1.",
+          "narration": ""
+        },
+        {
+          "id": "S4-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Discuss the challenge of covering these numbers with intervals of total length less than 1.",
+          "narration": ""
+        }
+      ],
+      "title": "Covering Rational Numbers"
+    },
+    {
+      "id": "S5",
+      "goal": "Explain the method of covering rational numbers with shrinking intervals.",
+      "shots": [
+        {
+          "id": "S5-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Illustrate the enumeration of rational numbers and the assignment of intervals.",
+          "narration": ""
+        },
+        {
+          "id": "S5-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Show how the sum of interval lengths can be made arbitrarily small.",
+          "narration": ""
+        }
+      ],
+      "title": "Shrinking Intervals and Coverage"
+    },
+    {
+      "id": "S6",
+      "goal": "Connect the concepts of harmony and the coverage of rational numbers.",
+      "shots": [
+        {
+          "id": "S6-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Discuss the paradox of covering all rationals while maintaining a small total length.",
+          "narration": ""
+        },
+        {
+          "id": "S6-2",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Reflect on the surprising connection between musical harmony and measure theory.",
+          "narration": ""
+        }
+      ],
+      "title": "Conclusion and Reflection"
+    }
+  ],
+  "title": "Auto Storyboard",
+  "language": "en"
+}

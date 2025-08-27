@@ -1,0 +1,97 @@
+{
+  "title": "Euler's Formula via Duality",
+  "language": "en",
+  "scenes": [
+    {
+      "id": "S1",
+      "goal": "Hook and statement",
+      "shots": [
+        {
+          "id": "S1-1",
+          "narration": "A delightful proof of Euler's characteristic through the concept of duality.",
+          "manim_preset": "TITLE_CARD",
+          "notes": "2s fade"
+        },
+        {
+          "id": "S1-2",
+          "narration": "In a connected planar graph, the formula V - E + F equals 2.",
+          "manim_preset": "FORMULA_REVEAL"
+        },
+        {
+          "id": "S1-3",
+          "narration": "We'll explore cycles, spanning trees, and dual graphs.",
+          "manim_preset": "BULLET_POINTS"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "goal": "Cycles and spanning trees",
+      "shots": [
+        {
+          "id": "S2-1",
+          "narration": "A cycle is a path that loops back to its starting point, while a spanning tree connects all vertices without forming any cycles.",
+          "manim_preset": "GEOM_DRAW"
+        },
+        {
+          "id": "S2-2",
+          "narration": "Imagine Randolph only purchasing edges that connect to new vertices to prevent cycles.",
+          "manim_preset": "TRANSFORM"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "goal": "Dual graph construction",
+      "shots": [
+        {
+          "id": "S3-1",
+          "narration": "The dual graph features a vertex for each face, with edges crossing the original edges. The outer face is represented as a point at infinity.",
+          "manim_preset": "GEOM_DRAW",
+          "notes": "Draw faces → place dots → connect via edge midpoints"
+        },
+        {
+          "id": "S3-2",
+          "narration": "Edges in primal and dual represent the same entity; cycles correspond to connected components in duality.",
+          "manim_preset": "BULLET_POINTS"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "goal": "Dual spanning tree phenomenon",
+      "shots": [
+        {
+          "id": "S4-1",
+          "narration": "If Randolph has a spanning tree, Mortimer can't cross those edges.",
+          "manim_preset": "TRANSFORM"
+        },
+        {
+          "id": "S4-2",
+          "narration": "The leftover edges create a spanning tree in the dual, connecting all faces without forming any cycles.",
+          "manim_preset": "GEOM_DRAW"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "goal": "Finish: count in trees",
+      "shots": [
+        {
+          "id": "S5-1",
+          "narration": "In any tree, the number of vertices |V| equals the number of edges |E| plus one: each edge introduces one new vertex.",
+          "manim_preset": "BULLET_POINTS"
+        },
+        {
+          "id": "S5-2",
+          "narration": "The primal tree covers vertices, while the dual tree covers faces. Combining these counts results in V - E + F = 2.",
+          "manim_preset": "FORMULA_REVEAL"
+        }
+      ]
+    }
+  ],
+  "style": {
+    "tone": "mentor",
+    "pace": "medium"
+  }
+}
