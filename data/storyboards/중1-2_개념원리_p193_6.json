@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p193_6",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 각기둥의 겉넓이를 구하시오. \n\u0015ADN\n\u0017ADN\n\u0017ADN \u0017ADN\n\u0016ADN\n\u0016ADN\n\u0016ADN\n\u0016ADN\n\u0012\u0013ADN\n21`cm\n10`cm\n13`cm\n10`cm\n20`cm\n17`cm\n12`cm\n8`cm\n•(기둥의 겉넓이)\n =(밑넓이)_2+(옆넓이)\n \u0007(기둥의 옆넓이) \n▶\n=\u0007(밑면의 둘레의 길이) \n_(높이)\n•겉넓이를 구할 때\n \u0007⇨ ‌\u0007전개도를 이용하면 편리\n하다.\n2. 입체도형의 겉넓이와 부피 193"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

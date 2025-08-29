@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p52_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "익히기\n정답과 풀이 p.13\n08\n직사각형 모양의 종이를 접은 경우\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

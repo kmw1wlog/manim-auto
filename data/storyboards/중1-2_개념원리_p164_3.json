@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p164_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "1\n보충\n학습\n모든 면이 합동이라고 해서 정다면체가 되지는 않는다. \n예를 들어, 오른쪽 입체도형은 모든 면이 합동인 정삼각형이지만 꼭짓점 A에 \n모인 면의 개수가 3개, 꼭짓점 B에 모인 면의 개수가 4개로 같지 않다. 즉, 한 \n꼭짓점에 모인 면의 개수가 다르므로 정다면체가 아니다.\n\"\n#\n164 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

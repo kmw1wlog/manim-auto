@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p247_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽은 지석이네 반 학생 35명이 하루 동안 휴\n대폰으로 보낸 메시지의 건수를 조사하여 나타낸 \n도수분포다각형인데 일부가 얼룩져 보이지 않는\n다. 하루 동안 휴대폰으로 보낸 메시지가 25건 이\n상 30건 미만인 학생 수가 30건 이상 35건 미만인 \n학생 수의 2배일 때, 두 계급의 학생 수를 각각 구\n하시오.\b\n0\n2\n4\n6\n8\n10\n5 10 15 20 25\n35\n30\n(건)\n(명)\n1. 자료의 정리와 해석 247"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

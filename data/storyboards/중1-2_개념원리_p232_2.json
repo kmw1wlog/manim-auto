@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p232_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": ", 3\n1\n02\n도수분포표\n232 IV. 통계"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

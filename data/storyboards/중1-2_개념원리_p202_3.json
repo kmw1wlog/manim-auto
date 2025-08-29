@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p202_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 127쪽\n오른쪽 그림과 같은 원뿔에 대하여 다음을 구하시오.\n⑴ 원뿔의 겉넓이 \n⑵ 전개도에서 부채꼴의 중심각의 크기\n15\u0000cm\n12\u0000cm\n9\u0000cm\n풀이\n⑴ (밑넓이)=p_9Û`=81p(cmÛ`)\n \n(옆넓이)=(부채꼴의 넓이)=p_9_15=135p(cmÛ`)\n  ∴ (겉넓이)=81p+135p=216p(cmÛ`)\n⑵ (부채꼴의 호의 길이)=2p_9=18p(cm)\n \n부채꼴의 중심각의 크기를 xù라 하면 \n \n2p_15_;36{0;=18p    ∴ x=216\n \n따라서 전개도에서 부채꼴의 중심각의 크기는 216ù이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

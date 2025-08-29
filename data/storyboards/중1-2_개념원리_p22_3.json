@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p22_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 그림에서 x, y의 값을 각각 구하시오.\b\n⑴ \n\u0013Y±\f\u0012\u0011±\n\u0014\u0011±\nZ±\n \n⑵ \nY±\f\u0014\u0011±\nZ±\u000e\u0013\u0011±\n\u0016\u0011±\n•(평각)=180ù, (직각)=90ù\n•\u0007맞꼭지각의 크기는 서로 같다.\n ⇨ ‌\u0007주어진 각을 교각으로 갖\n는 두 직선을 먼저 찾은 \n후, 주어진 각과 마주 보\n는 각이 맞꼭지각으로 그 \n크기가 같음을 이용한다.\n05\n각의 크기의 비가 주어진 경우 각의 크기 구하기\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

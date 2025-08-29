@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p59_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "어려울 수 있지만 내신 만점을 향하여 자신감을 가지고 도전해 보자.\n실력 up\n3\n정답과 풀이 p.16\n03 \n다음 중 공간에서 서로 다른 세 직선 l, m, n과 서로 다른 세 평면 P, Q, R에 대한 설명으로 옳지 \n않은 것은?\n① l⊥P, m⊥P이면 lm이다. \n② lm, ln이면 mn이다.\n③ P⊥Q, QR이면 P⊥R이다. \n④ P⊥Q, Q⊥R이면 P⊥R이다.\n⑤ l⊥P, PQ이면 l⊥Q이다.\b\n01 \n오른쪽 그림은 직육면체를 세 점 P, Q, R를 지나는 평면으로 잘라서 만\n든 입체도형이다. 이 입체도형에서 모서리를 연장한 직선을 그었을 때 면 \nDEFG에 수직인 직선의 개수를 x개, 직선 PQ와 꼬인 위치에 있는 직선\n의 개수를 y개, 직선 BP와 평행한 면의 개수를 z개라 할 때, x+y+z의 \n값을 구하시오.\b\n#\n\"\n1\n3\n2\n%\n$\n(\n'\n&\n02 \n오른쪽 그림의 전개도로 만든 정육면체에서 CMÓ과 FHÓ의 위치 관계\n를 말하시오.\b\nA\nB\nC\nD\nJ\nI\nF\nE\nH\nG\nK\nL\nM\nN\n04 \n오른쪽 그림에서 lm, ∠CAB : ∠ABD=3 : 2이고 ADÓ, BCÓ는 각각 \n∠CAB, ∠ABD의 이등분선이다. 이때 ∠ADB-∠ACB의 크기를 구하\n시오.\b\nD\nC\nA\nB\nl\nm\n05 \n오른쪽 그림에서 lm이고 ∠PQS=3∠SQR일 때, ∠x의 크기를 구하\n시오.\b\nM\nY\nN\n4\n3\n\u0017\u0011±\n1\n\u0012\u0017±\n2\n2. 위치 관계 59"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

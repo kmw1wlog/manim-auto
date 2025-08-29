@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p140_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 90쪽\n오른쪽 그림과 같이 반지름의 길이가 9`cm이고, 호의 길이가 \n3p`cm인 부채꼴에서 다음을 구하시오.\n⑴ ∠AOB의 크기\n⑵ 부채꼴 AOB의 넓이\n\u001aADN\n0\n\"\n#\n\u0014L<DN\n풀이\n⑴ ∠AOB=xù라 하면 2p_9_;36{0;=3p    ∴ x=60\n \n따라서 ∠AOB의 크기는 60ù이다.\n⑵ (부채꼴 AOB의 넓이)=;2!;_9_3p=:ª2¦:p(cmÛ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

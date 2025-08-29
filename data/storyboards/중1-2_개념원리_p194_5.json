@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p194_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 그림과 같은 각기둥의 부피를 구하시오.\n⑴ \n\u0012\u0014\u0003DN\n\u0012\u0011\u0003DN\n\u0012\u0013\u0003DN\n\u0016\u0003DN\n \n⑵ \n\u0015\u0003DN\n\u0012\u0013\u0003DN\n\u001a\u0003DN\n\u0016\u0003DN\n\u0017\u0003DN\n\b\n(기둥의 부피)\n=(밑넓이)_(높이)\n8\u0000cm\n5\u0000cm\n3\u0000cm\n194 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

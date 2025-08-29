@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p38_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": ", 3 ~ 6\n1\n02\n공간에서 직선과 평면의 위치 관계\n직선과 평면이 \n만나지 않는 경우\n직선과 평면이 \n만나는 경우\n1\nM\n교점\n\"\n1\nM\n1\nM\n38 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

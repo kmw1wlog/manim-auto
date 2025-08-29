@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p28_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "2\n정답과 풀이 p.6\n09 다음 시각에서 시침과 분침이 이루는 각 중 작은 \n각의 크기를 구하시오.\n⑴ 1시 30분\n⑵ 4시 35분\b\n12 오른쪽 그림과 같은 사\n다리꼴 ABCD의 넓\n이가 28`cmÛ`일 때, 점 \nA에서 BC ê까지의 거\n리는?\n① 2`cm \n② 3`cm \n③ 4`cm\n④ 5`cm \n⑤ 6`cm\b\n9`cm\n5`cm\nA\nD\nB\nC\n10 오른쪽 그림에서 \na：b=4：5일 때, ∠x의 \n크기는?\n① 6ù \n② 8ù\n③ 10ù \n④ 12ù\n⑤ 14ù\b\na\nx\nb\n11 오른쪽 그림에서 x, y의 \n값을 각각 구하시오.\b\nx±-20±\nx±+10±\nx±-15±\n2x±+25±\nx±\ny±\n08 오른쪽 그림에서 \n`ABê⊥OP³, \n \n∠AOQ=6∠POQ, \b\n \n∠QOB=3∠QOR일 때, \n∠POR의 크기를 구하시오.\b\n\"\n#\n3\n2\n1\n0\n07 오른쪽 그림에서 \n∠AOC= 2\n3 ∠AOD, \n∠EOB= 2\n3 ∠DOB일 \n때, ∠COE의 크기를 구하시오.\b\n#\n\"\n%\n$\n&\n0\n28 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

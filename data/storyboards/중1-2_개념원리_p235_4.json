@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p235_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음은 민지네 반 남학생 30명의 멀리뛰기 기록을 조사하여 나타낸 자료이다. \n계급의 크기를 10`cm로 하여 도수분포표를 완성하시오.\b\n( 단위 : cm )\n200\n190\n185\n195\n195\n195\n198\n190\n200\n208\n190\n184\n185\n210\n205\n210\n198\n215\n205\n190\n190\n195\n180\n225\n235\n200\n200\n215\n210\n215\n기록 ( cm )\n학생 수 (명)\n합계\n각 계급에 속하는 자료의 개수\n를 셀 때, , , \n, \n, \n 또는 \n, , , , \n 을 사용하면 편\n리하다. \n1. 자료의 정리와 해석 235"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

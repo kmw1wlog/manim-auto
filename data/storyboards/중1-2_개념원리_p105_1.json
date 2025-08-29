@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p105_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "1. 다각형\n개념원리 \n이해\n⑴ ‌\u0007△ABC에서 변 BC의 연장선 위에 점 D를 잡으면 ∠ACD가 생긴\nC\n%\n\"\n외각\n$\n\"\nB\n#\n∠B\f∠C\n다. 이 각을 ∠C의 외각이라 한다.\n⑵ ‌\u0007삼각형의 한 외각의 크기는 그와 이웃하지 않는 두 내각의 크기의 합\n과 같다.\n⑶ 삼각형의 세 외각의 크기의 합은 360ù이다.\n▶\n▶‌\u0007∠a+∠BAE=180ù, ∠b+∠CBF=180ù, ∠c+∠ACD=180ù\b\n \n이므로 \n \n∠a+∠b+∠c+∠BAE+∠CBF+∠ACD=540ù \n \n180ù+∠BAE+∠CBF+∠ACD=540ù \n \n∴ (외각의 크기의 합)\u0007=∠BAE+∠CBF+∠ACD=360ù\n ‌\u0007오른쪽 그림에서 ∠x의 크기는 \n∠x=50ù+60ù=110ù\n \n\"\n#\n'\n$ %\n&\nB\nC\nD\n\"\n\u0017\u0011±\n\u0016\u0011±\n#\n$\nY\n삼각형의 내각과 외각 사이에는 어떤 관계가 있는가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

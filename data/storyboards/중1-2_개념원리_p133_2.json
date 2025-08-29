@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p133_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 87쪽\n오른쪽 그림의 반원 O에서 ∠BOC=30ù, µ BC=5`cm, \n \nADÓOÕCÕ일 때, µAD의 길이를 구하시오. \n \n\"\n0\n#\n%\n\u0014\u0011±\n\u0016ADN\n$\n풀이\nADÓOÕCÕ이므로 ∠OAD=∠BOC=30ù(동위각)\nODÓ를 그으면 OAÓ=ODÓ이므로 \n \n△ODA는 이등변삼각형이다.\n∴ ∠ODA=∠OAD=30ù\n△ODA에서 ∠AOD=180ù-(30ù+30ù)=120ù\n이때 호의 길이는 중심각의 크기에 정비례하므로 \n120：30=µAD：5, 4：1=µAD：5    ∴ µAD=20(cm)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

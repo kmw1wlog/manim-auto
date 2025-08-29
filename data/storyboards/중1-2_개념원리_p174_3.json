@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p174_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 중 원뿔대를 한 평면으로 자를 때 생기는 단면의 모양이 될 수 없는 것은?\n① \n \n② \n \n③ \n \n④ \n \n⑤ \n\b\n원뿔을 여러 가지 방향으로 잘\n라 본다.\n03\n회전체의 단면의 모양 (1)\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p167_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 108쪽\n오른쪽 전개도로 만든 정다면체에 대하여 다음을 구하시오.\n⑴ 정다면체의 이름 \n⑵ 꼭짓점의 개수\n⑶ 모서리의 개수 \n⑷ 한 꼭짓점에 모인 면의 개수 \n⑸ 꼭짓점 A와 겹치는 점 \n⑹ CDÓ와 겹치는 모서리\n(\n\"\n$\n#\n%\n+\n*\n)\n&\n'\n풀이\n주어진 전개도로 정다면체를 만들면 오른쪽 그림과 같다.\n⑴ 면의 개수가 8개이므로 정팔면체\n⑵ 6개    ⑶ 12개\n⑷ 4개    ⑸ 점 I     ⑹ FGÓ"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

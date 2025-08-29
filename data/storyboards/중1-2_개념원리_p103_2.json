@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p103_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 68쪽\n한 꼭짓점에서 그을 수 있는 대각선의 개수가 9개인 다각형의 대각선의 개수를 구하시\n오. \n풀이\n구하는 다각형을 n각형이라 하면\nn-3=9    ∴ n=12\n따라서 구하는 다각형은 십이각형이므로 십이각형의 대각선의 개수는 12_(12-3) \n2\n=54(개)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

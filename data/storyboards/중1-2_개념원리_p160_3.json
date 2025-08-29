@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p160_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "면의 개수가 6개인 각뿔의 모서리의 개수를 a개, 꼭짓점의 개수를 b개라 할 때, \na, b의 값을 각각 구하시오.\b\nn각뿔대의\n( 면의 개수：n+2\n{ 모서리의 개수：3n\n9 꼭짓점의 개수：2n\n03\n다면체의 모서리, 꼭짓점의 개수\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

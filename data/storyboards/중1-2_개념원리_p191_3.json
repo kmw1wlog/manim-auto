@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p191_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "하기\n개념원리\n정답과 풀이 p.61\n01\n (기둥의 겉넓이)\n \n=( \n )_2+( \n )\n \n다음 삼각기둥의 전개도에서  안에 들어갈 각 부분의 길이를 써넣고, 겉넓\n이를 구하시오.\n\u0012\u0011ADN\n\u0012\u0017ADN\nADN\n\u0019ADN\n\u0017ADN\n\u0017ADN\nADN\nADN\n⑴ (밑넓이)= 1\n2 _6_\n=\n(cmÛ`)\n⑵ (옆넓이)=(6+\n+\n)_\n=\n(cmÛ`)\n⑶ (겉넓이)=\n_2+\n=\n(cmÛ`)\n03\n 원기둥의 전개도에서 \n \n(직사각형의 가로의 길이)\n \n=( \n )\n \n다음 원기둥의 전개도에서  안에 들어갈 각 부분의 길이를 써넣고, 겉넓이\n를 구하시오.\nDN\n\u0015\u0003DN\n\u0015\u0003DN\n\u001a\u0003DN\nDN\n⑴ (밑넓이)=p_\n Û`=\n(cmÛ`)\n⑵ (옆넓이)=\n_\n=\n(cmÛ`)\n⑶ (겉넓이)=\n_2+\n=\n(cmÛ`)\n02 \n다음 그림과 같은 각기둥의 겉넓이를 구하시오.\n⑴ \n8`cm\n5`cm\n4`cm\n5`cm\n6`cm\n \n \n⑵ \n4`cm\n6`cm\n3`cm\n\b\n04 \n다음 그림과 같은 원기둥의 겉넓이를 구하시오.\n⑴ \n2`cm\n4`cm\n \n \n⑵ \n6`cm\n4`cm \b\n2. 입체도형의 겉넓이와 부피 191"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p137_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "반지름의 길이가 r, 중심각의 크기가 xù인 부채꼴의 호의 길이를 l, 넓이를 \n \nS라 하면\n⑴ l=2pr_;36{0;\n⑵ S=prÛ`_;36{0; \n0\nS\nY±\nM\n4\n원의 둘레의 길이\n원의 넓이\n ‌\u0007반지름의 길이가 8`cm이고 중심각의 크기가 30ù인 부채꼴의 호의 길이 l과 \n넓이 S를 구하면 \n l=2p_8_;3£6¼0;=;3$;p(cm)\n S=p_8Û`_;3£6¼0;=:Á3¤:p(cmÛ`)\n\u0019ADN\n\u0014\u0011±\n부채꼴의 호의 길이와 넓이는 어떻게 구하는가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

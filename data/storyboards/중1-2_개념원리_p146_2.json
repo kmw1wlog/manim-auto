@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p146_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "정답과 풀이 p.46\n04 오른쪽 그림의 원 O에서 \n \n∠AOD=30ù이고 \nµAB, µ BC, µ CD의 길이가 \n모두 같을 때, ∠ACD의 \n크기를 구하시오.\b\n0\n\"\n\u0014\u0011±\n$\n%\n&\n#\n06 다음을 구하시오.\n⑴ ‌\u0007호의 길이가 3\n2 p`cm, 넓이가 3p`cmÛ`인 부채\n꼴의 반지름의 길이\n⑵ ‌\u0007호의 길이가 6p`cm, 중심각의 크기가 72ù인 \n부채꼴의 넓이\n⑶ ‌\u0007호의 길이가 p`cm, 넓이가 2p`cmÛ`인 부채꼴\n의 중심각의 크기\b\n02 오른쪽 그림에서 BCÓ는 원 \nO의 지름이고 ABÓCDÓ, \nµAC=16`cm, \n \n∠ABC=40ù일 때, \nµ CD의 길이를 구하시오.\b\n0\n\"\n$\n%\n#\n\u0015\u0011±\n\u0012\u0017\u0003DN\n01 오른쪽 그림의 원 O에서 \nPAÓ=OAÓ, \n \n∠BOC=90ù, \n \nµAB=2p`cm일 때, 원 \nO의 반지름의 길이는?\n① 4`cm \n② 5`cm \n③ 6`cm\n④ 7`cm \n⑤ 8`cm\b\n\"\n#\n1\n$\n0\n03 오른쪽 그림에서 부채꼴 AOB\n의 넓이가 18`cmÛ`이고 \nµAB：µ BC：µ CA=3：5：4 \n일 때, 부채꼴 BOC와 부채꼴 \nAOC의 넓이를 구하시오.\b\n\"\n$\n#\n\u0012\u0019ADNA\n0\n05 오른쪽 그림의 원 O에\n서 점 E는 지름 AB의 \n연장선과 현 CD의 연\n장선의 교점이다. \nDOÓ=DEÓ, µ BD=2`cm일 때, µ AC의 길이를 구\n하시오.\b\n\"\n\u0013ADN\n#\n$\n%\n&\n0\n07 오른쪽 그림에서 ABÓ는 원 \nO의 지름이고 \b\nABÓ=12`cm일 때, 색칠\n한 부채꼴의 호의 길이의 \n합은?\n① 6p`cm \n② 20\n3 p`cm \n③ 25\n3 p`cm\n④ 12p`cm \n⑤ 40\n3 p`cm\b\n\"\n#\n0\n\u0017\u0011±\n\u0016\u0016±\n\u0014\u0011±\n\u0017\u0016±\n146 II. 평면도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

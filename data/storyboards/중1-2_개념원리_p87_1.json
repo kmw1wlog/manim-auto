@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p87_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "정답과 풀이 p.22\n05 다음 중 △ABC가 하나로 정해지는 것을 모두 고\n르면? (정답 2개)\n① ABÓ=6`cm, BCÓ=7`cm, CAÓ=13`cm\n② ABÓ=5`cm, BCÓ=8`cm, ∠B=65ù\n③ ABÓ=8`cm, BCÓ=7`cm, ∠A=55ù\n④ ABÓ=10`cm, ∠A=50ù, ∠B=100ù\n⑤ ABÓ=5`cm, ACÓ=7`cm, ∠C=40ù\b\n06 삼각형의 세 변의 길이가 x, 3x, 3x-4일 때, x\n의 값의 범위를 구하시오.\b\n04 다음과 같이 세 변의 길이가 주어질 때, 삼각형을 \n작도할 수 있는 것은?\n① 3`cm, 3`cm, 6`cm\n② 3`cm, 5`cm, 8`cm\n③ 4`cm, 4`cm, 5`cm\n④ 4`cm, 5`cm, 9`cm\n⑤ 5`cm, 6`cm, 12`cm\b\n02 다음 그림은 ∠XOY와 크기가 같은 각을 작도한 \n것이다. 보기 중 옳지 않은 것을 고르시오.\b\n\"\n#\n9\n:\n㉢ \n㉠\n㉤ \n㉣ \n㉡ \n0\n$\n%\n2\n1\n \nㄱ. OAÓ=PDÓ \nㄴ. OBÓ=CDÓ\nㄷ. OAÓ=OBÓ \nㄹ. ABÓ=CDÓ\nㅁ. ‌\u0007작도 순서는 ㉡ → ㉤ → ㉠ → ㉣ → ㉢이\n다.\n보기\n01 작도에 대한 다음 설명 중 옳지 않은 것은?\n① 원을 그릴 때에는 컴퍼스를 사용한다.\n② ‌\u0007선분을 연장할 때에는 눈금 없는 자를 사용한\n다.\n③ 작도할 때에는 각도기를 사용하지 않는다.\n④ ‌\u0007선분의 길이를 다른 직선에 옮길 때에는 눈금 \n없는 자를 사용한다.\n⑤ ‌\u0007두 점을 잇는 선분을 그릴 때에는 눈금 없는 \n자를 사용한다.\b\n03 오른쪽 그림은 직선 l 위\n에 있지 않은 한 점 P를 \n지나고 직선 l과 평행한 \n직선 m을 작도한 것이\n다. 다음 중 옳지 않은 것\n은?\n① ACÓ=PQÓ \n \n② BCÓ=QRÓ\n③ PRÓ=QRÓ \n \n④ AC ê PR ê\n⑤ ∠BAC=∠QPR\b\nl\nm\nB\nA\nC\nR\nQ\nP\n3. 작도와 합동 87"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

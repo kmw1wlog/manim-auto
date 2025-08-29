@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p195_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 입체도형의 겉넓이와 부피를 구하시오. \b\n120±\n5\u0000cm 5\u0000cm\n10\u0000cm\n5\u0000cm\n2p_5_\n(cm)\n360\n120 = 3\n10p\n(호의▶길이)=\n6`cm\n6`cm\n10`cm\n60±\n•원의 반지름의 길이가 r일 때\n  ⇨ ‌\u0007(원의 둘레의 길이)=2pr\b\n(원의 넓이)=prÛ`\n•\u0007반지름의 길이가 r, 중심각의 \n크기가 xù인 부채꼴의 호의 \n길이를 l, 넓이 S라 하면\nr\nl\nS\nx±\n  ⇨ l=2pr_;36{0;\n    S=prÛ`_;36{0;\n\u0016ADN\nIADN\n2. 입체도형의 겉넓이와 부피 195"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

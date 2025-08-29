@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p119_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 ∠a+∠b+∠c+∠d+∠e+∠f의 크\n기를 구하시오. \b\nb\n∠a+∠e\n∠b+∠f\na\nf\ne\nc\nd\n주어진 도형에서 적당한 삼각형\n을 찾아 삼각형의 외각의 성질\n을 이용하여 다각형에서 각의 \n크기를 구한다.\nCD\nE\nF\nB\nG\n1. 다각형 119"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

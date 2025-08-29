@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p52_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같이 종이 테이프를 접었다. \n \n∠DAB=70ù일 때, ∠x의 크기를 구하시오. \b\nY\nYY\nZ\n\u0012\u0014\u0011±\n#\n\"\n$\n$\b\nB\nA\nE\nD\nC\n70ù\nx\n접은 각\n엇각\n폭이 일정한 종이 테이프는 마\n주 보는 변이 평행하므로 엇각\n과 접은 각의 크기는 각각 같다.\n07\n평행선에서 각의 크기 구하기\n- 평행한 보조선을 긋는 경우 (3)\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

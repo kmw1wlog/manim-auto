@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p111_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 72쪽\n오른쪽 그림에서 ∠x의 크기를 구하시오.\n#\n\u0019\u0019±\nY\n$\n\"\n%\n\u0013\u0014±\n\u0013\u0017±\n풀이\n오른쪽 그림과 같이 BCÓ를 그으면 △ABC에서\n∠DBC+∠DCB=180ù-(88ù+23ù+26ù)=43ù\n△DBC에서 \n∠x=180ù-(∠DBC+∠DCB)=180ù-43ù=137ù\n다른풀이\n∠x=23ù+88ù+26ù=137ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

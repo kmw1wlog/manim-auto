@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p19_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "하기\n개념원리\n정답과 풀이 p.3\n04\n 맞꼭지각의 크기는 서로 \n .\n \n다음 그림에서 ∠a, ∠b, ∠c의 크기를 각각 구하시오.\n⑴ \na\nb\nc\n55ù\n \n⑵ \nc\nb\na\n45ù\n30ù\n02\n 각의 크기에 따른 각의 분류\n \n(평각)=\n \n(직각)=\n \n<(예각)<\n \n<(둔각)<\n \n다음 각이 해당하는 칸에 ○표를 써넣으시오.\n각\n60ù\n110ù\n45ù\n90ù\n30ù\n180ù\n125ù\n평각\n직각\n예각\n둔각\n01 \n오른쪽 그림에서 ∠x, ∠y, ∠z를 점 A, B, C, D\n를 사용하여 각각 기호로 나타내시오.\nC\nA\nB\nD\nx\ny\nz\n03\n 맞꼭지각이란?\n \n오른쪽 그림과 같이 세 직선이 한 점 O에서 만날 때, 다\n음 각의 맞꼭지각을 구하시오.\n⑴ ∠AOE\n⑵ ∠AOD\n⑶ ∠BOE\b\n\"\n#\n$\n%\n&\n'\n0\n05\n 두 직선이 서로 직교할 때, 한 직선\n은 다른 직선의 \n이다.\n \n오른쪽 그림에서 ∠COB=90ù일 때,  안에 알맞은 기\n호 또는 말을 써넣으시오.\n⑴ AB ê`\n `CD ê \n⑵ 점 D에서 AB ê에 내린 수선의 발은 점 \n이다.\n⑶ AB ê는 CD ê의 \n이고, CD ê는 AB ê의 \n이다.\n\"\n#\n$\n%\n0\n1. 기본 도형 19"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

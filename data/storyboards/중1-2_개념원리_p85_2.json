@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p85_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 55쪽\n오른쪽 그림에서 △ABC는 정삼각형이고, ADÓ=BEÓ=CFÓ일 \n \n때, 다음 중 옳지 않은 것은?\n① AFÓ=CEÓ \n② DFÓ=DEÓ\n③ ∠DEB=∠FDA \n④ ∠AFD=∠CEF\n⑤ ∠DAF=∠DEB \nA\nB\nC\nE\nF\nD\n풀이\n△ADF와 △BED와 △CFE에서 ADÓ=BEÓ=CFÓ, AFÓ=BDÓ=CEÓ, ∠A=∠B=∠C=60ù \n∴ △ADFª△BEDª△CFE(SAS 합동)\n따라서 DFÓ=DEÓ, ∠DEB=∠FDA, ∠AFD=∠CEF, ∠DAF=∠EBD이므로 옳지 않은 것\n은 ⑤이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

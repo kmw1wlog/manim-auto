@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p46_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "2. 위치 관계\n개념원리 \n이해\n평행한 두 직선 l, m이 다른 한 직선 n과 만날 때\n⑴ 동위각의 크기는 서로 같다. ⇨ lm이면 ∠a=∠b\n⑵ 엇각의 크기는 서로 같다. ⇨ lm이면 ∠b=∠c\n▶\n▶맞꼭지각의 크기는 항상 같지만 동위각, 엇각의 크기는 두 직선이 평행할 때만 같다.\n설명⑵ 두 직선이 평행하면 엇각의 크기는 서로 같다.\n \n   오른쪽 그림에서 lm이면 \b\n \n 동위각의 크기는 서로 같으므로 ∠a=∠b \nyy㉠\n \n 또, ∠a와 ∠c는 맞꼭지각이므로 ∠a=∠c \nyy㉡\n \n   ㉠, ㉡에서 ∠b=∠c\n ‌\u0007오른쪽 그림에서 lm일 때, ∠x+∠y의 크기를 구해 보자. \n \n두 직선이 평행할 때, 동위각과 엇각의 크기는 각각 같으므로\n ∠x=60ù(동위각), ∠y=70ù(엇각)\n ∴ ∠x+∠y=60ù+70ù=130ù\nm\nn\na\nc\nb\nl\nN\nM\nB\nD\nC\n\u0018\u0011±\n\u0017\u0011±\nM\nN\nY\nZ\n평행선과 동위각, 엇각은 어떤 관계가 있는가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

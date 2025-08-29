@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p223_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "점을 해결하기 위해 만들\n어진 큐-드럼(Q-DRUM)은 어린아이도 한 번에 많은 양의 물\n을 쉽게 운반할 수 있도록 디자인되었다. 오른쪽 그림과 같이 구멍\n이 뚫린 원기둥 모양인 큐-드럼의 부피를 구하시오.\b\n80`cm\n20`cm\n10`cm\n2. 입체도형의 겉넓이와 부피 223"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

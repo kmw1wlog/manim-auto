@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p102_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "정팔각형에 대한 다음 설명 중 옳지 않은 것을 모두 고르면? (정답 2개)\n① 변의 개수는 8개이다.\n② 모든 내각의 크기가 같다.\n③ 모든 외각의 크기가 같다.\n④ 모든 대각선의 길이가 같다.\n⑤ 한 꼭짓점에서 내각의 크기와 외각의 크기의 합은 360ù이다.\b\n정다각형 \n \n⇨ ‌\u0007모든 변의 길이가 같고 모든 \n내각의 크기가 같은 다각형\n102 II. 평면도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

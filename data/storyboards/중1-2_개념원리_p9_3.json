@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p9_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "~4\n4\nM\n\"\n#\n\"#\n\"#\n직선\n직선 M\n\u001c1\u001d\n\u001c1\u001d\n⑴ ‌\u0007반직선 AB(AB³ )：직선 AB 위의 한 점 A에서 시작하여 점 B의 방\n향으로 한없이 뻗어 나가는 직선의 일부분을 반직선 AB라 하고, 기호\n로 AB³와 같이 나타낸다.\n⑵ ‌\u0007같은 반직선：시작점과 뻗어 나가는 방향이 모두 같을 때, 같은 반직선이 \n \n라 한다.\n\"\n0\n#\n ⇨ OA³=OB³, OA³+AO³\n 오른쪽 그림과 같은 한 직선 위의 세 점 A, B, C에 대하여 \b\n ⑴ AB³=AC³\n ⑵ BA³+BC³\n ⑶ AB³+BC³ \nOA³\n뻗어 나가는\n방향\n시작점\n#\n\"\n$\n⇦ 시작점과 뻗어 나가는 방향이 모두 같다. \n⇦ 시작점(B)은 같지만 뻗어 나가는 방향이 다르다. \n⇦ 뻗어 나가는 방향(`Ú)은 같지만 시작점이 다르다.\n반직선이란 무엇인가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

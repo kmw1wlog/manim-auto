@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p202_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 126쪽\n오른쪽 그림과 같이 밑면은 한 변의 길이가 5`cm인 정사각형이고, \n \n옆면은 높이가 6`cm인 이등변삼각형으로 이루어진 정사각뿔의 \n겉넓이를 구하시오.\n \n5\u0000cm\n5\u0000cm\n6\u0000cm\n풀이\n(밑넓이)=5_5=25(cmÛ`), (옆넓이)={;2!;_5_6}_4=60(cmÛ`)\n∴ (겉넓이)=(밑넓이)+(옆넓이)=25+60=85(cmÛ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

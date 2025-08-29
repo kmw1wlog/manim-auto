@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p44_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "공간에 있는 서로 다른 세 직선 l, m, n과 서로 다른 세 평면 P, Q, R에 대하\n여 다음 중 옳지 않은 것을 모두 고르면? (정답 2개)\n① lm, mn이면 ln이다.\n② lm, m⊥n이면 l⊥n이다.\n③ P⊥Q , PR이면 Q⊥R이다.\n④ lP, lQ이면 PQ이다.\n⑤ l⊥P, lQ이면 P⊥Q이다. \b\nm\nl\nP\n수직으로 만난다.\nP\nm\nl\n평행하다.\n직육면체를 그려서 각 조건에 \n따른 위치 관계를 생각해 본다. \n이때 각 면을 평면으로, 각 모서\n리를 직선으로 생각한다.\n44 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

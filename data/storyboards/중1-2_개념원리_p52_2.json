@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p52_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 37쪽\n오른쪽 그림과 같이 폭이 일정한 종이 테이프를 접었을 때, \n \n∠y-∠x의 크기를 구하시오.\nY\nZ\n\u0012\u0014\u0011±\n풀이\n오른쪽 그림에서 C'BÓACÓ이므로 ∠ABC'=∠BAC=∠x (엇각)\n이때 평각의 크기는 180ù이므로 ∠x+130ù=180ù    ∴ ∠x=50ù\n또, 접은 각의 크기는 같으므로 ∠C'AB=∠BAC=∠x=50ù\n삼각형의 세 내각의 크기의 합은 180ù이므로\n∠x+∠x+∠y=180ù, 100ù+∠y=180ù    ∴ ∠y=80ù\n∴∠y-∠x=80ù-50ù=30ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

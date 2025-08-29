@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p239_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": ", 3\n1\n<도수분포표>\n몸무게 (kg)\n도수 (명)\n40이상`~`50미만\n2\n50\n`~`60\n11\n60\n`~`70\n13\n70\n`~`80\n4\n합계\n30\n<히스토그램>\n(kg)\n10\n5\n0\n40\n50 60 70 80\n(명)\n⇨\n1. 자료의 정리와 해석 239"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

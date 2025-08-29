@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p119_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 77쪽\n오른쪽 그림에서 ∠a+∠b+∠c+∠d+∠e+∠f의 크기를 \n구하시오. \n \nC\nB\nG\nF\nD\nE\n풀이\n삼각형의 외각의 성질을 이용하면 오른쪽 그림과 같으므로\n∠a+∠b+∠c+∠d+∠e+∠f\n=(사각형의 내각의 크기의 합)\n=360ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

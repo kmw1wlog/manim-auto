@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p54_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "정답과 풀이 p.14\n02 다음 중 한 평면 위에 있는 두 직선의 위치 관계\n가 될 수 없는 것은?\n① 수직이다. \n \n② 일치한다.\n③ 평행하다. \n \n④ 꼬인 위치에 있다.\n⑤ 한 점에서 만난다.\b\n03 오른쪽 그림의 직사각형 \nABCD에 대한 설명 중 \n옳지 않은 것은?\n① ABÓCDÓ\n② ABÓ⊥BCÓ\n③ ADÓBCÓ\n④ ADÓ⊥CDÓ\n⑤ BDÓ⊥BCÓ\b\nA\nB\nD\nC\n01 다음 중 오른쪽 그림에 대\n한 설명으로 옳지 않은 것\n을 모두 고르면? \b\n \n\b\n(정답 2개)\n① ‌\u0007점 A는 평면 P 위에 있다.\n② 점 B는 직선 l 위에 있지 않다.\n③ 점 C는 직선 l 위에 있지 않다.\n④ 평면 P는 점 C를 포함하지 않는다.\n⑤ 평면 P는 점 D를 포함하지 않는다.\b\nl\nP\nB\nC\nA\nD\n04 오른쪽 그림과 같은 삼각기\n둥에서 모서리 AB와 만나는 \n모서리의 개수를 a개, 평행\n한 모서리의 개수를 b개라 \n할 때, a+b의 값을 구하시\n오.\b\nA\nD\nC\nF\nB\nE\n05 오른쪽 그림의 직육면체\n에서 꼬인 위치에 있는 \n모서리끼리 짝지어진 것\n을 보기에서 모두 고르시\n오. \b\nㄱ. ABÓ와 EHÓ \nㄴ. AEÓ와 EFÓ\nㄷ. BCÓ와 EHÓ \nㄹ. FGÓ와 DHÓ\n보기\n\"\n#\n$\n%\n&\n'\n(\n)\n06 오른쪽 그림과 같은 삼각\n기둥에서 ADÓ와 꼬인 위\n치에 있는 모서리의 개수\n를 a개, 평행한 모서리의 \n개수를 b개라 할 때, a+b의 값은?\n① 3 \n② 4 \n \n③ 5\n④ 6 \n⑤ 7\b\nD\nA\nF\nB\nC\nE\n54 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

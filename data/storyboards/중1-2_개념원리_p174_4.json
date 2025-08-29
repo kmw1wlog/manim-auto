@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p174_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 111쪽\n다음 중 회전체와 그 회전체를 회전축을 포함하는 평면으로 자를 때 생기는 단면의 모\n양이 잘못 짝지어진 것은?\n① 구 - 원 \n② 반구 - 반원 \n 원뿔 - 직각삼각형\n④ 원기둥 - 직사각형 \n⑤ 원뿔대 - 등변사다리꼴\n풀이\n① 구 - 원 \n② 반구 - 반원 \n 원뿔 - 이등변삼각형\n  \n⇨\n \n  \n⇨\n \n  \n⇨\n④ 원기둥 - 직사각형 \n⑤ 원뿔대 - 등변사다리꼴\n  \n⇨\n \n  \n⇨\n        ∴"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

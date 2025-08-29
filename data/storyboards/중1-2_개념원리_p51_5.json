@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p51_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 그림에서 lm일 때, ∠x의 크기를 구하시오.\b\n⑴ \nx\n150ù\n30ù\nl\nm\n60ù\n \n \n⑵ \nx\n70ù\n20ù\n25ù\nl\nm\n평행선과 반대 방향으로 2번 꺾\n인 직선이 만나는 경우\n① ‌\u0007꺾인 두 점을 지나는 평행한 \n직선 2개를 긋는다.\n② ‌\u0007동위각과 엇각의 크기는 각\n각 같음을 이용한다.\n⇨ lpqm일 때\nN\nM\nQ\nR\nC\nB\nD\nC\nB\nD\n\u0014\u0013±\n\u0014\u0013±\n\u0014\u0019± \u0014\u0019±\n\u0015\u0011±\n\u0015\u0011±\nM\nQ\nR\nN\nY\n2. 위치 관계 51"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

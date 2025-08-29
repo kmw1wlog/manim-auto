@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p41_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 29쪽\n오른쪽 그림과 같은 직육면체에 대한 다음 설명 중 옳지 않은 \n것은?\n① ABÓ는 면 ABCD에 포함된다.\n② 면 ABCD와 모서리 FG는 평행하다.\n③ 면 BFGC와 모서리 CD는 수직이다.\n 면 ABCD와 평행한 모서리의 개수는 3개이다.\n⑤ 면 ABCD와 수직인 모서리의 개수는 4개이다. \n\"\n#\n$\n%\n&\n'\n(\n)\n풀이\n 면 ABCD와 평행한 모서리는 EFÓ, EHÓ, FGÓ, GHÓ의 4개이다.\n⑤ 면 ABCD와 수직인 모서리는 AEÓ, BFÓ, CGÓ, DHÓ의 4개이다.    ∴"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

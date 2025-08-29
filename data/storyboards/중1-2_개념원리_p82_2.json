@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p82_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 52쪽\n다음 보기의 삼각형 중 서로 합동인 것끼리 바르게 짝지은 것은?\nㄱ. \n10`cm\n20`cm\n60ù\nㄴ. \n12`cm\n10`cm\n9`cm\nㄷ. \n60ù\n50ù\n14`cm\nㄹ. \n10`cm\n20`cm\n30ù\nㅁ. \n60ù\n70ù\n14`cm\nㅂ. \n10`cm\n12`cm\n9`cm\n보기\n① ㄱ과 ㄷ \n ㄱ과 ㄹ \n③ ㄴ과 ㄷ \n④ ㄴ과 ㅁ \n⑤ ㄷ과 ㅂ \n풀이\nÚ ‌\u0007ㄱ과 ㄹ : 대응하는 두 변의 길이가 각각 같고, 그 끼인각의 크기가 같으므로 합동이다. \b\n \n\b\n(SAS 합동)\nÛ ㄴ과 ㅂ : 대응하는 세 변의 길이가 각각 같으므로 합동이다. (SSS 합동)\nÜ ‌\u0007ㄷ과 ㅁ : 대응하는 한 변의 길이가 같고, 그 양 끝 각의 크기가 각각 같으므로 합동이다. \b\n \n\b\n(ASA 합동)\n∴"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

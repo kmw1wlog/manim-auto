@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p14_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 13쪽\n오른쪽 그림에서 ABÓ 위에 한 점 C를 잡고 ACÓ의 중점을\n\"\n$\n#\n.\n/\n\u0012\u0013ADN\n \nM, CBÓ의 중점을 N이라 하자. ABÓ=12`cm일 때, MNÓ\n의 길이를 구하시오.\n풀이\n점 M은 ACÓ의 중점이므로 MCÓ=;2!; ACÓ, 점 N은 CBÓ의 중점이므로 CNÓ=;2!; CBÓ\n∴ MNÓ=MCÓ+CNÓ=;2!; ACÓ+;2!; CBÓ=;2!;(ACÓ+CBÓ)=;2!; ABÓ=;2!;_12=6(cm)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

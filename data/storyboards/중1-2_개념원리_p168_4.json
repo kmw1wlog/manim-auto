@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p168_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 109쪽\n오른쪽 그림과 같은 정육면체에서 두 점 P, Q는 각각 모서리 AB,\n\"\n%\n)\n(\n'\n#\n2\n1\n&\n$\n \nAD의 중점이다. 이 정육면체를 세 점 P, Q, G를 지나는 평면으로 \n자를 때 생기는 단면의 모양을 말하시오.\n \n풀이\n오른쪽 그림과 같이 정육면체를 세 점 P, Q, G를 지나는 평면으로 자르면 단면은 \nBFÓ와 DHÓ 위의 한 점을 각각 지난다.\n따라서 이때 생기는 단면은 오각형이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

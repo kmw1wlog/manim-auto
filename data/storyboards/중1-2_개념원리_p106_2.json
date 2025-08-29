@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p106_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림의 △ABC에서 ∠B, ∠C의 이등분선의 교점을 I라 하면\n⇨ ∠x=90ù+;2!;∠A\n▶\n▶∠BIC\u0007=180ù-(∠IBC+∠ICB)=180ù-;2!;(∠B+∠C)\n \n  =180ù-;2!;(180ù-∠A)=180ù-90ù+;2!;∠A=90ù+;2!;∠A\n∴ ∠x=90ù+;2!;∠A\n2. 삼각형의 한 내각의 이등분선과 한 외각의 이등분선이 이루는 각 핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

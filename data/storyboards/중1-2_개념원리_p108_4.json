@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p108_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "삼각형의 세 내각의 크기의 비가 2：3：4일 때, 가장 큰 내각의 크기와 가장 작\n은 내각의 크기의 차를 구하시오.\b\n△ABC에서\n∠A：∠B：∠C=a：b：c \n이다.\n⇨ ∠A=180ù_\na\na+b+c\n ∠B=180ù_\nb\na+b+c\n ∠C=180ù_\nc\na+b+c\n01\n삼각형의 세 내각의 크기의 합\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

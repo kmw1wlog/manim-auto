@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p118_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 75쪽\n오른쪽 그림에서 ∠x의 크기를 구하시오.\n \n\u0019\u0011±\nY\n\u0018\u0017±\n\u0012\u0011\u0011±\n\u0019\u0015±\n풀이\n외각의 크기의 합은 360ù이므로 \n \n∠x+(180ù-100ù)+84ù+76ù+80ù=360ù \n \n∠x+320ù=360ù    ∴ ∠x=40ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

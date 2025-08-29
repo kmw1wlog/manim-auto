@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p48_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "하기\n개념원리\n정답과 풀이 p.12\n04\n 평행선이 되기 위한 조건은?\n \n다음 그림에서 두 직선 l, m이 평행하면 표, 평행하지 않으면 _표를 하\n시오.\n⑴ \n40ù\n40ù\nm\nl\n ⑵ \n60ù\n55ù\nm\nl\n ⑶ \n45ù\n135ù\nm\nl\n      (\n) \n      (\n) \n      (\n)\n03\n 평행한 두 직선이 다른 한 직선과 만\n날 때, \n 의 크기와 \n 의 크기는 각각 같다.\n \n다음 그림에서 lm일 때, ∠x, ∠y의 크기를 각각 구하시오.\n⑴ \nY\nZ\n\u0018\u0016±\nM\nN\n \n⑵ \nY\nZ\n\u0017\u0016±\nM\nN\n01\n 같은 위치에 있는 두 각\n \n⇨ \n \n엇갈린 위치에 있는 두 각\n \n⇨ \n \n오른쪽 그림과 같이 두 직선 l, m이 다른 한 직선 \nn과 만날 때, 다음을 구하시오.\n⑴ ∠a의 동위각 \n⑵ ∠b의 동위각 \n⑶ ∠h의 동위각 \n⑷ ∠g의 동위각 \n⑸ ∠c의 엇각 \n⑹ ∠h의 엇각 \nB\nC\nD\nE\nF\nG\nH\nI\nM\nN\nO\n02\n \n \n오른쪽 그림에서 다음 각을 찾고, 그 각의 크기를 구\n하시오.\n⑴ ∠a의 동위각\n⑵ ∠b의 엇각\b\nd\nf\ne\nc\na\nb\n55ù\n110ù\n05 \n오른쪽 그림에서 lm일 때, ∠x의 크기를 구하시오.\b \n72ù\n130ù\nm\nl\nx\n48 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

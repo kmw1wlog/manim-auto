@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p168_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림은 정육면체를 세 꼭짓점 A, B, E를 지나는 평\n면으로 잘라서 만든 입체도형이다. ∠AEB의 크기를 구하\n시오.\b\n\"\n%\n)\n(\n'\n#\n1\n2\n&\n$\n정육면체를 한 평면으로 자를 \n때 생기는 단면의 모양은 삼각\n형, 사각형, 오각형, 육각형의 4\n가지이다.\n[삼각형]\n[사각형]\n[오각형]\n[육각형]\nA\nC\nG\nF\nE\nD\nB\n168 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

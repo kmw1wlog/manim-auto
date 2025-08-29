@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p108_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 69쪽\n삼각형의 세 내각의 크기의 비가 4：5：9일 때, 가장 큰 내각의 크기와 가장 작은 내각\n의 크기를 구하시오.\n풀이\n삼각형의 세 내각의 크기의 합이 180ù이고 세 내각의 크기의 비가 4：5：9이므로\n가장 큰 내각의 크기는 180ù_\n9\n4+5+9 =90ù\n가장 작은 내각의 크기는 180ù_\n4\n4+5+9 =40ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

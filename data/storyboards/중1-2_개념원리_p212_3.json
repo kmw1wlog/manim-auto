@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p212_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림은 반지름의 길이가 3`cm인 구를 8등분한 입체\n도형이다. 이 입체도형의 겉넓이와 부피를 구하시오.\b\n반지름의 길이가 r인 구의 겉넓\n이 S, 부피 V\n⇨ S=4prÛ`\n  `V=;3$;prÜ`\n3`cm\n04\n회전체의 겉넓이와 부피 - 구\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

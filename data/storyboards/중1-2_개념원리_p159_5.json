@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p159_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 104쪽\n다음 중 다면체인 것을 모두 고르면? (정답 2개)\n① \n② \n \n \n④ \n⑤ \n \n풀이\n①,  은 다각형인 면으로만 둘러싸인 입체도형이므로 다면체이다.\n②,‌\u0007 ④ 는 각각 원기둥, 원뿔로 밑면이 원, 옆면이 곡면이다. 원과 곡면으로 둘러싸인 입체도형은 다\n면체가 아니다.\n⑤ 는 평면도형이다.    ∴ ①,"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

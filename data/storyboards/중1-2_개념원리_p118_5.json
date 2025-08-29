@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p118_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 ∠x+∠y의 크기를 구하시오. \b\nB\nC\n\u0012\u0011\u0011±\n\u0012\u0011\u0017±\n\u0012\u0012\u0013±\n\u0019\u0011±\n\u0014\u0011±\u0014\u0015±\nY\nB\nC\nD\nE\n마주 보는 두 삼각형에서 한 내\n각의 크기가 맞꼭지각으로 같으\n므로\n⇨ ∠a+∠b=∠c+∠d\nZ\n\u0018\u0011±\n\u0019\u0011±\n\u0018\u0016±\nY\n\u0014\u0011±\n118 II. 평면도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p119_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 75쪽\n다음 물음에 답하시오.\n⑴ 내각의 크기의 합이 1440ù인 정다각형의 한 외각의 크기를 구하시오.\n⑵ 한 외각의 크기가 60ù인 정다각형의 이름을 말하시오.\n풀이\n⑴ ‌\u0007정다각형을 정n각형이라 하면 \n \n180ù_(n-2)=1440ù, n-2=8    ∴ n=10\n \n따라서 정십각형의 한 외각의 크기는 360ù\n10 =36ù\n⑵ \u0007구하는 정다각형을 정n각형이라 하면\n \n360ù\nn\n=60ù    ∴ n=6    ∴ 정육각형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p42_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 31쪽\n오른쪽 그림은 직육면체를 네 점 P, F, G, Q를 지나는 평면으 \n \n로 잘라서 만든 입체도형이다. PQÓ와 평행한 모서리의 개수를 \na개, APÓ와 꼬인 위치에 있는 모서리의 개수를 b개, 면 QGHD\n와 수직인 면의 개수를 c개라 할 때, a+b+c의 값을 구하시오.\n\"\n1\n#\n$\n'\n)\n%\n2\n&\n(\n풀이\nPQÓ와 평행한 모서리는 ADÓ, EHÓ, FGÓ의 3개이므로 a=3\nAPÓ와 꼬인 위치에 있는 모서리는 EHÓ, FGÓ, GQÓ, DHÓ의 4개이므로 b=4\n면 QGHD와 수직인 면은 면 APQD, 면 PFGQ, 면 EFGH, 면 AEHD의 4개이므로 c=4\n∴ a+b+c=3+4+4=11"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

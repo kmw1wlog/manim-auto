@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p85_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 정사각형 ABCD에서 AFÓ=CEÓ일 \n때, △ABFª△CBE이다. 이때 사용된 삼각형의 합동 \n조건을 말하시오.\b\n•‌\u0007SAS 합동 \n \n⇨ ‌\u0007대응하는 두 변의 길이가 \n각각 같고, 그 끼인각의 크\n기가 같다.\n•\u0007삼각형의 세 내각의 크기의 \n합은 180ù이다.\nA\nB\nD\nE\nF\nC\n3. 작도와 합동 85"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

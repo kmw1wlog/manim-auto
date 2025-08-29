@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p12_6",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 오각기둥에서 면의 개수를 a개, 교선의 \n개수를 b개, 교점의 개수를 c개라 할 때, a-b+c의 값을 구\n하시오. \n•\u0007입체도형에서 교점과 교선 찾기\n면\n꼭짓점\n(교점)\n모서리\n(교선)\n•교점의 개수\n ⇨ 꼭짓점의 개수\n•교선의 개수\n ⇨ 모서리의 개수\n12 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

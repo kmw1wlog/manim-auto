@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p162_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 중 다면체에 대한 설명으로 옳은 것은?\n① 삼각기둥은 사면체이다.\n② 오각뿔의 모서리의 개수는 6개이다.\n③ 각뿔의 옆면의 모양은 밑면의 모양에 따라 다르다.\n④ 각기둥의 두 밑면은 서로 평행하고 합동이다.\n⑤ 사각뿔대의 옆면의 모양은 직사각형이다.\b\n각뿔대의 밑면은 다각형이고 옆\n면은 모두 사다리꼴이다.\n162 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p196_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림은 큰 직육면체에서 작은 직육면체를 잘\n라 내고 남은 입체도형이다. 이 입체도형에 대하여 다\n음을 구하시오.\n⑴ 겉넓이\n⑵ 부피\b\n5\u0000cm\n4\u0000cm\n5\u0000cm\n6\u0000cm\n6\u0000cm\n6\u0000cm\n2\u0000cm\n3\u0000cm\n4\u0000cm\n•\u0007일부분을 잘라 낸 직육면체에\n서 겉넓이는 잘라 낸 부분의 \n면의 이동을 생각하면\n \u0007(잘라 내고 남은 직육면체의 \n겉넓이) \n=\u0007(잘라 내기 전 직육면체의 \n겉넓이)\n \u0007(부피)\n =\u0007(잘라 내기 전 직육면체의 \n부피)\n   -\u0007(잘라 낸 직육면체의 부\n피)\n6`cm\n3`cm\n3`cm\n5`cm\n3`cm\n3`cm\n196 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

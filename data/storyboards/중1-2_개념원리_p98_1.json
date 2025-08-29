@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p98_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "1. 다각형\n개념원리 \n이해\n⑴ 정다각형 : 모든 변의 길이가 같고 모든 내각의 크기가 같은 다각형 \n \n \n \n \n \n정삼각형 \n정사각형 \n정오각형 \n정육각형 \n정팔각형\n▶\n▶변의 개수에 따라 정삼각형, 정사각형, 정오각형, y으로 분류한다. \n정다각형이란 무엇인가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

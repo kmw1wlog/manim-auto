@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p84_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 54쪽\n다음은 “∠ABE=∠ACD, ABÓ=ACÓ이면 BEÓ=CDÓ이다.”를 설명하는 과정이다. \n 안에 알맞은 것을 써넣으시오.\n오른쪽 그림의 △ABE와 △ACD에서 \nABÓ=\n, \n=∠ACD\n는 공통\n∴ △ABEª△ACD(ASA 합동) \n따라서 △ABEª△ACD이므로 대응변의 길이가 서로 같다. 즉, BEÓ=CDÓ \nC\nB\nD\nE\nA\n풀이\n△ABE와 △ACD에서 \nABÓ= ACÓ , ∠ABE =∠ACD\n∠A 는 공통\n∴ △ABEª△ACD(ASA 합동) \n따라서 △ABEª△ACD이므로 대응변의 길이가 서로 같다. 즉, BEÓ=CDÓ"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

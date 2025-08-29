@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p58_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "2\n정답과 풀이 p.16\n10 다음 그림에서 lm일 때, \n∠a+∠b+∠c+∠d의 크기를 구하시오.\nM\nN\nE\nB\nC\nD\n09 다음 그림에서 lm일 때, x의 값을 구하시오.\n⑴ \nxù+5ù\n130ù\nl\nm\n \n⑵ \n\u0012\u0013\u0011±\n\u0013Y±\u000e\u0014\u0011±\n\u0013Y±\u000e\u0016\u0011±\nM\nN\n \n07 다음 중 공간에서 서로 다른 세 평면 P, Q, R에 \n대한 설명으로 옳은 것을 모두 고르면? (정답 2개)\n① P⊥Q이고 QR이면 PR이다.\n② PQ이고 QR이면 PR이다.\n③ P⊥Q이고 P⊥R이면 Q⊥R이다.\n④ PQ이고 Q⊥R이면 P⊥R이다.\n⑤ P⊥Q이고 Q⊥R이면 PR이다.\b\n13 다음 그림과 같이 직사각형 모양의 종이 테이프\n를 접었을 때, ∠x의 크기를 구하시오.\nY\n\u0015\u0011±\n\u0012\u0011\u0011±\n08 오른쪽 그림에서 ∠x의 동위\n각을 모두 찾아 그 크기의 합\n을 구하시오.\b\n125ù\n75ù\nm\nn\nx\nl\n11 오른쪽 그림에서 lm \n일 때, x+y의 값을 구 \n하시오.\b\n35ù\n25ù\nl\nxù\nm\nyù\n12 오른쪽 그림의 정사각형 \nABCD에서 lm일 때, \nx의 값을 구하시오.\b\nM\nN\n#\n%\n\"\n$\n\u0013Y±\u000e\u0012\u0011±\n\u0014Y±\f\u0013\u0011±\n58 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

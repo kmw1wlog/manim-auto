@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p71_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음의 세 가지 경우에 단 하나의 삼각형을 작도할 수 있다.\n⑴ 세 변의 길이가 주어질 때\n⑵ 두 변의 길이와 그 끼인각의 크기가 주어질 때\n⑶ 한 변의 길이와 그 양 끝 각의 크기가 주어질 때\n설명⑴ \nB\nC\nD\nB\nC\n\"\n#\n$\nD\n❸\n❸\n❷\n❷\n❶\n \n⑵ \n\"\nC\nD\n\"\n#\n$\nC\nD\n❸\n❷\n❷\n❶\n \n⑶ \n\"\n#\nD\n\"\n#\n$\n❸\n❷\n❶\nD\n삼각형을 어떻게 작도하는가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

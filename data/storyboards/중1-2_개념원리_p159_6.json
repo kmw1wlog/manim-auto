@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p159_6",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 보기의 입체도형 중 다면체는 모두 몇 개인지 구하시오.\b\nㄱ. 육각뿔 \nㄴ. 정사면체 \nㄷ. 원뿔대\nㄹ. 구 \nㅁ. 오각뿔대 \nㅂ. 직육면체\n보기\n다면체\n⇨ ‌\u0007다각형인 면으로만 둘러싸인 \n입체도형\n1. 다면체와 회전체 159"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

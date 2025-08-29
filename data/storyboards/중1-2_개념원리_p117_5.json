@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p117_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 74쪽\n다음 물음에 답하시오.\n⑴ 구각형의 내각의 크기의 합을 구하시오.\n⑵ 내각의 크기의 합이 1800ù인 다각형의 대각선의 개수를 구하시오. \n풀이\n⑴ 구각형의 내각의 크기의 합은 180ù_(9-2)=1260ù\n⑵ ‌\u0007다각형을 n각형이라 하면 180ù_(n-2)=1800ù \n \nn-2=10    ∴ n=12\n \n따라서 십이각형의 대각선의 개수는 12_(12-3)\n2\n=54(개)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

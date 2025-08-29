@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p192_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "정답과 풀이 p.61 \n07\n 기둥의 전개도에서 \n \n(직사각형의 세로의 길이)\n \n=(원기둥의 \n )\n \n다음 전개도로 만들어지는 기둥의 부피를 구하시오.\n⑴ \u0014ADN\n\u0014ADN\n\u0015ADN\n\u0016ADN\n\u0015ADN\n \n⑵ \n\u0017ADN\n\u0014ADN\n    (밑넓이)=\n \n     (밑넓이)=\n    (높이) =\n \n     (높이) =\n  ∴ (부피) =\n \n   ∴ (부피) =\n\b\n06 \n다음 그림과 같은 기둥의 부피를 구하시오.\n⑴ \n10`cm\n8`cm\n6`cm\n \n \n⑵ \n12`cm\n8`cm\n\b\n05\n (기둥의 부피)\n \n=( \n )_( \n )\n \n다음 그림과 같은 기둥의 부피를 구하시오.\n⑴ \n\u0015ADN\n\u0015ADN\n\u0017ADN\n \n \n⑵ \n\u0014ADN\n\u0019\u0003DN\n    (밑넓이)=\n \n     (밑넓이)=\n    (높이) =\n \n     (높이) =\n  ∴ (부피) =\n \n   ∴ (부피) =\n\b\n192 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p142_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 92쪽\n오른쪽 그림은 세 변의 길이가 각각 6`cm, 8`cm, 10`cm인 직각 \n \n삼각형 ABC의 각 변을 지름으로 하는 반원을 그린 것이다. 이때 \n색칠한 부분의 넓이를 구하시오. \n\"\n#\n$\n\u0017ADN \u0019ADN\n\u0012\u0011ADN\n풀이\n(색칠한 부분의 넓이)\n=(ABÓ를 지름으로 하는 반원의 넓이)\n \n+(ACÓ를 지름으로 하는 반원의 넓이)\n \n+(△ABC의 넓이)-(BCÓ를 지름으로 하는 반원의 넓이)\n=p_3Û`_;2!;+p_4Û`_;2!;+;2!;_6_8-p_5Û`_;2!;\n=;2(;p+8p+24-:ª2°:p=24(cmÛ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

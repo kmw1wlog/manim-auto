@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p253_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽은 윤하네 중학교 학생 60명이 3개월 동안 \n본 영화 수를 조사하여 나타낸 상대도수의 분포표\n이다. 3개월 동안 본 영화 수가 6편 이상인 학생 \n수를 구하시오.\b\n영화 수 (편)\n상대도수\n0이상`~` 2미만\n0.1\n2\n`~` 4\n0.15\n4\n`~` 6\n0.2\n6\n`~` 8\n8\n`~`10\n0.5\n합계\n1. 자료의 정리와 해석 253"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

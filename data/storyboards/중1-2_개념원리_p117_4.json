@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p117_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 그림에서 ∠x의 크기를 구하시오.\n⑴ \nY\n\u0012\u0014\u0011±\n\u0012\u0013\u0011±\n\u0018\u0011±\n \n \n⑵ \nY\n\u0012\u0011\u0011±\n\u0012\u0015\u0011±\n\u0014\u0011±\n\u0019\u0011±\nY\n\u0012\u0016\u0011±\n\u0012\u0016\u0011±\n\u0012\u0013\u0011±\n\u0012\u0012\u0011±\n\u0012\u0011\u0011±\n\u0017\u0011±\n\u0019\u0011±\n\u0018\u0011±\n(평각의 크기)=180ù\n$\n0\n\"\nY\n#\n∠AOC=∠x이면\n∠AOB=180ù-∠x\n01\n다각형의 내각의 크기의 합\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

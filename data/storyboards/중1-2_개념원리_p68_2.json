@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p68_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 49쪽\n오른쪽 그림과 같은 직선 l 밖의 한 점 P를 지나고 직선 l에 평 \n행한 직선을 작도하시오.\n \nl\nP\n풀이\n❶ 점 P를 지나는 직선을 그려 직선 l과의 교점을 Q라 한다.\n❷ 점 Q를 중심으로 원을 그려 직선 PQ, 직선 l과의 교점을 각각 A, B라 한다.\n❸ 점 P를 중심으로 ❷에서 그린 원과 반지름의 길이가 같은 원을 그려 직선 PQ와의 교점을 C라 한다.\n❹ 컴퍼스로 ABÓ의 길이를 잰다.\n❺ 점 C를 중심으로 반지름의 길이가 ABÓ인 원을 그려 ❸에서 그린 원과의 교점을 D라 한다.\n❻ 직선 PD를 그리면 직선 PD가 직선 l에 평행한 직선이다. \nl\n❺\n❻\n❹\nA\nQ\nB\nD\nC\nP\n⇨\n⇨\nl\nQ\nP\n❶\nl\n❸\nA\nQ\nB\nC\nP\n❷"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

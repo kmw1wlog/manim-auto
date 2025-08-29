@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p201_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "하기\n개념원리\n정답과 풀이 p.63\n01\n \nS\n4\nM\n ⇨ S=\n \n다음 원뿔의 전개도에서  안에 들어갈 각 부분의 길이를 써넣고, 겉넓이를 \n구하시오.\n\u0017\u0003DN\n\u0019\u0003DN\n\u0012\u0011\u0003DN\nDN\nDN\nDN\n⑴ (밑넓이)=p_\n Û`=\n(cmÛ`)\n⑵ (옆넓이)=;2!;_\n_\n=\n(cmÛ`)\n⑶ (겉넓이)=\n+\n=\n(cmÛ`)\b\n02\n (뿔의 겉넓이)\n \n=( \n )+( \n )\n \n다음 그림과 같은 뿔의 겉넓이를 구하시오.\b\n⑴ \n8`cm\n8`cm\n5`cm\n \n⑵ \n10`cm\n4`cm \n  (단, 옆면은 모두 합동이다.)\n03\n (뿔의 부피)\n \n=;3!;_( \n )_( \n )\n \n다음 그림과 같은 뿔의 부피를 구하시오.\b\n⑴ \n\u0015\u0003DN\n\u0016\u0003DN\n\u0017\u0003DN\n \n \n⑵ \n\u0016\u0003DN\n\u0012\u0013\u0003DN\n      (밑넓이)=\n \n      (밑넓이)=\n      (높이) =\n \n      (높이) =\n   ∴ (부피) =\n \n   ∴ (부피) =\n2. 입체도형의 겉넓이와 부피 201"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p14_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 두 점 M, N은 각각 ABÓ, BCÓ의 \n중점이고, ABÓ=2BCÓ이다. MNÓ=15`cm일 때, \nABÓ의 길이를 구하시오.\b\n중점에 의하여 선분의 길이는 \n이등분된다. 즉,\nACÓ의 중점이 M이므로 \b\n \n⇨ AÕMÓ=MCÓ\nCBÓ의 중점이 N이므로\b\n \n⇨ CNÓ=NBÓ\n\"\n$\n#\n.\n/\n\u0012\u0016ADN\n14 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

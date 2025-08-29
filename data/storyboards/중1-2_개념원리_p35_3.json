@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p35_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 26쪽\n오른쪽 그림의 정육각형 ABCDEF에서 각 변을 연장한 직선을 그었 \n을 때, 다음을 구하시오.\n⑴ AB ê와 평행한 직선\n⑵ AB ê와 한 점에서 만나는 직선\n%\n$\n#\n&\n'\n\"\n풀이\n⑴ 오른쪽 그림에서 AB ê와 평행한 직선은  DE ê이다.\n⑵ ABê와 한 점에서 만나는 직선은  BC ê, CD ê, AF ê, EF ê이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

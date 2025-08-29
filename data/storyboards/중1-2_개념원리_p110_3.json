@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p110_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림의 △ABC에서 ∠B와 ∠C의 이등분선의 교\n점을 D라 하자. ∠BDC=126ù일 때, ∠A의 크기를 구\n하시오.\b\n#\n$\n\"\n%\nY\n⇨ ∠x=90ù+;2!;∠A\n다른풀이\n위 공식을 이용하면\n⑴ ∠BDC‌\u0007=90ù+ 1\n2 _60ù\b \n=120ù\n⑵ 130ù=90ù+;2!;∠A\n  ∴ ∠A=80ù\n#\n\u0012\u0013\u0017±\n$\n%\n\"\n06\n삼각형의 한 내각의 이등분선과 한 외각의 이등분선이 \n이루는 각\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

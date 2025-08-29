@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p130_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "2. 원과 부채꼴\n개념원리 \n이해\n한 원 또는 합동인 두 원에서\n⑴ 같은 크기의 중심각에 대한 호의 길이는 같다.\n⑵ ‌\u0007부채꼴의 호의 길이와 넓이는 각각 중심각의 크기에 정\n비례한다.\n부채꼴의 중심각의 크기가 2배, 3배, y가 되면 \n호의 길이와 넓이도 각각 2배, 3배, y가 된다.\nO\nO\nO\n중심각의 크기와 호의 길이 사이에는 어떤 관계가 있는가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

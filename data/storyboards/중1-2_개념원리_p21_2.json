@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p21_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 14쪽\n오른쪽 그림에서 ∠AOC=∠COD, ∠DOE=∠EOB일 때, \n \n∠COE의 크기를 구하시오. \nA\nO\nC\nD\nE\nB\n풀이\n∠AOC=∠COD=∠a, ∠DOE=∠EOB=∠b라 하면\n평각의 크기는 180ù이므로 2∠a+2∠b=180ù    ∴ ∠a+∠b=90ù\n∴ ∠COE=∠a+∠b=90ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

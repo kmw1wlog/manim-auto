@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p120_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 75쪽\n한 내각의 크기와 한 외각의 크기의 비가 5：1인 정다각형의 이름을 말하시오. \n풀이\n(한 내각의 크기)+(한 외각의 크기)=180ù이고 한 내각의 크기와 한 외각의 크기의 비가 5：1이므\n로\n(한 외각의 크기)=180ù_\n1\n5+1 =30ù\n구하는 정다각형을 정n각형이라 하면 360ù\nn\n=30ù    ∴ n=12   \n따라서 구하는 정다각형은 정십이각형이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

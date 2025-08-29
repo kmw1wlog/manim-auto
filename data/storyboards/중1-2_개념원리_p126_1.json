@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p126_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "어려울 수 있지만 내신 만점을 향하여 자신감을 가지고 도전해 보자.\n실력 up\n3\n정답과 풀이 p.37\n01 \n오른쪽 그림과 같이 정오각형과 정팔각형의 한 변이 서로 붙어 있을 때, \n다음 중 옳은 것은?\n① ∠a=120ù \n② ∠b=60ù \n③ ∠c=117ù \n④ ∠d=140ù\n⑤ ∠e=30ù\nC\nB\nD\nE\nF\n04 \n오른쪽 그림의 △ABC에서 BDÓ, CEÓ는 각각 ∠B, ∠C의 이등분선이고 BDÓ와 \nCEÓ의 교점을 P라 할 때, ∠AEP+∠ADP의 크기를 구하시오.\b\n#\n$\n&\n%\n1\n\"\n\u0015\u0011±\n05 \n오른쪽 그림에서 lm이고, 오각형 ABCDE가 정오각형일 때, x의 값을 \n구하시오.\b\n\u0014Y±\n#\n\"\nN\n%\n&\n$\nM\nY±\n03 \n오른쪽 그림에서 ∠a+∠b+∠c+∠d+∠e+∠f의 크기를 구하시오. \b\n\u0014\u0011±\n\u0015\u0011±\nB\nC\nD\nE\nF\nG\n06 \n오른쪽 그림에서 ∠A의 크기를 구하시오. \b\n\"\n%\n#\n$\n'\n(\n&\n\u0019\u0019±\n\u0018\u0011±\n\u0017\u0019±\n\u0018\u0019±\n\u0019\u0013±\n\u0019\u0017±\n02 \n오른쪽 그림에서 ∠ABD=∠DBE=∠EBC, \n \n∠ACD=∠DCE=∠ECP이고, ∠BDC=50ù일 때, ∠x+∠y의 \n크기를 구하시오.\b\n%\n&\n$\n1\n#\n\"\n\u0016\u0011±\nZ\nY\n126 II. 평면도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

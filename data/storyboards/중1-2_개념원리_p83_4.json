@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p83_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 53쪽\n오른쪽 그림에서 ABÓ=DEÓ, ∠A=∠D일 때, \n \n△ABCª△DEF이기 위해 더 필요한 하나의 조건\n을 모두 고르면? (정답 2개)\n① ACÓ=DFÓ \n② ACÓ=EFÓ \n③ BCÓ=DFÓ\n ∠B=∠E \n⑤ ∠C=∠D \n풀이\n△ABC와 △DEF에서 ABÓ=DEÓ, ∠A=∠D이므로 △ABCª△DEF이려면\nACÓ=DFÓ`(SAS 합동) 또는 ∠B=∠E`(ASA 합동) 또는 ∠C=∠F`(ASA 합동)이어야 한다.\n∴ ①,"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

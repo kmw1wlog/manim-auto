@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p22_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 15쪽\n오른쪽 그림에서 ∠x：∠y：∠z=2：3：4일 때, ∠y의 크기를\nY\nZ\n[\n \n구하시오.\n풀이\n∠x+∠y+∠z=180ù이고 ∠x：∠y：∠z=2：3：4이므로\n∠y=\n3\n2+3+4 _180ù=;9#;_180ù=60ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

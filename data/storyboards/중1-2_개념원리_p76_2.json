@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p76_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 51쪽\n다음 중 △ABC가 하나로 정해지는 것을 모두 고르면? (정답 2개)\n① ∠A=60ù, ∠B=70ù, ∠C=50ù\n② BCÓ=5`cm, ∠B=50ù, ∠C=60ù\n③ ABÓ=8`cm, ∠A=30ù, BCÓ=5`cm\n④ ABÓ=6`cm, ACÓ=4`cm, ∠B=40ù\n ABÓ=6`cm, ACÓ=5`cm, BCÓ=5`cm \n풀이\n① ‌\u0007세 각의 크기가 주어진 경우 모양은 같고 크기가 다른 \n \n삼각형을 무수히 많이 만들 수 있다.\n③ ‌\u0007∠A는 ABÓ, BCÓ의 끼인각이 아니므로 삼각형이 \n하나로 정해지지 않는다.\n④ ‌\u0007∠B는 ABÓ, ACÓ의 끼인각이 아니므로 삼각형이 하나로 정\n해지지 않는다.\n∴ ②,"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

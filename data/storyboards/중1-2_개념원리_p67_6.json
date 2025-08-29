@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p67_6",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림은 ∠XOY와 크기가 같은 \n각을 AB³를 한 변으로 하여 작도하는 과\n정이다. 작도 순서를 바르게 나열하시오.\b\n크기가 같은 각의 작도와 성질\n⇨ OAÓ=OBÓ=PCÓ=PDÓ\n ABÓ=CDÓ\n ∠AOB=∠DPC\n0\n9\n:\n1\n2\n㉡\n㉠\nO\nD\nC\nY\nX\n㉣\n㉤\n㉢\nA\nF\nE\nB\n⇨\n3. 작도와 합동 67"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p193_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 122쪽\n오른쪽 그림과 같은 사각기둥에 대하여 다음을 구하시오.\n⑴ 밑넓이\n⑵ 옆넓이\n⑶ 겉넓이\n\u0015ADN\n\u0017ADN\n\u0017ADN\n\u0016ADN\n\u0016ADN\n\u0012\u0013ADN\n풀이\n전개도를 그리면 오른쪽 그림과 같다.\b\n⑴ (밑넓이)=;2!;_(6+12)_4=36(cmÛ`)\n⑵ (옆넓이)=(5+12+5+6)_6=168(cmÛ`)\n⑶ (겉넓이)\u0007=(밑넓이)_2+(옆넓이) \n \n=36_2+168=240(cmÛ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

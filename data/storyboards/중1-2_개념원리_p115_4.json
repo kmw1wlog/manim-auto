@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p115_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "(한 내각의 크기)+(한 외각의 크기)=180ù이므로 \n \n(한 내각의 크기)：(한 외각의 크기)=m：n이면\n ⑴ (한 내각의 크기)=180ù_\nm\nm+n\n ⑵ (한 외각의 크기)=180ù_\nn\nm+n\n2. n각형과 정n각형의 내각과 외각의 크기의 비교\nn각형\n정n각형\n내각의 크기의 합\n180ù_(n-2)\n180ù_(n-2)\n한 내각의 크기\n일정하지 않다.\n180ù_(n-2)\nn\n외각의 크기의 합\n360ù\n360ù\n한 외각의 크기\n이웃한 내각의 크기에 따라 다르다.\n360ù\nn\n1. 다각형 115"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p10_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "선분 AB(ABÓ)：직선 AB에서 두 점 A, B를 포함하여 점 A에서 점 B\n까지의 부분을 선분 AB라 하고, 기호로 ABÓ(=BAÓ)와 같이 나타낸다.\n▶\n▶ABÓ와 BAÓ는 같은 선분이다. 즉, ABÓ=BAÓ\n선분이란 무엇인가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

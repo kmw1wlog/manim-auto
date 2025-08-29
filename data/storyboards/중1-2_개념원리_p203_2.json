@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p203_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 그림과 같은 뿔의 부피를 구하시오.\n⑴ \n4`cm\n5`cm\n6`cm\n \n \n⑵ \n4`cm\n5`cm\n3`cm\n(뿔의 부피)\n=;3!;_(밑넓이)_(높이)\n04\n잘라 낸 삼각뿔의 부피\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

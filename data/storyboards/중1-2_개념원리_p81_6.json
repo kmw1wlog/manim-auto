@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p81_6",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 △ABCª△PRQ\n일 때, x+y의 값을 구하시오.\b\n\u0017ADN\n\u0018ADN\n\"\n%\n\u0018\u0016±\n\u0018\u0011±\n#\n$\n\u0016ADN\n&\n)\n'\n(\n\u0017\u0016±\n합동인 두 도형은\n① 대응변의 길이가 서로 같다.\n② 대응각의 크기가 서로 같다.\ny`cm\n5`cm\n65ù\n70ù\n8`cm\nB\nC\nQ\nR\nP\nA\nxù\n3. 작도와 합동 81"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

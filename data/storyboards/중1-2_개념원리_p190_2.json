@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p190_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "~6, 8, 9 \n4\n보충\n학습\n다각형의 넓이\nB\nI\nB\nC\nB\nC\nI\nB\nC\nB\nC\nBI\n삼각형\n직사각형\n평행사변형\n사다리꼴\n마름모\n4\u001e\n4\u001eBC\n4\u001eBC\n\u0012\n\u0013\nBC\n4\u001e \u0012\n\u0013\n B\fC\nI\n4\u001e \u0012\n\u0013\n \n\u0007또, 오각기둥, 육각기둥, y과 같은 각기둥은 오른쪽 그림과 같이 몇 개의 \n삼각기둥으로 나눌 수 있으므로 각기둥의 부피는 나누어진 삼각기둥의 부\n피의 합으로 구할 수 있다.\n \n따라서 각기둥의 부피도 다음과 같이 나타내어진다.\n \n    (각기둥의 부피)=(밑넓이)_(높이)\n 오른쪽 그림과 같은 삼각기둥의 부피를 구하시오.\n풀이 (밑넓이)=;2!;_5_12=30(cmÛ`)\n (높이)=12`cm\n ∴ (삼각기둥의 부피)=30_12=360(cmÜ`)\n12\u0000cm\n12\u0000cm\n5\u0000cm\n190 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

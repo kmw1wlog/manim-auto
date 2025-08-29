@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p47_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "3\n보충\n학습\n1. 동측내각 : 같은 쪽에 있으면서 안쪽에 있는 두 각\n  ⇨ ∠a와 ∠b, ∠x와 ∠y\n2. 두 직선이 평행하면 동측내각의 크기의 합은 180ù이다.\n \n설명‌\u0007오른쪽 그림에서 lm일 때 \n \n평각의 크기는 180ù이므로 ∠a+∠c=180ù \nlm이고 ∠b와 ∠c는 엇각이므로 ∠b=∠c \n∴ ∠a+∠b=∠a+∠c=180ù\n3. 동측내각의 크기의 합이 180ù이면 두 직선은 평행하다.\n \n설명\u0007오른쪽 위의 그림에서 동측내각의 크기의 합이 180ù이면 \n \n∠a+∠b=180ù \nyy ㉠ \n이때 평각의 크기는 180ù이므로 \n \n∠b+∠d=180ù \nyy ㉡ \n \n㉠, ㉡에서 ∠a=∠d \n \n따라서 엇각의 크기가 같으므로 lm\nb\ny\nx\na\nN\nM\nB\nD\nE\nC\n2. 위치 관계 47"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

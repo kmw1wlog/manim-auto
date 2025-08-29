@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p35_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 26쪽\n오른쪽 그림에 대한 다음 설명 중 옳지 않은 것은?\n① 점 B는 직선 l 위에 있다.\n② 점 E는 직선 l 위에 있지 않다.\n③ 직선 n은 점 D를 지난다.\n④ 점 A는 두 직선 l, n의 교점이다.\n 점 C는 두 직선 m, n의 교점이다.\n\"\n#\n$\n%\n&\nM\nN\nO\n풀이\n 점 C는 두 직선 l, m의 교점이다.    ∴"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

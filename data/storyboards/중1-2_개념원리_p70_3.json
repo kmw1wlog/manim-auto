@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p70_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "~3\n2\n⑴ ‌\u0007삼각형 ABC：오른쪽 그림과 같이 세 선분 AB, BC, CA로 이\n루어진 도형, 즉 세 꼭짓점이 A, B, C인 삼각형을 기호로 \n△ABC와 같이 나타낸다.\n ① 꼭짓점：점 A, B, C\n ② 변：ABÓ, BCÓ, CAÓ\n ③ 내각：∠A, ∠B, ∠C\n참고△ABC에서 세 변 AB, BC, CA와 세 각 ∠A, ∠B, ∠C를 삼각형의 6요소라 한다.\n⑵ 대변：한 각과 마주 보는 변\n ⇨ ∠A의 대변：BCÓ, ∠B의 대변：ACÓ, ∠C의 대변：ABÓ\n⑶ 대각：한 변과 마주 보는 각\n ⇨ ABÓ의 대각：∠C, BCÓ의 대각：∠A, CAÓ의 대각：∠B \n▶\n▶일반적으로 ∠A의 대변 BCÓ의 길이를 a, ∠B의 대변 ACÓ의 길이를 b, ∠C의 대변 ABÓ의 길이를 c로 나타낸다.\n삼각형에서 대변과 대각이란 무엇인가?\n1\n02\n삼각형의 작도\n#\n$\n\"\nB\nD\nC\n∠\"의 대변\n변 #$의 대각\n70 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

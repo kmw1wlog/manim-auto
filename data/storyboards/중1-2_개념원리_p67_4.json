@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p67_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같이 두 점 A, B를 지나는 직선 l 위\n에 ABÓ=BCÓ인 점 C를 작도할 때 사용하는 도구는?\n① 각도기 \n② 컴퍼스 \n \n③ 삼각자\n④ 눈금 없는 자 \n⑤ 눈금 있는 자\b\nl\nC\nB\nA\n눈금 없는 자로는 길이를 잴 수 \n없다.\n\"\n#\n$\n%\n❶\n❸\n❷\n❹\n02\n크기가 같은 각의 작도\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p73_6",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "삼각형의 세 변의 길이가 x, 2x, 2x-5일 때, x의 값의 범위를 구하시오.\b\n삼각형의 세 변의 길이 사이의 \n관계를 이용하여 식을 세운다.\n⇨ ‌\u0007(가장 긴 변의 길이)< \b\n \n(나머지 두 변의 길이의 합)\n3. 작도와 합동 73"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

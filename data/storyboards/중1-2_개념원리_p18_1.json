@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p18_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "⑴ ‌\u0007수선의 발：직선 l`위에 있지 않은 점 P에서 직선 l에 수선을 그었\n을 때, 그 교점 H를 점 P에서 직선 l에 내린 수선의 발이라 한다.\n⑵ ‌\u0007점과 직선 사이의 거리：직선 l`위에 있지 않은 점 P에서 직선 l에 \n내린 수선의 발을 H라 할 때, 이 선분 PH의 길이를 점 P와 직선 \nl 사이의 거리라 한다.\n▶\n▶선분 PH는 점 P와 직선 l`위의 점을 잇는 선분 중에서 길이가 가장 짧다.\n점과 직선 사이의 거리는 어떻게 정하는가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

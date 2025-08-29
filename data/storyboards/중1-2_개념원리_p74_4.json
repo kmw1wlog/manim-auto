@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p74_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 50쪽\n세 변의 길이가 오른쪽 그림과 같은 △ABC를 작도하시오.\n풀이\n❶ 한 직선 l을 긋고, 그 위에 길이가 a인 선분 BC를 잡는다.\n❷ ‌\u0007점 B를 중심으로 반지름의 길이가 c인 원을 그리고, 점 C를 중심으로 반지름의 길이가 b인 원을 \n그려서 두 원의 교점을 A라 한다.\n❸ 두 점 A와 B, 두 점 A와 C를 각각 이으면 △ABC가 구하는 삼각형이다. \n\"\n\"\n#\n#\n$\n$\n#\n$\nB\nC\nD\nB\nM\nM\nM\n❸ \n❸ \n❷ \n❷ \n❶ \nB\nC\nD\n세 변의 길이가 주어질 때\n⇨ ‌\u0007가장 긴 변의 길이가 나머지 \n두 변의 길이의 합보다 반드\n시 작아야 한다.\n74 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

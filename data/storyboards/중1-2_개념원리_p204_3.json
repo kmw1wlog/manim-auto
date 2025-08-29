@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p204_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "직육면체 모양의 그릇에 물을 담은 후 기울였더니 오른\n쪽 그림과 같았다. 이때 물의 부피를 구하시오. \b\n \n\b\n(단, 그릇의 두께는 생각하지 않는다.)\n(남아 있는 물의 부피)\n=(삼각뿔의 부피)\n5`cm\n16`cm\n10`cm\n06\n원뿔 모양의 그릇에 담긴 물의 부피\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

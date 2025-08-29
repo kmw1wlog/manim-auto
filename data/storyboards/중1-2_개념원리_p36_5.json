@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p36_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림의 삼각기둥에서 다음을 구하시오.\n⑴ 모서리 AB와 평행한 모서리\n⑵ 모서리 AB와 수직으로 만나는 모서리\n⑶ 모서리 AB와 꼬인 위치에 있는 모서리\nB\nA\nD\nE\nC\nF\n꼬인 위치：공간에서 두 직선이 \n만나지도 않고 평행하지도 않다. \n⇨ ‌\u0007한 점에서 만나는 모서리와 \n평행한 모서리를 제외한다.\n36 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

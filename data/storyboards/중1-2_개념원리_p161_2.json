@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p161_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 105쪽\n다음 중 다면체와 그 옆면의 모양이 잘못 짝지어진 것은?\n① 오각기둥 - 직사각형 \n \n② 육각뿔 - 삼각형\n③ 사각뿔대 - 사다리꼴 \n \n 팔각뿔대 - 이등변삼각형\n⑤ 사각뿔 - 삼각형 \n풀이\n각뿔대의 옆면은 항상 사다리꼴이다.    ∴"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

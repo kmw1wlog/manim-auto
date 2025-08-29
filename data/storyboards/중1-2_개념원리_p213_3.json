@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p213_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같이 구 안에 정팔면체가 꼭 맞게 들어 있다. \n구의 부피가 28p`cmÜ`일 때, 정팔면체의 부피를 구하시오.\b\n•(원뿔의 부피)\n  =;3!;_(밑넓이)_(높이)\n•반지름의 길이가 r인 구의 \n  부피 V ⇨ V=;3$;prÜ`\n05\n원뿔, 구, 원기둥의 부피의 비\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

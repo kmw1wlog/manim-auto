@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p111_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 ∠x의 크기를 구하시오. \n#\n\u0019\u0019±\nY\n$\n\"\n%\n\u0013\u0014±\n\u0013\u0017±\n\"\n%\n#\n$\nY\n\u0014\u0011±\n\u0013\u0016±\n\u0012\u0012\u0016±\nBCÓ를 긋고 삼각형의 내각의 크\n기의 합이 180ù임을 이용한다. \nb\na\nA\nD\nB\nC\nc\nx\n⇨ ∠x=∠a+∠b+∠c\n1. 다각형 111"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p161_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 보기에서 옆면의 모양이 사각형인 다면체를 모두 고르시오.\b\nㄱ. 정육면체 \nㄴ. 원뿔 \nㄷ. 삼각뿔\nㄹ. 팔각뿔 \nㅁ. 오각기둥 \nㅂ. 칠각뿔대\n보기\n다면체\n옆면의 모양\n각기둥\n직사각형\n각뿔\n삼각형\n각뿔대\n사다리꼴\n06\n주어진 조건을 만족시키는 다면체\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

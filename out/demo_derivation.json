@@ -1,0 +1,47 @@
+{
+  "title": "Physics Derivation Demo",
+  "language": "en",
+  "scenes": [
+    {
+      "title": "Drag without gravity",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "title": "Solve  m dv/dt = -b v",
+          "steps": [
+            "@{tex=F = m \\frac{dv}{dt}; highlight=True}",
+            "@{tex=m \\frac{dv}{dt} = - b v}",
+            "@{tex=\\frac{1}{v} dv = -\\frac{b}{m} dt}",
+            "@{tex=\\int_{v_0}^{v} \\frac{1}{v} dv = - \\int_{0}^{t} \\frac{b}{m} dt}",
+            "@{tex=\\ln\\frac{v}{v_0} = -\\frac{b}{m} t}",
+            "@{tex=v(t) = v_0 e^{-\\frac{b}{m} t}; highlight=True}"
+          ],
+          "narration": "Solve  m dv/dt = -b v",
+          "duration": 3.36
+        }
+      ]
+    },
+    {
+      "title": "Plot + Derivation side by side",
+      "shots": [
+        {
+          "manim_preset": "LAYOUT_SPLIT",
+          "left": {
+            "preset": "PLOT",
+            "expr": "10*np.exp(-x)",
+            "x_range": "0 10 1",
+            "y_range": "0 11 1",
+            "label": "v(t)=10e^{-x}"
+          },
+          "right": {
+            "preset": "DERIVATION",
+            "title": "Key steps",
+            "steps": "  "
+          },
+          "narration": "",
+          "duration": 1.5
+        }
+      ]
+    }
+  ]
+}

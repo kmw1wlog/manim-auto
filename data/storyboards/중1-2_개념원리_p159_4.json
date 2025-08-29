@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p159_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "팔각뿔대의 면의 개수를 a개, 구각뿔의 면의 개수를 b개라 할 때, a+b의 값을 \n구하시오.\b\n다면체\n면의 개수\nn각기둥\nn`+`2\nn각뿔대\nn`+`2\nn각뿔\nn`+`1\n옆면의 \n개수\n밑면의 \n개수\n01\n다면체\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

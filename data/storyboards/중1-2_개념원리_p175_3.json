@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p175_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 원뿔을 회전축을 포함하는 평면으로 자\n를 때 생기는 단면의 넓이를 구하시오.\b\n회전체를 그리고 회전축을 포함\n하는 평면으로 자른 단면을 구\n한다.\n\u0016ADN\n\u0015ADN\n\u0015ADN\nM\n\u0017ADN\n\u0017ADN\n6`cm\n4`cm\n06\n회전축에 수직인 평면으로 자른 회전체의 단면의 넓이\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

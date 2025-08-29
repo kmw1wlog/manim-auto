@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p12_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 12쪽\n오른쪽 그림과 같은 삼각기둥에서 교점의 개수를 a개, 교선의 개수를 b\n개라 할 때, 2a-b의 값을 구하시오.\n \n풀이\na=(교점의 개수)=(꼭짓점의 개수)=6\nb=(교선의 개수)=(모서리의 개수)=9 \n∴ 2a-b=2_6-9=3"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

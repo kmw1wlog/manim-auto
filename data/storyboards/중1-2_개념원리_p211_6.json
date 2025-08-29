@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p211_6",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 입체도형의 부피를 구하 \n시오.\b\n•반지름의 길이가 r 인 구의 \n  부피 V ⇨ V=;3$; prÜ`\n•반지름의 길이가 r 인 반구의 \n  부피 ⇨ ;3@; prÜ`\n10`cm\n3`cm\n3`cm\n2. 입체도형의 겉넓이와 부피 211"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

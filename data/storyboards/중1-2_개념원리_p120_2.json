@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p120_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 76쪽\n오른쪽 그림의 정오각형에서 다음을 구하시오.\n⑴ 한 내각의 크기\n⑵ ∠AFE의 크기\n⑶ ∠ACD의 크기 \n\"\n#\n&\n'\n$\n%\n풀이\n⑴ 정오각형의 한 내각의 크기는 180ù_(5-2)\n5\n=108ù\n⑵ △ABC는 BAÓ=BCÓ인 이등변삼각형이므로 ∠BAC=;2!;_(180ù-108ù)=36ù\n \n△ABE는 ABÓ=AEÓ인 이등변삼각형이므로 ∠ABE=;2!;_(180ù-108ù)=36ù\n \n따라서 △ABF에서 ∠AFE=36ù+36ù=72ù\n⑶ ∠ACD=∠BCD-∠BCA=108ù-36ù=72ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

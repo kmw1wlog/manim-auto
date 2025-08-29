@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p140_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 물음에 답하시오.\n⑴ ‌\u0007반지름의 길이가 10`cm, 넓이가 20p`cmÛ`인 부채꼴의 호의 길이를 구하시\n오.\n⑵ ‌\u0007호의 길이가 5p`cm, 넓이가 10p`cmÛ`인 부채꼴의 중심각의 크기를 구하시\n오.\b\n4\nM\nS\n반지름의 길이가 r, 호의 길이가 \nl인 부채꼴의 넓이를 S라 하면\n⇨ S=;2!;rl\n140 II. 평면도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

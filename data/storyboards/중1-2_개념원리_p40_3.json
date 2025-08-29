@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p40_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "하기\n개념원리\n정답과 풀이 p.10\n01\n 공간에서 직선과 평면의 위치 관계\n \n① 직선이 평면에 포함된다.\n \n② \n .\n \n③ \n .\n \n아래 그림의 직육면체를 보고, 다음을 구하시오.\n⑴ 모서리 CD를 포함하는 면 \n⑵ 모서리 BF와 평행한 면\n  \n\"\n#\n$\n%\n&\n'\n(\n)\n \n \n  \n\"\n#\n$\n%\n&\n'\n(\n)\n⑶ ‌\u0007면 AEHD와 한 점에서 \n⑷ 면 ABFE에 평행한 모서리 \n만나는 모서리\n  \n\"\n#\n$\n%\n&\n'\n(\n)\n \n \n  \n\"\n#\n$\n%\n&\n'\n(\n)\n02\n \n\"\n)\n1\n \n점 A와 평면 P 사이의 거리\n \n⇨ \n 의 길이\n \n오른쪽 그림의 삼각기둥에서 다음을 구하시오.\n⑴ 점 A와 면 DEF 사이의 거리\n⑵ 점 D와 면 BEFC 사이의 거리\n⑶ 점 F와 면 ADEB 사이의 거리\n\u0014ADN\n\u0015ADN\n\u0016ADN\n\u0017ADN\n\"\n#\n$\n%\n&\n'\n03 \n오른쪽 그림의 직육면체에서 다음을 구하시오.\n⑴ 면 ABCD와 한 모서리에서 만나는 면\n⑵ 면 ABFE와 평행한 면\n⑶ 면 BFGC와 수직인 면\n⑷ 면 CGHD와 면 EFGH의 교선\nB\nF\nD\nA\nH\nG\nE\nC\n40 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p128_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "스스로 서술하기\n정답과 풀이 p.38\n답\n답\n답\n⑴\n⑵\n답\n5\n \n오른쪽 그림과 같은 \n오각형 ABCDE에서 ∠BCD와 \n∠CDE의 이등분선의 교점을 F\n라 할 때, ∠x의 크기를 구하시오. \n\b\n[7점]\n풀이과정\n6\n \n오른쪽 그림에서 \n∠AFE=40ù일 때, \n \n∠A+∠B+∠C+∠D+∠E의 크\n기를 구하시오. [8점] \n \n풀이과정\n&\n\"\n'\n#\n%\n\u0015\u0011±\n$\n4\n \n대각선의 개수가 54개인 정다각형에 대하여 다음 \n물음에 답하시오. [총 6점]\n⑴ 정다각형의 이름을 말하시오. [2점]\n⑵ 한 내각의 크기와 한 외각의 크기를 차례로 구하시오. \b\n \n\b\n[4점]\n풀이과정\n⑴\n3\n \n오른쪽 그림에서 \n∠A=55ù, ∠BDC=115ù일 때, \n∠x+∠y의 크기를 구하시오. \b\n \n\b\n[6점]\n풀이과정\n⑵ \n\"\n\u0019\u0011±\n\u0018\u0013±\n\u0019\u0015±\n#\n$\n%\n&\n'\nY\nA\nB\nx\ny\nC\nD\n55ù\n115ù\n128 II. 평면도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

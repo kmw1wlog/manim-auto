@@ -1,0 +1,39 @@
+﻿{
+  "title": "Physics Demo (Auto)",
+  "language": "en",
+  "scenes": [
+    {
+      "title": "Equation",
+      "shots": [
+        { "id": "S1-1", "manim_preset": "FORMULA", "content": "$m\\frac{dv}{dt} = -bv$" }
+      ]
+    },
+    {
+      "title": "Plot v(t)",
+      "shots": [
+        {
+          "id": "S2-1",
+          "manim_preset": "AXES_PLOT",
+          "content": "v(t) = v0 * e^{-b/m t}",
+          "plot": {
+            "expr": "10*np.exp(-x)",
+            "x_range": [0, 10, 1],
+            "y_range": [0, 11, 1],
+            "label": "v(t)=10e^{-t}",
+            "runtime": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "title": "Takeaways",
+      "shots": [
+        {
+          "id": "S3-1",
+          "manim_preset": "BULLET_POINTS",
+          "content": "Drag decays over time;Terminal velocity with gravity;Separable ODE solution"
+        }
+      ]
+    }
+  ]
+}

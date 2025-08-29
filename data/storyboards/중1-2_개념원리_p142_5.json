@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p142_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림은 직각삼각형 ABC의 각 변을 지름으로 하\n는 반원을 그린 것이다. ABÓ=16`cm, BCÓ=20`cm, \nACÓ=12`cm일 때, 색칠한 부분의 넓이를 구하시오.\b\n\u001e\n\u000e\n\u0012\u0013ADN\n\u0012\u0017ADN\n\u0013\u0011ADN\n\"\n#\n$\n•\u0007주어진 도형을 몇 개의 도형으\n로 나누어 각각의 넓이를 구\n한 후 넓이를 더하거나 뺀다.\n•\u0007공식 활용\n \nC\nB\n\"\n#\n$\n (색칠한 부분의 넓이)\n =(직각삼각형 ABC의 넓이)\n =;2!;ab\n142 II. 평면도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

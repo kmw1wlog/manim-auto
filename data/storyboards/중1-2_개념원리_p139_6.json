@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p139_6",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 색칠한 부분의 둘레의 길이와 넓이를 구하 \n시오.\b\n(지름의 길이가 14`cm인 원의 둘레의 길이)\n+(지름의 길이가 10`cm인 원의 둘레의 길이)\n+(지름의 길이가 4`cm인 원의 둘레의 길이)\n(지름의 길이가 14`cm인 원의 넓이)\n-(지름의 길이가 10`cm인 원의 넓이)\n-(지름의 길이가 4`cm인 원의 넓이)\n\u0015ADN\n\u0017ADN\n\u0017ADN\nS\n반지름의 길이가 r인 원에서\n⇨ ‌\u0007(둘레의 길이)=2pr \n(넓이)=prÛ`\n2. 원과 부채꼴 139"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

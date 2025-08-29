@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p212_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 133쪽\n오른쪽 그림은 반지름의 길이가 8`cm인 구의 1\n4 을 잘라 낸 것이다. \n \n이 입체도형에 대하여 다음을 구하시오.\n⑴ 겉넓이\n⑵ 부피 \n8\u0000cm\n풀이\n⑴ 잘린 부분의 단면의 넓이의 합은 반지름의 길이가 8`cm인 원의 넓이와 같으므로 \n \n(겉넓이)‌\u0007=(구의 겉넓이)_ 3\n4 +(원의 넓이) \n \n=(4p_8Û`)_ 3\n4 +p_8Û`=192p+64p=256p(cmÛ`)\n⑵ (부피)={;3$;p_8Ü`}_ 3\n4 =512p(cmÜ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

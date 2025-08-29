@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p109_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 그림에서 ∠x의 크기를 구하시오.\n⑴ \n\"\n\u0012\u0013\u0011±\n\u0017\u0016±\n#\n$\nY\n \n \n⑵ \n\"\n&\n\u0016\u0016±\n\u0014\u0011±\n\u0015\u0011±\n#\n$\n%\nY\n삼각형의 한 외각의 크기는 그\n와 이웃하지 않는 두 내각의 크\n기의 합과 같다.\n\"\n#\n$\n%\n외각\n⇨ ∠ACD=∠A+∠B\n1. 다각형 109"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

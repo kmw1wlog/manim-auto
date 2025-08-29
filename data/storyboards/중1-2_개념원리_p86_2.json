@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p86_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "가\n합동인 두 도형은 모양과 크기가 각\n각 같다.\n정답과 풀이 p.22\n03\n삼각형의 합동 조건\n⇨ SSS 합동\n SAS 합동 \n ASA 합동\n \n다음 중 오른쪽 그림의 삼각형과 합동인 것은?\n① \n\u0019ADN\n\u0018ADN\n\u0017ADN\n \n② \n\u0018ADN\n\u0017ADN \u0019\u0011±\n③ \n\u0019ADN\n\u0016\u000f\u0013ADN\n\u0019\u0011±\n\u0015\u0011±\n \n④ \n\u0019ADN\n\u0018ADN\n\u0017\u0011±\n \n⑤ \n\u0015\u0011±\n\u0019\u0011±\n\u0019ADN\n\u0017\u0011±\n\u0019ADN\n\u0015\u0011±\n05\n△AOD와 △BOC가 합동임을 이\n용한다.\n \n오른쪽 그림에서 OAÓ=OBÓ, ACÓ=BDÓ이고, \n \n∠AOD=55ù, ∠OCB=25ù일 때, ∠DAO의 크기\n를 구하시오.\b\n55ù\n25ù\nO\nD\nB\nE\nA\nC\n01 \n다음 중 두 도형이 합동이 아닌 것은?\n① 한 변의 길이가 같은 두 정삼각형 \n② 반지름의 길이가 같은 두 원\n③ 넓이가 같은 두 삼각형 \n④ 넓이가 같은 두 정사각형\n⑤ 반지름의 길이와 중심각의 크기가 각각 같은 두 부채꼴\b\n02\n합동인 두 도형의 대응변의 길이와 \n대응각의 크기는 각각 같다.\n \n오른쪽 그림에서 사각형 ABCD와 사각형 \nEFGH가 합동일 때, x+y-z의 값을 구하\n시오.\b\n#\n\"\n%\n(\n'\n\u0019ADN\n[ADN\n\u0012\u0011ADN\n$\n\u0017\u0011±\nY±\nZ±\n\u0016\u0015±\n)\n&\n04 \n오른쪽 그림에서 서로 합동인 삼각형을 찾아 기호를 사\n용하여 나타내고, 이때 사용된 삼각형의 합동 조건을 말\n하시오.\b\nA\nB\nD\nC\n06\nOP³는 ∠XOY의 이등분선이므로 \n∠AOP=∠BOP\n \n오른쪽 그림에서 OP³는 ∠XOY의 이등분선이다. 다음 \n중 점 P에서 OX³, OY³에 이르는 거리가 같음을 설명하\n는 과정에서 필요하지 않은 것은?\n① ∠AOP=∠BOP \n② OPÓ는 공통\n③ OAÓ=OBÓ \n④ ∠OPA=∠OPB\n⑤ △AOPª△BOP\b\n1\n#\n0\n\"\n9\n:\n86 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

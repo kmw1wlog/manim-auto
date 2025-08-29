@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p15_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "가\n정답과 풀이 p.3\n서로 다른 두 점을 지나는 직선은 오\n직 하나뿐이다.\n01 \n다음 중 옳은 것은?\n① 한 점을 지나는 직선은 1개이다.\n② 방향이 같은 두 반직선은 서로 같다.\n③ 직선의 길이는 반직선의 길이의 2배이다.\n④ 서로 다른 두 점을 지나는 직선은 2개이다.\n⑤ 두 점을 잇는 선 중에서 가장 짧은 것은 선분이다.\b\n02 \n오른쪽 그림과 같은 사각뿔에서 교점의 개수를 a개, 교선의 \n개수를 b개라 할 때, a+b의 값을 구하시오.\b\n03\n반직선 AB\n⇨ ‌\u0007점 A에서 시작하여 점 B의 방향\n으로 뻗어 나간다.\n \n오른쪽 그림과 같이 직선 l 위에 네 점 A, B, C, \nD가 있다. 다음 중 옳지 않은 것을 모두 고르면? \b\n\b\n(정답 2개)\n① AC³=AD³ \n② BC³=CB³ \n③ ADÓ=DAÓ\n④ BDê=AC ê \n⑤ CD³=CD ê \b\n\"\n#\n$\n%\nM\n04 \n오른쪽 그림과 같이 원 위에 5개의 점 A, B, C, D, E가 \n있다. 이 중에서 두 점을 지나는 서로 다른 직선의 개수를 \n구하시오.\b\n\"\n#\n$\n%\n&\n05\n2ANÓ=2NMÓ=AMÓ\n2AMÓ=2MBÓ=ABÓ\n \n오른쪽 그림에서 점 M은 ABÓ의 중점이고, 점 N\n은 AMÓ의 중점이다. NMÓ=3`cm일 때, ABÓ의 \n길이는?\n① 9`cm \n② 10`cm \n \n③ 11`cm\n④ 12`cm \n⑤ 13`cm\b\n3`cm\nA\nM\nB\nN\n06\nMNÓ=MPÓ+PNÓ\n \n오른쪽 그림에서 두 점 M, N은 각각 APÓ, PBÓ의 \n중점이다. ABÓ=18`cm일 때, MNÓ의 길이를 구\n하시오.\b\n\"\n.\n1\n/\n#\n\u0012\u0019ADN\n1. 기본 도형 15"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

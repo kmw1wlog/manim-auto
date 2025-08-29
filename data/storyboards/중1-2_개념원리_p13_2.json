@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p13_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 12쪽\n오른쪽 그림과 같이 한 직선 위에 있지 않은 세 점 A, B, C가 \n\"\n#\n$\n \n있다. 다음을 구하시오.\n⑴ 두 점을 지나는 직선의 개수\n⑵ 두 점을 지나는 반직선의 개수\n⑶ 두 점을 지나는 선분의 개수 \n풀이\n⑴ 직선은 AB ê, AC ê, BC ê의 3개이다.\n⑵ ‌\u0007AB³와 BA³는 서로 다른 반직선이므로 반직선의 개수는 직선의 개수의 2\n배이다. 따라서 반직선의 개수는 3_2=6(개)이다.\n⑶ 선분의 개수는 직선의 개수와 같으므로 3개이다. \n참고\n반직선은 AB³, AC³, BA³, BC³, CA³, CB³의 6개이고, 선분은 ABÓ, ACÓ, BCÓ의 3개이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

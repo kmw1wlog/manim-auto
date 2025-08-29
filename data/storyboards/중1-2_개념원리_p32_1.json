@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p32_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "2. 위치 관계\n개념원리 \n이해\n⑴ 점 A는 평면 P 위에 있다.\n⑵ 점 B는 평면 P 위에 있지 않다.\n▶\n▶‌\u0007① 점 A는 평면 P에 포함되고, 점 B는 평면 P에 포함되지 않는다. \n② ‌\u0007‘위에 있다.’라는 표현은 직선이나 평면보다 위쪽에 있다는 것이 아니라 \n \n직선이나 평면에 붙어 있다는 뜻이다.\n참고평면은 보통 기호로 P, Q, R, y와 같이 나타내고, 그림으로 나타낼 때는 평행사변형 모\n양으로 그린다.\nP\nA\nB\n점과 평면은 어떤 위치 관계에 있는가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

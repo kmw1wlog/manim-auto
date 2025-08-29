@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p193_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 122쪽\n오른쪽 그림과 같은 원기둥에 대하여 다음을 구하시오.\n⑴ 밑넓이\n⑵ 옆넓이\n⑶ 겉넓이\n2`cm\n5`cm\n풀이\n전개도를 그리면 오른쪽 그림과 같다.\n⑴ (밑넓이)=p_2Û`=4p(cmÛ`)\n⑵ (옆넓이)=2p_2_5=20p(cmÛ`)\n⑶ (겉넓이)\u0007=4p_2+20p=28p(cmÛ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p112_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 73쪽\n오른쪽 그림에서 다음을 구하시오.\n⑴ ∠AFJ의 크기\n⑵ ∠AJF의 크기\n⑶ ∠x의 크기\n\u0014\u0013±\n\"\n#\n'\n&\n$\n(\n%\n)\n*\n+\nY\n\u0013\u0016±\n\u0015\u0013±\n\u0015\u0014±\n풀이\n⑴ △CEF에서 ∠AFJ=43ù+25ù=68ù\n⑵ △BDJ에서 ∠AJF=32ù+42ù=74ù\n⑶ △AFJ의 세 내각의 크기의 합은 180ù이므로\n \n∠x+68ù+74ù=180ù    ∴ ∠x=38ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

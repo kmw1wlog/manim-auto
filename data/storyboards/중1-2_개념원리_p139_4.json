@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p139_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 물음에 답하시오.\n⑴ ‌\u0007반지름의 길이가 6`cm, 중심각의 크기가 210ù인 부채꼴의 호의 길이와 넓\n이를 구하시오.\n⑵ ‌\u0007반지름의 길이가 3`cm, 호의 길이가 4p`cm인 부채꼴의 중심각의 크기를 \n구하시오.\b\nY±\nS\n반지름의 길이가 r, 중심각의 크\n기가 xù인 부채꼴에서\n⇨ (호의 길이)=2pr_;36{0;\n  (넓이)=prÛ`_;36{0;\n01\n원의 둘레의 길이와 넓이\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

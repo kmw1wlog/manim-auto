@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p79_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "두 도형이 서로 합동이면\n⑴ ‌\u0007대응변의 길이가 같다. \n⇨ ‌\u0007ABÓ=DEÓ, BCÓ=EFÓ, ACÓ=DFÓ\n⑵ ‌\u0007대응각의 크기가 같다. \n⇨ ‌\u0007∠A=∠D, ∠B=∠E, ∠C=∠F\n 오른쪽 그림에서 △ABCª△DEF일 때, \n ⑴ ABÓ의 대응변이 DEÓ이므로 ABÓ=DEÓ=6`cm\n ⑵ ∠D의 대응각이 ∠A이므로 ∠D=∠A=60ù\nA\nB\nC\nD\nE\nF\n\u0017ADN\n#\n$\n\u0016\u0011±\n\u0017\u0011±\n\"\n&\n'\n\u0016\u0011±\n%\n합동인 도형의 성질은 무엇인가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

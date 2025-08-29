@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p137_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "~ 8\n3\n반지름의 길이가 r, 호의 길이가 l인 부채꼴의 넓이를 S라 하면\b\n    S=;2!;rl\n \n0\nS\nM\n4\n(부채꼴의 넓이)=;2!;_(반지름의 길이)_(호의 길이)\n설명원 O에서 반지름의 길이를 r, 부채꼴의 중심각의 크기를 xù라 하면 한 원에서 부채꼴의 \n호의 길이와 넓이는 중심각의 크기에 정비례하므로 부채꼴의 호의 길이 l은\n \n360：x=2pr：l    ∴ l=2pr_;36{0;\n \n또, 부채꼴의 넓이 S는\n \n360：x=prÛ`：S    ∴ S=prÛ`_;36{0;\n \nl=2pr_;36{0;에서 ;36{0;= l\n2pr 이므로 \n \nS=prÛ`_ l\n2pr =;2!;rl\n 반지름의 길이가 6`cm이고 호의 길이가 3p`cm인 부채꼴의 넓이 S를 구하면\n S=;2!;_6_3p=9p(cmÛ`)\n0\nS\nY±\nM\n4\n부채꼴의 호의 길이와 넓이 사이의 관계 핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

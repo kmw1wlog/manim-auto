@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p194_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 그림과 같은 원기둥의 부피를 구하시오.\b\n⑴ \n\u0012\u0013\u0003DN\n\u0017\u0003DN\n \n⑵ \n\u0012\u0011\u0003DN\n\u0019\u0003DN\nI\nS\n⇨ (원기둥의 부피)\n  =(밑넓이)_(높이)\n  =prÛ`_h\n  =prÛ`h\n03\n각기둥의 부피\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p132_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림의 반원 O에서 µAC=3µ BC일 때, \n \n∠BOC의 크기를 구하시오.\b\n\"\n#\n0\n$\n한 원 또는 합동인 두 원에서 호\n의 길이는 중심각의 크기에 정\n비례한다.\n01\n중심각의 크기와 호의 길이\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

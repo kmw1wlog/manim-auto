@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p9_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "⑴ 교점：선과 선 또는 선과 면이 만나서 생기는 점\n⑵ 교선：면과 면이 만나서 생기는 선이며, 교선은 직선이 될 수도 있고 곡선이 될 수도 있다.\n \n \n교점 \n교선\n교점\n \n교점\n \n교선\n \n교선\n교점과 교선이란 무엇인가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

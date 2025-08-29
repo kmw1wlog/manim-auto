@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p42_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 32쪽\n오른쪽 그림의 전개도로 만든 정육면체에서 ABÓ와 평행하면 \n서 동시에 ANÓ과 꼬인 위치에 있는 모서리를 모두 구하시\n오.\n \n.\n-\n)\n#\n\"\n/\n,\n+\n*\n&\n$\n%\n'\n(\n풀이\n전개도를 접어서 정육면체를 만들면 오른쪽 그림과 같다.\n따라서 ABÓ와 평행하면서 동시에 ANÓ과 꼬인 위치에 있는 모서리는 \nJEÓ, KDÓ이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p254_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽은 어느 중학교 남학생과 여학생의 혈\n액형을 조사하여 나타낸 표이다. 혈액형 중 \n여학생의 비율이 더 높은 혈액형을 구하시오.\n학교별 전체 학생 수가 다르므로 \n상대도수를 구하여 자료를 비교\n한다.\n혈액형\n남학생 (명)\n여학생 (명)\nA\n20\n12\nB\n11\n6\nAB\n6\n5\nO\n13\n7\n합계\n50\n30\n254 IV. 통계"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

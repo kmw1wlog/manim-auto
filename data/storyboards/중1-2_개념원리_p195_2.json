@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p195_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 124쪽\n오른쪽 그림과 같은 전개도로 만들어지는 원기둥의 부피가 \n \n300p`cmÜ`일 때, 이 원기둥의 겉넓이를 구하시오.\n\u0016ADN\n풀이\n주어진 전개도로 만들어지는 원기둥은 오른쪽 그림과 같으므로 원기둥의 높이를 \nh`cm라 하면 부피가 300p`cmÜ`이므로\np_5Û`_h=300p    ∴ h=12\n즉, 전개도로 만들어지는 원기둥의 높이는 12`cm이다.\n(밑넓이)=p_5Û`=25p(cmÛ`), (옆넓이)=2p_5_12=120p(cmÛ`)\n∴ (겉넓이)=25p_2+120p=170p(cmÛ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

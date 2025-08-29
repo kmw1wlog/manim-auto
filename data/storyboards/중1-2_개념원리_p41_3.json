@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p41_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 30쪽\n오른쪽 그림의 정육면체에서 면 AEGC와 수직인 면이 아닌 것을 \b\n \n모두 고르면? (정답 2개) \n① 면 ABCD \n② 면 BFHD \n③ 면 BFGC \n④ 면 EFGH\n 면 CGHD\n\"\n#\n$\n%\n&\n'\n(\n)\n풀이\n면 BFGC와 면 CGHD는 면 AEGC와 수직인 직선을 포함하지 않으므로 면 BFGC와 면 CGHD\n는 면 AEGC와 수직이 아니다.    ∴ ③,"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

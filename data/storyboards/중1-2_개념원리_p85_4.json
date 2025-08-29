@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p85_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 55쪽\n오른쪽 그림에서 사각형 ABCD는 정사각형이고, 두 점 E, F는 각 \n \n각 변 BC, CD의 중점일 때, 다음 물음에 답하시오.\n⑴ △ABEª△BCF임을 설명하시오.\n⑵ ∠APB의 크기를 구하시오.\n풀이\n⑴ △ABE와 △BCF에서 ABÓ=BCÓ, BEÓ=CFÓ, ∠ABE=∠BCF=90ù\n \n∴ △ABE≡△BCF(SAS 합동)\n⑵ △ABE≡△BCF이므로 ∠BAP=∠CBP이고\n \n∠ABP+∠CBP=90ù이므로 ∠ABP+∠BAP=∠ABP+∠CBP=90ù\n \n그런데 △ABP의 세 내각의 크기의 합은 180ù이므로\n \n∠APB=180ù-(∠ABP+∠BAP)=180ù-90ù=90ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

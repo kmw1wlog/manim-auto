@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p4_8",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림의 정팔각형에서 각 변을 연장한 직선을 그었을 \n때, BC ê와 한 점에서 만나는 직선의 개수를 구하시오. \n \n%\n$\n#\n&\n'\n\"\n#\n$\n(\n)\n'\n%\n&\n\"\n두 직선의 위치 관계\n⇨ 변 또는 모서리를 직선으로 \n연장하여 생각한다.\n01\n점과 직선, 점과 평면의 위치 관계\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

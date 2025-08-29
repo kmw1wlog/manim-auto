@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p102_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 67쪽\n십오각형의 한 꼭짓점에서 그을 수 있는 대각선의 개수를 a개, 이때 생기는 삼각형의 \n개수를 b개라 할 때, b-a의 값을 구하시오. \n풀이\n십오각형의 한 꼭짓점에서 그을 수 있는 대각선의 개수는 15-3=12(개)    ∴ a=12\n이때 생기는 삼각형의 개수는 15-2=13(개)    ∴ b=13\n∴ b-a=13-12=1"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

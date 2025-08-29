@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p36_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 26쪽\n한 평면 위에 있는 서로 다른 세 직선 l, m, n에 대하여 다음  안에 알맞은 기호를 \n써넣으시오.\n⑴ lm, mn이면 l \n n \n⑵ lm, m⊥n이면 l \n n\n⑶ l⊥m, m⊥n이면 l \n n \n⑷ l⊥m, mn이면 l \n n \n풀이\n⑴ \nM\nN\nO\n \n⑵ \nM\nN\nO\n \n⑶ \nM\nO\nN\n \n⑷ \nN\nO\nM\n \n∴ l  n \n∴ l ⊥ n \n∴ l  n \n∴ l ⊥ n"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

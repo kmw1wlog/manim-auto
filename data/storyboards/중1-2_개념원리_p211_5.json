@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p211_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 132쪽\n오른쪽 그림과 같은 입체도형의 부피를 구하시오.\n\u0014\u0003DN\n\u0016\u0003DN\n풀이\n(반구의 부피)=(구의 부피)_;2!;={;3$;p_3Ü`}_;2!;=18p(cmÜ`)\n(원뿔의 부피)=;3!;_(p_3Û`)_5=15p(cmÜ`)\n∴ (부피)=18p+15p=33p(cmÜ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

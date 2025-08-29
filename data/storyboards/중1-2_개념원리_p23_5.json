@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p23_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같이 직선 AB와 직선 CD가 서로 수직으\n로 만나고 AHÓ=BHÓ일 때, 다음 중 옳지 않은 것은?\n① AB ê⊥CD ê\n② CHÓ=DHÓ\n③ 점 H는 ABÓ의 중점이다.\n④ 점 C와 AB ê 사이의 거리는 CHÓ의 길이이다.\n⑤ 점 C에서 AB ê에 내린 수선의 발은 점 H이다.\b\n점과 직선 사이의 거리 \n⇨ ‌\u0007점에서 직선에 내린 수선의 \n발까지의 거리\n\"\n#\n%\n)\n$\n1. 기본 도형 23"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p49_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 33쪽\n오른쪽 그림에서 lm일 때, ∠x, ∠y, ∠z의 크기를 각각 구\nM\n[\n\u0019\u0016±\nN\n\u0015\u0011±\nY\nZ\n하시오.\n풀이\n맞꼭지각의 크기는 같으므로 ∠z=40ù \nlm이므로 ∠x+∠z=85ù(엇각)이고, ∠z=40ù이므로\n∠x+40ù=85ù    ∴ ∠x=45ù \n또, 180ù-∠y=40ù(동위각)    ∴ ∠y=140ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

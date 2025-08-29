@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p103_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 물음에 답하시오.\n⑴ 대각선의 개수가 44개인 다각형을 구하시오.\n⑵ 대각선의 개수가 90개인 다각형의 변의 개수를 구하시오.\b\n구하는 다각형을 n각형이라 생\n각하고 식을 세운 다음, 조건을 \n만족시키는 n의 값을 구한다.\n1. 다각형 103"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p76_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 중 △ABC가 하나로 정해지지 않는 것을 모두 고르면? (정답 2개)\n① ABÓ=5`cm, BCÓ=8`cm, CAÓ=12`cm\n② ACÓ=6`cm, ∠A=45ù, ∠B=50ù\n③ ABÓ=9`cm, BCÓ=3`cm, CAÓ=6`cm\n④ ABÓ=1`cm, ∠B=80ù, BCÓ=9`cm\n⑤ BCÓ=4`cm, CAÓ=5`cm, ∠A=45ù\b"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

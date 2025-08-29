@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p25_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "정답과 풀이 p.5\n01 오른쪽 그림과 같은 육각뿔\n의 교점의 개수는 a개, 교선\n의 개수는 b개일 때, a+b의 \n값은?\n① 16 \n② 18\n③ 19 \n④ 20\n⑤ 21\b\n02 오른쪽 그림과 같이 직선 \nl 위에 세 점 A, B, C가 \n있다. 다음 중 옳지 않은 것은?\n① ABÓ=BAÓ \n② BC ê=AB ê\n③ CB ê=BAê \n \n④ AB³=AC³\n⑤ CA³=AC³\b\nl\nB\nC\nA\n03 오른쪽 그림과 같이 한 직선 \n위에 있지 않은 네 점 A, B, \nC, D가 있다. 이 중에서 두 \n점을 골라 그을 수 있는 서로 \n다른 직선의 개수를 구하시오.\b\nB\nA\nD\nC\n04 다음 그림에서 두 점 M, N은 선분 AB의 삼등분\n점일 때, 다음 중 옳지 않은 것은?\nA\nM\nN\nB\n① MNÓ=NBÓ \n② 2AMÓ=MBÓ\n③ ANÓ=2MNÓ \n④ ;3!;ABÓ=NBÓ\n⑤ 2MBÓ=ANÓ\n05 다음 그림에서 점 C는 ADÓ의 중점이고, 점 B는 \nACÓ의 중점이다. ADÓ=16`cm일 때, BDÓ의 길\n이는?\n16`cm\nA\nC\nD\nB\n① 9`cm \n② 10`cm \n③ 11`cm\n④ 12`cm \n⑤ 13`cm\b\n06 다음 그림에서 ABÓ=24`cm, ACÓ=16`cm이다. \nACÓ의 중점을 M, CBÓ의 중점을 N이라 할 때, \b\nMNÓ의 길이는?\n\"\n.\n$\n/\n#\n\u0013\u0015ADN\n\u0012\u0017ADN\n① 11`cm \n② 12`cm \n③ 13`cm\n④ 14`cm \n⑤ 15`cm\b\n1. 기본 도형 25"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

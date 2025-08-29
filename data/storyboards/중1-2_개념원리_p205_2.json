@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p205_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 130쪽\n오른쪽 그림과 같은 부채꼴을 옆면으로 하는 원뿔의 부피가 96p`cmÜ`  \n일 때, 이 원뿔의 높이를 구하시오.\n\u0012\u0011\u0003DN\n\u0013\u0012\u0017±\n풀이\n주어진 전개도로 만들어지는 원뿔은 오른쪽 그림과 같으므로 밑면인 원의 반지\n름의 길이를 r`cm라 하면 2p_10_ 216\n360 =2pr    ∴ r=6\n즉, 밑면인 원의 반지름의 길이는 6`cm이다.\n또, 이 원뿔의 높이를 h`cm라 하면 부피가 96p`cmÜ`이므로\n;3!;_(p_6Û`)_h=96p    ∴ h=8\n따라서 구하는 원뿔의 높이는 8`cm이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

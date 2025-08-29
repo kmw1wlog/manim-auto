@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p134_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 BEÓ는 원 O의 지름이고 \nABÓ=CDÓ=DEÓ이다. ∠COE=90ù일 때, ∠AOB의 \b\n \n크기를 구하시오.\b\n\"\n#\n0\n$\n%\n&\n한 원 또는 합동인 두 원에서 같\n은 크기의 중심각에 대한 현의 \n길이는 같다.\n134 II. 평면도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

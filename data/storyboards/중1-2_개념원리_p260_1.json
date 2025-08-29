@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p260_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "정답과 풀이 p.81\n01 다음은 성은이네 반 학생들의 키를 조사하여 나\n타낸 줄기와 잎 그림이다. 성은이의 키가 잎이 가\n장 많은 줄기에 속할 때, 성은이보다 키가 작은 \n학생은 적어도 몇 명인지 구하시오.\b\n학생들의 키\n( 12|3은 123`cm ) \n줄기\n잎\n12\n13\n14\n15\n16\n3\n4\n9\n0\n1\n2\n6\n7\n3\n4\n5\n7\n8\n8\n9\n2\n6\n9\n0\n4\n02 다음은 피아노 학원 학생들의 하루 동안의"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

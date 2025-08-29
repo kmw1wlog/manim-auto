@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p75_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 50쪽\n두 변의 길이와 그 끼인각의 크기가 오른쪽 그림과 같은 △ABC를 \b\n \n작도하시오.\nC\nD\n\"\n풀이\n❶ ∠A와 크기가 같은 각인 ∠XAY를 작도한다.\n❷ 점 A를 중심으로 반지름의 길이가 b인 원을 그려 반직선 AX와의 교점을 C라 한다.\n❸ 점 A를 중심으로 반지름의 길이가 c인 원을 그려 반직선 AY와의 교점을 B라 한다.\n❹ 점 B와 점 C를 이으면 △ABC가 구하는 삼각형이다.\n9\n9\n\"\n\"\n#\n#\n$\n\"\n\"\nC\nC\nC\nD\nD\n9\n:\n9\n:\n:\n:\n❹\n❸ \n❷ \n❶ \n$\n$\n두 변의 길이와 그 끼인각이 아닌 \n다른 한 각의 크기가 주어질 때\n⇨ ‌\u0007삼각형은 하나로 정해지지 \n않는다.\n3. 작도와 합동 75"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

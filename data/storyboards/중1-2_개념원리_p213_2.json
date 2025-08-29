@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p213_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 134쪽\n지름의 길이가 6`cm인 구를 반으로 자른 반구에 오른쪽 그림과 \n \n같이 원뿔이 꼭 맞게 들어가 있다. 반구와 원뿔의 부피의 비를 가\n장 간단한 자연수의 비로 나타내시오.\n6`cm\n풀이\n(반구의 부피)={;3$;p_3Ü`}_;2!;=18p(cmÜ`)\n(원뿔의 부피)=;3!;_(p_3Û`)_3=9p(cmÜ`)\n∴ (반구의 부피)：(원뿔의 부피)=18p：9p=2：1"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

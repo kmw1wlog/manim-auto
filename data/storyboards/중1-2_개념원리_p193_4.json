@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p193_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 원기둥의 겉넓이를 구하시오. \b\n5\u0000cm\n4p\u0000cm\n2\u0000cm\n10`cm\n10`cm\n•\u0007원기둥의 전개도에서 ▶\n(직사각형의 가로의 길이)\n =\u0007(밑면인 원의 둘레의 길이)\n•\u0007원의 반지름의 길이가 r일 때\b▶\n(원의 넓이)=prÛ` \n▶\n(원의 둘레의 길이)=2pr\n01\n각기둥의 겉넓이\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

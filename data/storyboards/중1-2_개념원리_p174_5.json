@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p174_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 중 어떤 평면으로 잘라도 그 단면의 모양이 항상 같은 회전체는?\n① 원기둥 \n② 원뿔 \n \n③ 구\n④ 반구 \n⑤ 원뿔대\b\n•\u0007회전축을 포함하는 평면으로 \n자른 단면은 회전체를 정면으\n로 본 모양과 같다.\n ⇨ \n(\nÈ\n{\nÈ\n9\n원기둥：직사각형\n원뿔：이등변삼각형\n원뿔대：등변사다리꼴\n구：원\n•‌\u0007회전체를 회전축에 수직인 평\n면으로 자른 단면은 항상 원\n이다.\n174 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

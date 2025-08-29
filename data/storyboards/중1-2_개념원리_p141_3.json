@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p141_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 그림에서 색칠한 부분의 넓이를 구하시오.\n⑴ \u0007\n\u0019ADN\n\u0019ADN\n \n \n⑵ \n\u0015ADN\n\u0015ADN\n\u0015ADN\n\u0015ADN\n㉠\n=\n-\n(색칠한 부분의 넓이)\n=(전체의 넓이)\n \u0007-(색칠하지 않은 부분의 넓이)\n05\n색칠한 부분의 둘레의 길이\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

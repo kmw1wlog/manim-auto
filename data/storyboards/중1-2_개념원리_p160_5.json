@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p160_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 중 모서리의 개수와 꼭짓점의 개수의 합이 가장 많은 입체도형은?\n① 삼각뿔대 \n② 오각기둥 \n③ 칠각뿔\n④ 육각뿔 \n⑤ 사각뿔대\b\n•모서리의 개수\n ( n각기둥：3n\n { n각뿔：2n\n 9 n각뿔대：3n\n•꼭짓점의 개수\n ( n각기둥：2n\n { n각뿔：n+1\n 9 n각뿔대：2n\n160 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

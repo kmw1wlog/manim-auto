@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p3_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "를 푸는 방법과 틀리기 쉬운 부분을 체크하여 개념과 원리를 충실\n히 익히도록 하였습니다.\n따라서 이 책의 구성에 따라 인내심을 가지고 꾸준히 학습한다면 수학에 대하여 흥미와 자\n신감을 갖게 될 것입니다. \n이 책을 \n펴내면서\n생각하는 방법을 알려 주는 개념원리수학"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

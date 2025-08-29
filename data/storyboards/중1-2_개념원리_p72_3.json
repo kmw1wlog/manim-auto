@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p72_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "하기\n개념원리\n정답과 풀이 p.19\n04\n 삼각형이 하나로 정해지는 경우는?\n \n다음 중 ABÓ=5`cm일 때, 삼각형 ABC가 하나로 결정되지 않는 것은?\n① ACÓ=5`cm, BCÓ=7`cm \n② ACÓ=3.7`cm, ∠B=60ù\n③ BCÓ=9`cm, ∠B=90ù \n④ ∠A=70ù, ACÓ=5`cm\n⑤ ∠A=30ù, ∠B=50ù\b\n03\n 삼각형의 작도\n \n⑴ 세 변의 길이가 주어질 때\n \n⑵ ‌\u0007두 변의 길이와 그 끼인각의 크키\n가 주어질 때\n \n⑶ ‌\u0007한 변의 길이와 그 양 끝 각의 크\n기가 주어질 때\n \n다음 삼각형 ABC의 작도 순서에 맞게  안에 알맞은 것을 써넣으시오.\n⑴ \n  작도 순서 : BCÓ Ú \n Ú ACÓ\n⑵ \n  작도 순서 : ∠B Ú BAÓ Ú \n Ú \n \n⑶ \n  작도 순서 : \n Ú ∠B Ú \n \na\nc\nb\na\nc\nb\nA\nB\nC\na\na\nc\nc\nA\nB\nC\nB\na\nA\nB\nC\nB\nC\na\n02\n 삼각형의 세 변의 길이 사이의 관계\n \n⇨ ‌\u0007(나머지 두 변의 길이의 합) \n \n (가장 긴 변의 길이)\n \n세 선분의 길이가 다음과 같을 때, 삼각형을 만들 수 있으면 표, 만들 수 없\n으면 _표를 하시오.\n⑴ 4`cm, 5`cm, 6`cm\b\n(\n)\n⑵ 6`cm, 6`cm, 12`cm\b\n(\n)\n⑶ 3`cm, 4`cm, 5`cm\b\n(\n)\n⑷ 2`cm, 8`cm, 11`cm \b\n(\n)\n01\n 대변이란? \n \n대각이란?\n \n오른쪽 그림의 삼각형 ABC에서 다음을 구하시오.\n⑴ ∠B의 대변의 길이\n⑵ ∠C의 대변의 길이\n⑶ ABÓ의 대각의 크기\n⑷ BCÓ의 대각의 크기\n\"\n\u0018\u0011±\n\u0016\u0011±\n\u0017\u0011±\n\u0018ADN\n\u0017ADN\n#\n$\n72 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

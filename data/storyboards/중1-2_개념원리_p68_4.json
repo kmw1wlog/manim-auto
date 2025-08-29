@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p68_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림은 직선 l 위에 있지 않은 한 점 P를 지나고 \n직선 l과 평행한 직선을 작도한 것이다. 다음 보기 중 옳지 \n않은 것을 모두 고르시오. \nㄱ. ACÓ=PRÓ\nㄴ. ABÓ=BCÓ\nㄷ. ∠BAC=∠QPR\nㄹ. ‌\u0007엇각의 크기가 같으면 두 직선이 평행하다는 성질\n이 이용되었다.\nㅁ. 크기가 같은 각의 작도가 사용되었다.\n보기\n평행선의 작도\n⇨ ‌\u0007동위각(또는 엇각)의 크기가 \n같으면 두 직선이 평행하다\n는 성질을 이용한다.\nP\n㉠\n㉡\n㉢\n㉤\n㉥\n㉣\nl\nm\nl\nB\nC\nA\nR\nQ\nP\n68 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

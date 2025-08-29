@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p140_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 90쪽\n오른쪽 그림의 부채꼴에서 다음을 구하시오.\n⑴ 색칠한 부분의 둘레의 길이\n⑵ 색칠한 부분의 넓이\n \n0\n#\n%\n$\n\"\n\u0017\u0011±\n\u0014ADN\n\u0017ADN\n풀이\n⑴ (색칠한 부분의 둘레의 길이)=(호 AB의 길이)+(호 CD의 길이)+ACÓ+BDÓ\n \n \n=2p_9_ 60\n360 +2p_3_ 60\n360 +6+6\n \n \n=3p+p+12=4p+12(cm)\n⑵ (색칠한 부분의 넓이)‌\u0007=(부채꼴 AOB의 넓이)-(부채꼴 COD의 넓이) \n \n=p_9Û`_ 60\n360 -p_3Û`_ 60\n360 = 27\n2 p-;2#;p=12p(cmÛ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

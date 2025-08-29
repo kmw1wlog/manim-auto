@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p12_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같이 직선 l 위에 네 점 P, Q, R, S가 있다. \n \n다음 중 옳지 않은 것은?\n① PQ³=QP³ \n② QR³=QÕS² \n③ QRÓ=RQÓ \n④ PS ê=QRê \n⑤ PQê=RS ê\b\n1\n2\n3\n4\nM\n•ABê \n ⇨ 두 점 A, B를 지나는 직선\n•\u0007      `  OA³\n•같은 반직선\n ⇨ ‌\u0007시작점과 뻗어 나가는 방향\n이 모두 같은 반직선\n뻗어 나가는 \n방향\n시작점\n01\n교점, 교선의 개수\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p120_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림의 정육각형에서 다음을 구하시오. \n⑴ 한 내각의 크기\n⑵ ∠x의 크기 \b\n#\n(\nY\n&\n'\n$\n%\n\"\n(정`n각형의 한 내각의 크기)\n= 180ù_(n-2)\nn\n07\n정다각형의 한 내각의 크기와 한 외각의 크기의 비\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

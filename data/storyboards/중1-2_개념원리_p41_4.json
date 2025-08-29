@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p41_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 직육면체에서 면 AEHD와 평행한 \n \n면의 개수를 a개, 수직인 면의 개수를 b개라 할 때, \na+b의 값을 구하시오.\nB\nF\nD\nA\nH\nG\nE\nC\n두 평면의 수직\n⇨ ‌\u0007평면 P가 평면 Q에 수직인 \n직선 l을 포함할 때\n⇨ P⊥Q\n2\n1\nM\n01\n공간에서 직선과 평면의 위치 관계\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

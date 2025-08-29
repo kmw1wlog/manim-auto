@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p23_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 16쪽\n오른쪽 그림에서 점 A와 BC ê 사이의 거리를 x`cm, 점 B와\n13`cm\n7`cm\n9`cm\nA\nD\nB\nC\n \nCDê 사이의 거리를 y`cm라 할 때, x+y의 값을 구하시오.\n풀이\n점 A와 BC ê 사이의 거리는 CDÓ의 길이이므로 x=7\n점 B와 CDê 사이의 거리는 BCÓ의 길이이므로 y=13\n∴ x+y=7+13=20"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

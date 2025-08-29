@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p160_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 104쪽\n육각기둥의 면의 개수를 a개, 십이각뿔의 모서리의 개수를 b개, 구각뿔대의 꼭짓점의 \n개수를 c개라 할 때, a+b+c의 값을 구하시오.\n풀이\n육각기둥의 면의 개수는\n6+2=8(개)    ∴ a=8\n십이각뿔의 모서리의 개수는\n12_2=24(개)    ∴ b=24\n구각뿔대의 꼭짓점의 개수는\n9_2=18(개)    ∴ c=18\n∴ a+b+c=8+24+18=50"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

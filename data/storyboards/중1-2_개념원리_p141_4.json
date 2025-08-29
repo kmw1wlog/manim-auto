@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p141_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 91쪽\n오른쪽 그림에서 색칠한 부분의 둘레의 길이를 구하시오. \n\u0015\u0016±\n\u0017ADN\n풀이\n(색칠한 부분의 둘레의 길이)\n=µAB+µ BC+ACÓ\n=2p_6_;2!;+2p_12_ 45\n360 +12 \n=6p+3p+12=9p+12(cm)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

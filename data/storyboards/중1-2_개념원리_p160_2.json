@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p160_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 105쪽\n모서리의 개수가 30개인 각뿔대의 면의 개수를 x개, 꼭짓점의 개수를 y개라 할 때, \nx+y의 값을 구하시오.\n풀이\n주어진 각뿔대를 n각뿔대라 하면\n3n=30    ∴ n=10\n따라서 십각뿔대의 면의 개수는\n10+2=12(개)    ∴ x=12\n꼭짓점의 개수는\n10_2=20(개)    ∴ y=20\n∴ x+y=12+20=32"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p30_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "정답과 풀이 p.8\n답\n2단계 BCÓ의 길이 구하기 [2점] \b\n3단계 MNÓ의 길이 구하기 [2점] \b\n1-1\n \n다음 그림에서 ABÓ=3BCÓ이고, ABÓ=2AMÓ, \nBCÓ=2BNÓ이다. AMÓ=9`cm일 때, MNÓ의 길이를 구하시\n오. [6점]\nA\nC\nM\nB N\n9`cm\n풀이과정\n1단계 ABÓ의 길이 구하기 [2점]\b\n답 18`cm\n3단계 BCÓ의 길이 구하기 [2점]\nBCÓ=;4#;ACÓ=;4#;_24=18(cm)\n2단계 ACÓ와 BCÓ 사이의 관계 구하기 [2점]\nACÓ=ABÓ+BCÓ=;3!;BCÓ+BCÓ=;3$;BCÓ\n다음 그림에서 3ABÓ=BCÓ이고, 두 점 M, N은 각각 ABÓ, \nBCÓ의 중점이다. MNÓ=12`cm일 때, BCÓ의 길이를 구하시\n오. [6점]\n\u0012\u0013ADN\n\"\n#\n$\n.\n/\n풀이과정\n1단계 ACÓ의 길이 구하기 [2점]\nACÓ‌\u0007=ABÓ+BCÓ=2(MBÓ+BNÓ)=2MNÓ \n \n=2_12=24(cm)\n답\n답\n3\n \n오른쪽 그림에서\n∠AOC=∠BOD=90ù일 때, \n∠x, ∠y의 크기를 각각 구하시오. \n\b\n[6점] \n풀이과정\n2\n \n오른쪽 그림에서 \nAB ê⊥OD³, OC³⊥OE³이고 \n∠x+∠y=52ù일 때, ∠y의 크기\n를 구하시오. [6점] \n풀이과정\n\"\n#\n$\n%\n&\n0\nY\nZ\nx\ny\n40ù\nA\nE\nD\nC\nB\nO\n30 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

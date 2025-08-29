@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p197_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같이 구멍이 뚫린 사각기둥의 겉넓이\n와 부피를 구하시오.\b\n바깥쪽의 옆넓이\n안쪽의 옆넓이\n7\u0000cm\n9\u0000cm\n6\u0000cm\n3\u0000cm\n4\u0000cm\n(구멍이 뚫린 기둥의 부피)\n=\u0007(큰 기둥의 부피) \n▶\n-(작은 기둥의 부피)\nh\na\nb\n⇨ V=ph(bÛ`-aÛ`)\n2. 입체도형의 겉넓이와 부피 197"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

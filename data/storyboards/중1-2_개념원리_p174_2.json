@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p174_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 111쪽\n오른쪽 그림과 같은 직각삼각형을 직선 l을 회전축으로 하여 1회전 시킬 때 생 \n기는 회전체를 평면으로 자를 때, 다음 중 단면의 모양이 될 수 없는 것은? \n① \n \n \n \n③ \n \n④ \n \n ⑤ \nl\n풀이\n① \n \n③ \n \n④ \n \n⑤ \n∴"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

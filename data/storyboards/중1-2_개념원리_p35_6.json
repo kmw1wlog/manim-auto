@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p35_6",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에 대한 다음 설명 중 옳은 것은?\n① 직선 l은 점 C를 지난다.\n② 점 A는 직선 l 위에 있지 않다.\n③ 점 B는 직선 l 위에 있지 않다.\n④ 점 C는 평면 P 위에 있지 않다.\n⑤ 점 D는 평면 P 위에 있지 않다.\b\nl\nP\nB\nD\nA\nC\n점과 직선의 위치 관계\n① 점이 직선 위에 있다. \n② 점이 직선 위에 있지 않다.\n2. 위치 관계 35"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

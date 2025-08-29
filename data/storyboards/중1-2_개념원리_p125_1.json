@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p125_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "07 외각의 크기의 비가 1：2：3：4：5인 오각형에\n서 크기가 가장 큰 내각과 가장 작은 내각의 크기\n의 합을 구하시오. \n12 다음 그림에서 ∠FAB=40ù이고, \b\n \n∠AFB=∠BGC=∠CHD=∠DIE=30ù일 \n때, ∠x의 크기를 구하시오.\n\" #\n$\n*\n)\n(\n'\nY\n%\n&\n\u0015\u0011±\n08 오른쪽 그림에서 \n∠a+∠b+∠c+∠d\b\n \n\b\n+∠e+∠f \n의 크기를 구하시오. \nB\nC\nG\nF\nD\nE\n09 어떤 정다각형의 내각의 크기의 합이 1200ù보다 \n크고 1300ù보다 작다고 한다. 이 정다각형의 한 \n외각의 크기를 구하시오. \n10 오른쪽 그림에서 \b\n \n∠a+∠b+∠c+∠d\b\n \n\b +∠e+∠f+∠g+∠h \n의 크기를 구하시오. \nB\nC\nD\nH\nI\nE\nF\nG\n13 오른쪽 그림의 △ABC\n에서 점 D는 ∠B의 이\n등분선과 ∠C의 외각의 \n이등분선의 교점이다. \b \n∠BDC=35ù, \n \n∠ACB=30ù일 때, ∠x의 크기는?\n① 60ù \n② 65ù \n③ 70ù\n④ 75ù \n⑤ 80ù\n\"\n#\n$\n&\n%\n\u0014\u0016±\n\u0014\u0011±\nY\n14 오른쪽 그림의 정육각형에\n서 선분 BF와 선분 AC, 선\n분 AE의 교점을 각각 P, Q\n라 할 때, ∠x+∠y의 크기\n를 구하시오. \n\"\n%\n$\n#\n&\n'\n1\n2\nY\nZ\n11 오른쪽 그림에서 \n∠a+∠b+∠c+∠d\b\n \n\b\n+∠e+∠f \n의 크기를 구하시오. \nB\nC\nD\nF\nE\nG\n1. 다각형 125"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p6_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "차례\n기본 도형\nI\n1\n기본 도형\n008\n2\n위치 관계\n032\n3\n작도와 합동\n064\n평면도형\nII\n1\n다각형\n098\n2\n원과 부채꼴\n130\n입체도형\nIII\n1\n다면체와 회전체\n156\n2\n입체도형의 겉넓이와 부피\n188\n통계\nIV\n1\n자료의 정리와 해석\n226"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

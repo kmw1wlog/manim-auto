@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p79_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "2\n두 삼각형은 다음의 각 경우에 서로 합동이다.\n⑴ 대응하는 세 변의 길이가 각각 같을 때 (SSS 합동)\n  ABÓ=DEÓ, BCÓ=EFÓ, CAÓ=FDÓ\n  ⇨ △ABC≡△DEF\n⑵ ‌\u0007대응하는 두 변의 길이가 각각 같고, 그 끼인각의 크기가 \n같을 때 (SAS 합동)\n  ABÓ=DEÓ, BCÓ=EFÓ, ∠B=∠E\n  ⇨ △ABC≡△DEF\n⑶ ‌\u0007대응하는 한 변의 길이가 같고, 그 양 끝 각의 크기가 각각 \n \n같을 때 (ASA 합동)\n  BCÓ=EFÓ, ∠B=∠E, ∠C=∠F\n  ⇨ △ABC≡△DEF\nA\nB\nC\nD\nE\nF\nA\nB\nC\nD\nE\nF\nA\nB\nC\nD\nE\nF\n▶\n▶① S는 side(변), A는 angle(각)의 첫 글자이다.\n② S   S   S          S   A   S          A S A\n ‌\u0007오른쪽 그림의 △ABC와 △DFE에서 \n \nABÓ=DFÓ, BCÓ=FEÓ, ∠B=∠F이므로 \n△ABCª△DFE(SAS 합동)\n세 변\n끼인각\n두 변\n한 변\n양 끝 각\n\u0018ADN\n\u0018ADN\n\u001aADN\n\u001aADN\n#\n$\n&\n'\n\u0016\u0016±\n\u0016\u0016±\n\"\n%\n삼각형의 합동 조건이란 무엇인가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

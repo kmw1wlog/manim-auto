@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p73_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 중 삼각형의 세 변의 길이가 될 수 있는 것은?\n① 2`cm, 4`cm, 6`cm \n \n② 3`cm, 4`cm, 7`cm\n③ 4`cm, 6`cm, 11`cm \n④ 6`cm, 7`cm, 10`cm\n⑤ 8`cm, 8`cm, 17`cm\b\n삼각형의 세 변의 길이 사이의 \n관계 \n⇨ ‌\u0007(가장 긴 변의 길이)< \b\n \n(나머지 두 변의 길이의 합)\n02\n삼각형의 세 변의 길이가 주어질 때 미지수 구하기 ⑴\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

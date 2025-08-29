@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p110_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 71쪽\n오른쪽 그림의 △ABC에서 ∠B와 ∠C의 이등분선의 교점을 \nD라 할 때, 다음을 구하시오.\n⑴ ∠A=60ù일 때, ∠BDC의 크기\n⑵ ∠BDC=130ù일 때, ∠A의 크기 \n#\n$\n\"\n%\n풀이\n⑴ △ABC에서 ∠A=60ù이므로 ∠ABC+∠ACB=180ù-60ù=120ù\n  △DBC에서 \n \n∠BDC‌\u0007=180ù-(∠DBC+∠DCB)=180ù- 1\n2 (∠ABC+∠ACB) \n \n=180ù- 1\n2 _120ù=120ù\n⑵ △DBC에서 ∠BDC=130ù이므로 ∠DBC+∠DCB=180ù-130ù=50ù\n \n△ABC에서 \n \n∠A‌\u0007=180ù-(∠ABC+∠ACB)=180ù-2(∠DBC+∠DCB) \n \n=180ù-2_50ù=80ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

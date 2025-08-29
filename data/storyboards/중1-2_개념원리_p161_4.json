@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p161_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 106쪽\n다음 조건을 모두 만족시키는 입체도형의 이름을 말하시오.\n㈎ 칠면체이다.\n㈏ 두 밑면은 서로 평행하고 합동인 다각형이다.\n㈐ 옆면의 모양은 직사각형이다.\n풀이\n㈏, ㈐의 조건으로부터 주어진 입체도형은 각기둥이다. \n이 입체도형을 n각기둥이라 하면 ㈎의 조건에서 칠면체이므로 \nn+2=7    ∴ n=5\n따라서 구하는 입체도형은 오각기둥이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

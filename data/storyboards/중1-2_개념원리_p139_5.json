@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p139_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 89쪽\n오른쪽 그림에서 색칠한 부분의 둘레의 길이와 넓이를 구하시오.\n \n\u0012\u0011ADN\n\u0015ADN\n풀이\n가장 큰 원의 지름의 길이가 10+4=14(cm)이므로\n(색칠한 부분의 둘레의 길이)\u0007=2p_7+2p_5+2p_2 \n \n=14p+10p+4p=28p(cm)\n(색칠한 부분의 넓이)\u0007=p_7Û`-p_5Û`-p_2Û` \n \n=49p-25p-4p=20p(cmÛ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

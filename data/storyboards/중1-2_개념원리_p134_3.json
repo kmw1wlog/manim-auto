@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p134_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림의 원 O에서 ∠AOB=60ù, ∠COD=30ù일 \n때, 다음 중 옳지 않은 것은?\n① ABÓ=OCÓ \n② OBÓ=ABÓ\n③ µAB=2µ CD \n④ ABÓ=2CDÓ\n⑤ ∠OAB=2∠COD\b\nA\nB\nO\nC\nD\n\"\n#\n\u0017\u0011±\n\u0014\u0011±\n0\n$\n%\n한 원 또는 합동인 두 원에서\n중심각의 크기에\n•‌\u0007정비례하는 것 \n \n⇨ ‌\u0007호의 길이 \n \n부채꼴의 넓이\n•‌\u0007정비례하지 않는 것 \n \n⇨ ‌\u0007현의 길이 \n \n삼각형의 넓이\n05\n중심각의 크기와 현의 길이\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

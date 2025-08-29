@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p111_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 ABÓ=ACÓ=CDÓ이고, ∠B=35ù일 \n때, ∠x의 크기를 구하시오.\b\n이등변삼각형의 두 밑각의 크기\n는 서로 같다.\n\"\n#\n$\nABÓ=ACÓ ⇨ ∠B=∠C\n#\n$\n&\n\"\n\u0014\u0016±\n%\nY\n08\n 모양의 도형에서 각의 크기 구하기\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

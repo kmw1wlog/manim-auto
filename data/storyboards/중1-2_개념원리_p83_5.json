@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p83_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림의 △ABC와 △DEF에서 \nBCÓ=EFÓ, ∠B=∠E일 때, \b\n \n△ABCª△DEF가 되기 위한 조건이 \n아닌 것을 모두 고르면? (정답 2개)\n① ACÓ=DFÓ \n② ABÓ=DEÓ \n③ ∠A=∠D \n④ ∠C=∠F \n⑤ ∠A=∠F \b\n삼각형의 합동 조건\n① SSS 합동\n② SAS 합동\n③ ASA 합동\nA\nB\nC\nD\nE\nF\n3. 작도와 합동 83"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p175_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 111쪽\n오른쪽 그림과 같은 사다리꼴을 직선 l을 회전축으로 하여 1회전 시\n킬 때 생기는 회전체의 이름을 말하고, 그 회전체를 회전축을 포함하\n는 평면으로 자른 단면의 넓이를 구하시오.\n\u0015ADN\n\u0017ADN\n\u0016ADN\nM\n풀이\n회전체는 오른쪽 그림과 같은 원뿔대이고, 이 원뿔대를 회전축을 포함하는 \n평면으로 자른 단면은 오른쪽 그림과 같은 등변사다리꼴이므로 \n(단면의 넓이)=;2!;_(8+12)_5=50(cmÛ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

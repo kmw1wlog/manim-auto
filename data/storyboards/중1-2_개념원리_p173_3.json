@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p173_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 110쪽\n다음 보기 중 회전체를 모두 고르시오. \nㄱ. 구 \nㄴ. 원기둥 \nㄷ. 사각뿔 \nㄹ. 정육면체 \nㅁ. 오각뿔대 \nㅂ. 원뿔대 \n보기\n풀이\nㄷ, ㄹ, ㅁ은 다면체이므로 회전체는 ㄱ, ㄴ, ㅂ이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

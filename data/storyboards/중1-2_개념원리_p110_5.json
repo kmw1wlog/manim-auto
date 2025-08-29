@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p110_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림의 △ABC에서 점 D는 ∠B의 이등분선\n과∠C의 외각의 이등분선의 교점이다. \b\n \n∠BDC=40ù일 때, ∠x의 크기를 구하시오.\b\n\"\n#\n%\nY\n&\n$\n⇨ ∠x=;2!;∠A\n다른풀이\n위 공식을 이용하면\n∠x=;2!;_50ù=25ù\n\"\n%\n\u0015\u0011±\nY\n#\n$\n&\n110 II. 평면도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p84_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 54쪽\n오른쪽 그림에서 점 P가 ABÓ, CDÓ의 중점이면 \n \n△APCª△BPD가 된다. 이때 SAS 합동임을 설명하는 \n과정에서 필요한 조건이 아닌 것을 모두 고르면? (정답 2개)\n① APÓ=BPÓ \n② ACÓ=BDÓ\n③ CPÓ=DPÓ \n④ ∠APC=∠BPD\n⑤ ∠ACP=∠BDP\nC\nA\nB\nP\nD\n풀이\n△APC와 △BPD에서 APÓ=BPÓ, CPÓ=DPÓ, ∠APC=∠BPD(맞꼭지각)\n∴ △APCª△BPD(SAS 합동)\n따라서 필요한 조건이 아닌 것은 ② ACÓ=BDÓ, ⑤ ∠ACP=∠BDP"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

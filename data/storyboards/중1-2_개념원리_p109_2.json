@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p109_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 70쪽\n오른쪽 그림의 △ABC에서 ADÓ는 ∠A의 이등분선일 때, \n \n∠x의 크기를 구하시오.\n \n\"\n\u0015\u0011±\n\u0012\u0011\u0011±\n#\n$\n%\n&\nY\n풀이\n△ABC에서 ∠BAC+40ù=100ù    ∴ ∠BAC=60ù\n이때 ∠BAD=;2!;∠BAC=;2!;_60ù=30ù이므로\n△ABD에서 ∠x=30ù+40ù=70ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

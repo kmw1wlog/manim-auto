@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p203_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 128쪽\n오른쪽 그림과 같이 한 모서리의 길이가 6`cm인 정육면체에서 잘라 \n \n낸 삼각뿔의 부피를 구하시오. \n6`cm\n6`cm\n6`cm\n풀이\n(밑넓이)=;2!;_6_6=18(cmÛ`)이고, 높이가 6`cm이므로\n(부피)=;3!;_(밑넓이)_(높이)=;3!;_18_6=36(cmÜ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

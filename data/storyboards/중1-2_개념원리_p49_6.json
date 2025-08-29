@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p49_6",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 다음을 구하시오.\n⑴ ∠b의 동위각의 크기\n⑵ ∠c의 동위각의 크기\n⑶ ∠f의 엇각의 크기\b\na\na\nc\nc\ne\nd\nd\nb\nb\nh\nl\nk\ni\nj\nf\ng\n\u001a\u0016±\nB\nE\nG\nF\nC\nD\n\u0018\u0011±\n두 직선과 다른 한 직선이 만날 때\n동위각 \n \n⇨ 같은 위치에 있는 두 각\n엇각 \n \n⇨ 엇갈린 위치에 있는 두 각\n2. 위치 관계 49"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

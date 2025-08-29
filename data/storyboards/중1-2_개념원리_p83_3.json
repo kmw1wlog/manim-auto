@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p83_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음은 사각형 ABCD에서 ABÓ=DCÓ, ACÓ=DBÓ일 때, △ABCª△DCB임\n을 설명한 것이다.  안에 알맞은 것을 써넣으시오.\b\n오른쪽 그림의 △ABC와 △DCB에서\nABÓ=\n , \n=DBÓ, \n 는 공통이므로\n△ABCª△DCB ( \n 합동) \nC\nA\nB\nD\nSSS 합동\n⇨ ‌\u0007대응하는 세 변의 길이가 각\n각 같다.\n04\n두 삼각형이 합동이 되기 위한 조건\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

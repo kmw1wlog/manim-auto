@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p117_6",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 물음에 답하시오.\n⑴ ‌\u0007한 꼭짓점에서 그을 수 있는 대각선의 개수가 10개인 다각형의 내각의 크기\n의 합을 구하시오.\n⑵ 내각의 크기의 합이 1440ù인 다각형의 꼭짓점의 개수를 구하시오.\b\nn각형의 내각의 크기의 합\n⇨ 180ù_(n-2)\n1. 다각형 117"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

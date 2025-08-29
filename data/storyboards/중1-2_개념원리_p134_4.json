@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p134_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 88쪽\n오른쪽 그림과 같이 반지름의 길이가 6`cm인 원 O에서 \n \n∠AOB=∠COD이고 ABÓ=9`cm일 때, △OCD의 둘레의 \n길이를 구하시오.\n \n\"\n#\n0\n$\n%\n\u0017ADN\n\u001aADN\n풀이\n같은 크기의 중심각에 대한 현의 길이는 같으므로 CDÓ=ABÓ=9`cm\n∴ (△OCD의 둘레의 길이)=OCÓ+CDÓ+DOÓ=6+9+6=21(cm)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

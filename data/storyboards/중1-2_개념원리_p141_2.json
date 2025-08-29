@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p141_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 91쪽\n오른쪽 그림과 같이 한 변의 길이가 4`cm인 정사각형에서 색칠한 \n \n부분의 넓이를 구하시오.\n\u0015ADN\n\u0015ADN\n풀이\n구하는 부분의 넓이는 오른쪽 그림에서 ㉠의 넓이의 2배와 같으므로\n(색칠한 부분의 넓이)‌\u0007=(㉠의 넓이)_2 \n \n={p_4Û`_;4!;- 1\n2 _4_4}_2 \n \n=(4p-8)_2=8p-16(cmÛ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

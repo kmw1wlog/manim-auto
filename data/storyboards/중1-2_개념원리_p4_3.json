@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p4_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": ", 4\n3\n⑴ 점 A는 직선 l 위에 있다.\n⑵ 점 B와 점 C는 직선 l 위에 있지 않다.\n▶\n▶▶①▶점▶A가▶직선▶l▶위에▶있다는▶것은▶‘직선▶l이▶점▶A를▶지난다.’는▶뜻이다.▶\n▶\n②▶점▶B가▶직선▶l▶위에▶있지▶않다는▶것은▶‘직선▶l이▶점▶B를▶지나지▶않는다.’,▶‘점▶B가▶직선▶l▶밖에▶있다.’는▶뜻이다.\nM\n\"\n#\n$\n점과 직선은 어떤 위치 관계에 있는가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

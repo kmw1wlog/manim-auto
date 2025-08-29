@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p194_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 123쪽\n부피가 200p`cmÜ`인 원기둥의 높이가 8`cm일 때, 밑면인 원의 반지름의 길이를 구하\n시오.\n풀이\n밑면인 원의 반지름의 길이를 r`cm라 하면\np_rÛ`_8=200p, rÛ`=25    ∴ r=5\n따라서 밑면인 원의 반지름의 길이는 5`cm이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p12_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 12쪽\n오른쪽 그림과 같이 직선 l 위에 세 점 A, B, C가 있다. 다\n\"\n#\n$\nM\n음 보기 중 서로 같은 것을 나타내는 것끼리 짝지으시오. \nABê,  ACÓ,  CA³,  BC³,  CAÓ,  BC ê,  CB³,  ACê\n보기\n풀이\nAB ê와 BC ê와 AC ê, ACÓ와 CAÓ, CA³와 CB³ 는 서로 같다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

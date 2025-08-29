@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p81_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 51쪽\n오른쪽 그림에서 사각형 ABCD와 사각형 EFGH \n가 합동일 때, 다음 중 옳지 않은 것은?\n① EFÓ=7`cm \n② CDÓ=5`cm\n③ ∠F=70ù \n④ ∠D=150ù\n ∠H=140ù \n\u0016ADN\n)\n&\n'\n(\n\u0017\u0016±\n\u0017ADN\n\"\n%\n\u0018\u0016±\n\u0018\u0011±\n#\n$\n\u0018ADN\n풀이\n합동인 두 도형에서 대응변의 길이와 대응각의 크기가 각각 서로 같으므로\n① EFÓ=ABÓ=7`cm \n② CDÓ=GHÓ=5`cm\n③ ∠F=∠B=70ù\n④ ‌\u0007∠C=∠G=65ù이므로 \n \n∠D‌\u0007=360ù-(75ù+70ù+65ù)=150ù\n ∠H=∠D=150ù   \n∴"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

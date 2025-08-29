@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p211_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 132쪽\n오른쪽 그림과 같은 입체도형의 겉넓이를 구하시오.\n10\u0000cm\n4\u0000cm\n풀이\n(반구의 구면의 넓이)=(구의 겉넓이)_;2!;=(4p_4Û`)_;2!;=32p(cmÛ`)\n(원기둥의 옆넓이)=(2p_4)_10=80p(cmÛ`)\n(원기둥의 밑넓이)=p_4Û`=16p(cmÛ`)\n∴ (겉넓이)=32p+80p+16p=128p(cmÛ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p89_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "정답과 풀이 p.23\n04 한 변의 길이가 6`cm이고, 두 내각의 크기가 \n45ù, 100ù인 삼각형은 모두 몇 개인가?\n① 1개 \n② 2개 \n③ 3개\n④ 4개 \n⑤ 무수히 많다.\b\n05 다음 그림에서 사각형 ABCD와 사각형 EFGH\n가 합동일 때, 옳지 않은 것은?\n\"\n\u0012\u0013\u0011±\n\u0019\u0011±\n\u0018\u0016±\n#\n$\n%\n&\n'\n(\n)\n\u001aADN\n\u0018ADN\n\u0017ADN\n\u0019ADN\n① 점 B의 대응점은 점 F이다.\n② ∠G의 크기는 80ù이다.\n③ 변 BC의 길이는 6`cm이다.\n④ ∠A의 크기는 80ù이다.\n⑤ EHÓ+EFÓ의 길이는 15`cm이다.\b\n01 다음 그림은 ∠XOY와 크기가 같은 각을 반직선 \nPQ를 한 변으로 하여 작도한 것이다. ㉠ ~ ㉤ 중 \n작도할 때, 사용하는 도구가 다른 하나를 말하시\n오.\n㉡\n㉠\n㉢ \n㉣ \n㉤ \n0\n9\n:\n\"\n#\n1\n2\n$\n%\n03 삼각형의 세 변의 길이가 8`cm, 13`cm, x`cm\n일 때, x의 값이 될 수 있는 자연수의 개수를 구\n하시오.\b\n02 다음 그림은 PQÓ, QRÓ의 길이와 ∠PQR의 크기\n가 주어졌을 때, 사각형 PQRS를 작도한 것이다. \n이때 사각형 PQRS는 어떤 사각형인가?\nR\nQ\nS\nP\n① 사다리꼴 \n \n② 평행사변형\n③ 마름모 \n \n④ 직사각형\n⑤ 정사각형\b\n06 다음 그림에서 ABÓ=DEÓ일 때, 다음 중 \n \n△ABCª△DEF이기 위해 더 필요한 조건이 \n아닌 것은?\n\"\n#\n$\n%\n&\n'\n① ∠A=∠D, ∠C=∠F\n② CAÓ=FDÓ, ∠A=∠D\n③ ∠A=∠D, ∠B=∠E\n④ BCÓ=EFÓ, CAÓ=FDÓ\n⑤ ACÓ=DFÓ, ∠C=∠F\b\n3. 작도와 합동 89"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

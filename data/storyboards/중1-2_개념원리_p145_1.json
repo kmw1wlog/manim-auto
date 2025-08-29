@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p145_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "08 오른쪽 그림의 반원 O에서 \nODÓBCÓ, ∠AOD=40ù, \nµAD=4`cm일 때, µ BC의 \n길이를 구하시오.\b\n\"\n0\n%\n\u0015ADN\n\u0015\u0011˘\n$\n#\n12 다음 그림에서 색칠한 부분의 넓이를 구하시오.\n⑴ \n\u0015ADN\n\u0017ADN\n\u0012\u0013\u0011±\n⑵ \n\u0019ADN\n\u0019ADN\n⑶ \n\u0012\u0011ADN\n\u0012\u0011ADN\n⑷ \n\u0015ADN\n\u0015ADN\n\u0015ADN\n13 다음 그림에서 색칠한 부분의 넓이를 구하시오.\n\u0013\u0011ADN\n\u0015ADN\n\u0015ADN\n\u0012\u0011ADN\n09 오른쪽 그림에서 점 P는 원 \nO의 지름 BA의 연장선과 \n현 DC의 연장선의 교점이\n다. COÓ=CPÓ, ∠OPC=35ù\n일 때, µAC：µ BD를 가장 \n간단한 자연수의 비로 나타내시오.\b\n\u0014\u0016±\n1\n$\n%\n0\n\"\n#\n10 다음 물음에 답하시오.\n⑴ ‌\u0007반지름의 길이가 5`cm, 중심각의 크기가 72ù\n인 부채꼴의 호의 길이와 넓이를 구하시오.\n⑵ ‌\u0007반지름의 길이가 5`cm, 호의 길이가 8p`cm\n인 부채꼴의 중심각의 크기를 구하시오.\n⑶ ‌\u0007지름의 길이가 4`cm, 호의 길이가 p`cm인 부\n채꼴의 넓이를 구하시오.\b\n11 오른쪽 그림에서 색칠한 \b\n부분의 둘레의 길이는?\n① { 17\n2 p+8} cm \n② { 21\n2 p+8} cm \n③ { 15\n2 p+12} cm \n④ { 17\n2 p+12} cm \n⑤ { 21\n2 p+12} cm\b\n\u0015ADN \u0012\u0014\u0016±\n\u0017ADN\n14 오른쪽 그림과 같이 한 변의 길이\n가 3`cm인 정팔각형에서 색칠한 \n부분의 둘레의 길이와 넓이를 구\n하시오.\b\n\u0014ADN\n2. 원과 부채꼴 145"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

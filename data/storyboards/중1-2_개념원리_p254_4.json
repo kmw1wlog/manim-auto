@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p254_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 152쪽\n오른쪽은 5개의 학교 A, B, C, D,\nA\nB\nC\nD\nE\n전체 학생 수 (명)\n200\n250\n300\n350\n400\nO형인 학생 수 (명)\n50\n60\n70\n80\n90\n \nE의 1학년 전체 학생 수와 혈액형이 \nO형인 학생 수를 조사하여 나타낸 \n표이다. 혈액형이 O형인 학생이 가\n장 많이 분포되어 있는 학교를 구하시오. \n풀이\nA：;2°0¼0;=0.25, B：;2¤5¼0;=0.24, C：;3¦0¼0;=0.23y, D：;3¥5¼0;=0.22y, E：;4»0¼0;=0.225\n이므로 혈액형이 O형인 학생이 가장 많이 분포되어 있는 학교는 상대도수가 가장 큰 A학교이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p84_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같이 점 P가 ABÓ의 수직이등분선 위의 \n한 점이다. 합동인 두 삼각형을 찾아 기호를 사용하여 \n나타내고, 이때 사용된 합동 조건을 말하시오.\b\nSAS 합동\n⇨ ‌\u0007대응하는 두 변의 길이가 각\n각 같고, 그 끼인각의 크기가 \n같다.\n84 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

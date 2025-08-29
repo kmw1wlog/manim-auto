@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p101_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 그림에서 ∠x+∠y의 크기를 구하시오.\n⑴ \n\"\n\u0012\u0012\u0011±\n\u0016\u0011±\n#\n$\nZ\nY\n \n \n⑵ \n\" \u0012\u0011\u0017±\n\u0018\u0016±\n\u0012\u0011\u0011±\n#\n$\n%\nZ\nY\n\"\n\u0018\u0016±\n\u001a\u0016±\n#\n$\n%\n외각\n내각\n•\u0007다각형의 한 꼭짓점에서 \b\n \n(내각의 크기) \n \n+(외각의 크기)=180ù\n•‌\u0007외각 \n \n⇨ ‌\u0007다각형의 각 꼭짓점에서 \n한 변과 그 변에 이웃하는 \n변의 연장선이 이루는 각\n01\n다각형\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p166_6",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 중 정다면체와 그 면의 모양이 잘못 짝지어진 것은?\n① 정사면체-정삼각형 \n② 정육면체-정사각형\n③ 정팔면제-정사각형 \n④ 정십이면체-정오각형\n⑤ 정이십면체-정삼각형\b\n정다면체\n•\u0007모든 면이 합동인 정다각형이\n다.\n•\u0007각 꼭짓점에 모인 면의 개수\n가 같다.\n166 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

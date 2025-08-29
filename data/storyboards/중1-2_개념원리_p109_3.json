@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p109_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 그림에서 ∠x의 크기를 구하시오.\n⑴ \n\"\n\u0018\u0011±\n\u0012\u0012\u0011±\n#\n$\n%\nY\n \n \n⑵ \n\"\n\u0019\u0011±\n\u0012\u0014\u0011±\n#\n$\n%\nY\n\"\n#\n$\n%\nZ\n[\nY\n△ABD에서\n∠y=∠x+·\n△ADC에서\n∠z=∠y+·\n03\n삼각형의 외각의 성질\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

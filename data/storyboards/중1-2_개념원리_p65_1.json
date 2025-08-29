@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p65_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "⑵ 크기가 같은 각의 작도\n 각 AOB와 크기가 같은 각 YPX는 다음과 같이 작도한다.\nO\nA\nB\nP\nQ\nY\nX\n❺\n❷\n❹\nP\nQ\n⇨\nO\nA\nB\nC\nD\n❸\n❶\n \n❶ 점 O를 중심으로 원을 그려 OA³, OB³와의 교점을 각각 C,D라 한다.\n \n❷ 점 P를 중심으로 반지름의 길이가 OCÓ인 원을 그려 PQ³와의 교점을 X라 한다.\n \n❸ 컴퍼스로 CDÓ의 길이를 잰다.\n \n❹ ‌\u0007점 X를 중심으로 반지름의 길이가 CDÓ인 원을 그려 ❷에서 그린 원과의 교점을 Y라 한\n다.\n \n❺ ‌\u0007PY³를 그린다. \n \n⇨ ∠AOB=∠YPX\n▶\n▶위의 작도에서 OCÓ=ODÓ=PXÓ=PYÓ, CDÓ=XYÓ이다.\n⑶ 평행선의 작도\n 직선 l 밖의 한 점 P를 지나고 직선 l과 평행한 직선 PD는 다음과 같이 작도한다.\nl\n❺\n❻\n❹\nA\nQ\nB\nD\nC\nP\n⇨\nl\nP\nl\nQ\nP\n❶\nl\n❸\nA\nQ\nB\nC\nP\n❷\n \n❶ 점 P를 지나는 직선을 그려 직선 l과의 교점을 Q라 한다.\n \n❷ 점 Q를 중심으로 원을 그려 직선 PQ, 직선 l과의 교점을 각각 A, B라 한다.\n \n❸ ‌\u0007점 P를 중심으로 ❷에서 그린 원과 반지름의 길이가 같은 원을 그려 직선 PQ와의 교점을 \nC라 한다.\n \n❹ 컴퍼스로 ABÓ의 길이를 잰다.\n \n❺ ‌\u0007점 C를 중심으로 반지름의 길이가 ABÓ인 원을 그려 ❸에서 그린 원과의 교점을 D라 한\n다.\n \n❻ ‌\u0007직선 PD를 그리면 직선 PD가 직선 l에 평행한 직선이다. \n \n⇨ l` PD ê\n▶\n▶위의 작도에서 QAÓ=QBÓ=PCÓ=PDÓ, ABÓ=CDÓ, ∠AQB=∠CPD이다.\n\u0007두 직선이 다른 한 직선과 만날 때, 동위각 (또는 엇각)의 크기가 같으면(∠AQB=∠CPD) 두 직선은 평행하다는 성질\n을 이용하여 평행선을 작도할 수 있다. \n3. 작도와 합동 65"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

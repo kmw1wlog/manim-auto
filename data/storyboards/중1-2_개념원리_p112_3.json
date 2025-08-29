@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p112_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 ∠x의 크기를 구하시오.\n\u0013\u001a±\n\u0014\u0011±\n\u0014\u0015±\nY\n\u0015\u0013±\n별 모양의 도형에서 모든 끝 각\n의 크기의 합은 항상 180ù이다.\nC\n∠D\f∠F\n∠C\f∠E\nB\nE\nD\nF\n⇨ ‌\u0007∠a+∠b+∠c+∠d+∠e\n =180ù\n다른풀이\n⑶ 위 공식을 이용하면\n ∠x+32ù+43ù+42ù+25ù\n =180ù\n ∴ ∠x=38ù\n10\n삼각형의 두 외각의 이등분선이 이루는 각\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

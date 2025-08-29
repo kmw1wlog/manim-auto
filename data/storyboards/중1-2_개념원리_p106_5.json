@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p106_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 도형에서 \n⇨ ∠a+∠b+∠c+∠d+∠e=180ù\n▶\n▶△FCE에서 ∠AFG=∠c+∠e\n△GBD에서 ∠AGF=∠b+∠d\n△AFG에서 세 내각의 크기의 합은 180ù이므로\n∠a+∠b+∠c+∠d+∠e=180ù\nB\nx\nC\nA\nI\nB\nC\nD\nA\nE\nx\n=2∠EBC\nb\na\nA\nB\nD\nC\nc\nx\nB\nC\n∠c+∠e\n∠b+∠d\nE\nF\nG\nb\na\nd\nc\ne\nD\nA\n106 II. 평면도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

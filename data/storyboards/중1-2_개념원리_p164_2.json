@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p164_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "~4\n2\n정다면체 : 모든 면이 합동인 정다각형이고 각 꼭짓점에 모인 면의 개수가 같은 다면체\n▶\n▶① 정다면체를 이루는 정다각형은 정삼각형, 정사각형, 정오각형 중에 하나이다.\n② 정다면체가 되기 위한 두 조건 중 하나의 조건만을 만족시키는 다면체는 정다면체가 될 수 없다.\n정다면체란 무엇인가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

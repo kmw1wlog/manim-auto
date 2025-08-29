@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p14_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 13쪽\n오른쪽 그림에서 ABÓ의 중점을 M, MBÓ의 중점을 N이라\n\"\n.\n/\n#\n \n할 때, 다음 중 옳지 않은 것은?\n① MNÓ=;4!; ABÓ \n② ABÓ=;3$; AÕNÓ \n③ ABÓ=2MBÓ\n④ NBÓ=;2!; AÕMÓ \n⑤ NBÓ=;3!; ABÓ\n풀이\n점 M은 ABÓ의 중점이므로 AÕMÓ=MBÓ=;2!; ABÓ, 점 N은 MBÓ의 중점이므로 MNÓ=NBÓ=;2!; MBÓ\n① MNÓ=;2!; MBÓ=;2!;_;2!; ABÓ=;4!; ABÓ\n② AÕNÓ=AÕMÓ+MNÕÓ=;2!; ABÓ+;4!;ABÓ=;4#; ABÓ    ∴ ABÓ=;3$; AÕNÓ\n③ MBÓ=;2!; ABÓ이므로 ABÓ=2MBÓ            ④ NBÓ=;2!; MBÓ=;2!; AMÓ\n⑤ NBÓ=;2!; MBÓ=;2!;_;2!; ABÓ=;4!; ABÓ\n따라서 옳지 않은 것은 ⑤이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

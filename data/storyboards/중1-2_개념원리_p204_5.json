@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p204_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 원뿔 모양의 빈 그릇에 1분에 2p`cmÜ`\n씩 물을 넣으면 그릇을 가득 채우는 데 16분이 걸린다고 한\n다. 이때 h의 값을 구하시오. \b\n \n\b\n(단, 그릇의 두께는 생각하지 않는다.)\n(원뿔 모양의 그릇의 부피)\n=\u0007(원기둥 모양의 그릇에 담긴 \n물의 부피)\n\u0015\u0003DN\nI\u0003DN\nx cm\n4 cm\n204 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

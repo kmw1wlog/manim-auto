@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p22_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 15, 17쪽\n다음 그림에서 x, y의 값을 각각 구하시오.\n⑴ \nxù+100ù\nyù\n2xù+70ù\n \n \n⑵ \nY±\u000e\u0013\u0011±\nZ±\n\u0014\u0011±\n풀이\n⑴ x+100=2x+70    ∴ x=30\n \n(x+100)+y=180이므로 30+100+y=180    ∴ y=180-130=50\n⑵ (x-20)+30=90이므로 x=80\n \ny+30=180이므로 y=180-30=150"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

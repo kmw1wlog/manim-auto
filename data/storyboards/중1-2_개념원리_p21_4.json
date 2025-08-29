@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p21_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 14쪽\n오른쪽 그림에서 ∠BOC의 크기를 구하시오. \nO\nA\nB\nC\nxù+30ù\n2xù\n풀이\n∠AOB+∠BOC=90ù이므로\n2x+(x+30)=90이므로 3x=60    ∴ x=20 \n∴ ∠BOC=xù+30ù=20ù+30ù=50ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

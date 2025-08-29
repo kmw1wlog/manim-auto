@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p115_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "~ 8\n3\n(정n각형의 한 외각의 크기)= 360ù\nn\n 외각의 크기의 합\n꼭짓점의 개수\n설명\u0007정n각형의 외각의 크기의 합은 360ù이고, 정다각형의 모든 외각의 크기는 같으므로 한 \n외각의 크기는 360ù를 꼭짓점의 개수로 나눈 것과 같다.\n \n즉, (정n각형의 한 외각의 크기)= 360ù\nn\n이다.\n 정십각형의 한 외각의 크기는  360ù\n10 =36ù\n정다각형의 한 외각의 크기는 얼마인가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

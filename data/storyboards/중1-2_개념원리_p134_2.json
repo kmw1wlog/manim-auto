@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p134_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 88쪽\n오른쪽 그림의 원 O에서 ∠AOB=2∠COD일 때, 다음 중 옳은 것\n을 모두 고르면? (정답 2개)\n① µAB=2µ CD \n② ABÓ>2CDÓ\n③ ∠OCD=2∠OAB \n④ △OAB=2△OCD\n (부채꼴 AOB의 넓이)=2_(부채꼴 COD의 넓이) \n\"\n#\n0\n$\n%\n풀이\n① 호의 길이는 중심각의 크기에 정비례하므로 µAB=2µ CD\n②, ④ 오른쪽 그림에서 ABÓ<2CDÓ, △OAB<2△OCD\n③ ‌\u0007∠COD=50ù라 하면 ∠AOB=2∠COD=100ù이고, △OCD와 \n△OAB는 이등변삼각형이므로\n \n△OCD에서 ∠OCD=;2!;_(180ù-50ù)=65ù\n \n△OAB에서 ∠OAB=;2!;_(180ù-100ù)=40ù\n \n∴ ∠OCD+2∠OAB\n 부채꼴의 넓이는 중심각의 크기에 정비례하므로\n \n(부채꼴 AOB의 넓이)=2_(부채꼴 COD의 넓이)    ∴ ①,"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

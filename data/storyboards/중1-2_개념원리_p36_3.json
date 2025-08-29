@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p36_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "공간에서 서로 다른 세 직선 l, m, n이 다음 조건을 만족시킬 때, 두 직선 l, n\n의 위치 관계를 말하시오.\n⑴ lm, mn \n⑵ l⊥m, m⊥n \n⑶ l⊥m, mn\n•\u0007평면에서 두 직선의 위치 관계 \n⇨ ‌\u0007그림을 그려서 위치 관계\n를 생각해 본다.\n•\u0007공간에서 두 직선의 위치 관계 \n⇨ ‌\u0007직육면체를 이용하여 두 \n직선의 위치 관계를 생각\n해 본다.\n03\n꼬인 위치\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

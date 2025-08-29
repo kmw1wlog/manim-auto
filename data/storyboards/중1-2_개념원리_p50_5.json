@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p50_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 lm이 되는 경우가 아닌 것은?\n① ∠a=115ù \n② ∠b=65ù\n③ ∠c=115ù \n④ ∠a+∠g=180ù\n⑤ ∠g=65ù\b\n\u0016\u0018±\n\u0016\u0018±\n\u0016\u0018±\n\u0016\u0014±\n\u0012\u0012\u0018±\n\u0012\u0013\u0014±\nM\nQ\nR\nN\nO\n115ù\na\nc\ne\nd\nb\nf\ng\nl\nm\n평행선이 되기 위한 조건\n① 동위각의 크기가 같다.\n② 엇각의 크기가 같다.\n50 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

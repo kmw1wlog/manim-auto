@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p111_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 72쪽\n오른쪽 그림에서 ABÓ=ACÓ=CDÓ이고, \n \n∠ADE=160ù일 때, ∠x의 크기를 구하시오.\n \n\u0012\u0017\u0011±\n#\n$\n%\n\"\nY\n&\n풀이\n△ACD에서 ACÓ=CDÓ이므로 \n∠CAD=∠CDA=180ù-160ù=20ù\n∴ ∠ACB=∠CAD+∠CDA=20ù+20ù=40ù\n△ABC에서 ABÓ=ACÓ이므로 \n∠x=∠ACB=40ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

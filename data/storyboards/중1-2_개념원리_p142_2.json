@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p142_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 92쪽\n오른쪽 그림과 같이 한 변의 길이가 6`cm인 정사각형에서 색칠한 \n \n부분의 넓이를 구하시오.\n \n\u0017ADN\n\u0017ADN\n풀이\n주어진 도형을 오른쪽 그림과 같이 이동하면\n(색칠한 부분의 넓이)\n=p_6Û`_;4!;-;2!;_6_6=9p-18(cmÛ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p13_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같이 5개의 점 A, B, C, D, E가 있\n다. 이 중에서 두 점을 지나는 서로 다른 직선의 개\n수를 a개, 반직선의 개수를 b개, 선분의 개수를 c개\n라 할 때, a+b+c의 값을 구하시오.\b\n한 직선 위에 세 점 `A, `B, `C\n가 있을 때, 이 세 점을 지나는 \n직선을 기호로 `AB ê,  AC ê,  BC ê \n등으로 나타낼 수 있다. 즉, \nAB ê,  AC ê,  BC ê는 모두 같은 \n직선이다.\n\"\n#\n$\n\"\n#\n$\n%\n&\n1. 기본 도형 13"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

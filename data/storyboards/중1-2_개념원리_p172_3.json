@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p172_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "하기\n개념원리\n정답과 풀이 p.55\n03\n 회전체를 회전축에 수직인 평면으로 \n자른 단면의 모양은\n \n⇨ 항상 \n \n다음 표의 빈칸에 알맞은 평면도형을 그리고, 이름을 써넣으시오.\n회전체\n회전축에 수직인 \n평면으로 자른 ▶\n단면의 모양\n평면▶\n도형\n이름\n원\n회전축을 ▶\n포함하는 ▶\n평면으로 자른 ▶\n단면의 모양\n평면▶\n도형\n이름\n직사각형\n01\n 회전체란?\n \n다음 입체도형 중에서 회전체를 골라 표 하시오.\n \n02 \n다음 그림에서 회전 시키기 전의 평면도형과 회전체를 알맞게 연결하시오.\nl\nl\nl\nl\n172 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

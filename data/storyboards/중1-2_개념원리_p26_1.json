@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p26_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "1\n정답과 풀이 p.5\n07 다음 보기의 각을 크기가 작은 것부터 차례로 나\n열하시오.\b\n㉠ 90ù \n㉡ 평각 \n㉢ 둔각\n㉣ 30ù \n㉤ 0ù\n보기\n08 오른쪽 그림에서 x의 값은?\n① 30 \n② 35\n③ 40 \n④ 45\n⑤ 50\b\nO\nA\nB\nC\n2xù-30ù\nxù\n12 오른쪽 그림과 같이 네 \n개의 직선이 한 점 O에서 \n만난다. 다음 중 ∠AOD\n와 맞꼭지각인 것은?\n① ∠AOF\n② ∠BOE \n \n③ ∠COF\n④ ∠DOG \n \n⑤ ∠EOH\b\n\"\n)\n(\n'\n&\n%\n$\n#\n0\n09 오른쪽 그림에서 \nCOÓ⊥DOÓ이고 \n \n∠DOB=2∠AOC일 \n때, ∠AOC의 크기를 \n구하시오.\b\nA\nC\nD\nB\nO\n13 오른쪽 그림과 같이 5개의 직\n선이 한 점에서 만날 때 생기\n는 맞꼭지각은 모두 몇 쌍인\n지 구하시오.\b\n10 오른쪽 그림에서 x의 값을 \n구하시오.\b\nxù+90ù\n3xù-10ù\n11 오른쪽 그림에서 x의 값\n을 구하시오.\b\n2xù+8ù\n3xù-20ù\nxù\n14 오른쪽 그림에 대한 다음 \n설명 중 옳지 않은 것은?\b\n① AB ê ⊥`CD ê\n② ∠BHD=90ù\n③ ‌\u0007ABê는 CD ê의 수선이다.\n④ 점 C에서 AB ê에 내린 수선의 발은 점 H이다.\n⑤ 점 A와 CD ê 사이의 거리는 ACÓ의 길이이다.\b\n)\n\"\n#\n$\n%\n26 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

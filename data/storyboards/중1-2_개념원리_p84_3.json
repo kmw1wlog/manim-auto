@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p84_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 ABÓDCÓ, ADÓBCÓ일 때, \n \n△ABD≡△CDB임을 설명하시오.\b\n\"\n%\n#\n$\nASA 합동\n⇨ ‌\u0007대응하는 한 변의 길이가 같\n고, 그 양 끝 각의 크기가 각\n각 같다.\n06\n삼각형의 합동 조건 - SAS 합동\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

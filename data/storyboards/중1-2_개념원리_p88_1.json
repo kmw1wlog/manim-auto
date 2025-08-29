@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p88_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "1\n정답과 풀이 p.23\n12 다음 그림은 ∠XOY와 크기가 같은 ∠X'O'Y'\n을 작도한 것이다. △AOB와 △A'O'B'이 합동\n임을 설명할 때,  안에 알맞은 것을 써넣으시\n오.\n△AOB와 △A'O'B'에서\nO\nA\nB\nY\nX\nO'\nA'\nB'\nY'\nX'\nOAÓ=\n, OBÓ=\n, ABÓ=\n∴ △AOBª△A'O'B' ( \n 합동) \n08 다음 그림에서 사각형 ABCD와 사각형 EFGH\n가 합동일 때, ADÓ의 길이와 ∠H의 크기를 차례\n로 구하면?\n\"\n\u0019\u0011±\n\u0012\u0013\u0011±\n\u0019ADN\n\u0016ADN\n\u0017ADN\n#\n$\n%\n&\n'\n(\n)\n① 6`cm, 70ù \n② 6`cm, 80ù\n③ 8`cm, 70ù \n④ 10`cm, 70ù\n⑤ 10`cm, 80ù\b\n10 다음 그림에서 △ABCª△DEF일 때, △ABC\n의 넓이를 구하시오.\n10`cm\n6`cm\n8`cm\nA\nE\nD\nF\nC\nB\n09 다음 보기에서 오른쪽 그림의 \n삼각형과 합동인 것을 모두 \n찾고, 이때 사용된 합동 조건\n을 말하시오.\nㄱ. \n\u0018\u0018±\n\u0015\u0014±\n\u0017\u0011±\nㄴ. \n\u0019ADN\n\u001aADN\n\u0015\u0014±\nㄷ. \n\u0018\u0018±\n\u0019ADN\n\u0015\u0014±\n \nㄹ. \n\u0017\u0011±\n\u0019ADN\n\u0015\u0014±\n보기\n\u0017\u0011±\n\u0018\u0018±\n\u0019ADN\n\u0015\u0014±\n\u001aADN\n\u0017ADN\n11 오른쪽 그림과 같은 사각\n형 ABCD에서 \nABÓ=CDÓ, \n \n∠BAC=∠DCA일 때, \n다음 중 옳은 것을 모두 \n고르면? (정답 2개) \n① ABÓ=ADÓ \n② ACÓ=BCÓ\n③ ADÓ=BCÓ \n \n④ ∠ACB=∠ACD\n⑤ ∠ABC=∠CDA\b\n\"\n$\n%\n#\n07 도형의 합동에 대한 다음 설명 중 옳지 않은 것을 \n모두 고르면? (정답 2개)\n① ‌\u0007대응하는 변의 길이와 대응하는 각의 크기는 \n각각 같다.\n② ‌\u0007대응하는 세 각의 크기가 각각 같은 두 삼각형\n은 합동이다.\n③ 정삼각형은 모두 합동이다.\n④ 합동인 두 도형은 넓이가 같다.\n⑤ ‌\u0007대응하는 세 변의 길이가 각각 같은 두 삼각형\n은 합동이다.\b\n88 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

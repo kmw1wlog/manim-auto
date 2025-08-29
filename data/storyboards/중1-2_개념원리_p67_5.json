@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p67_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 49쪽\n오른쪽 그림의 ∠XOY와 크기가 같은 각을 반직선 \nPQ를 한 변으로 하여 작도하시오. \n \n풀이\n❶ 점 O를 중심으로 원을 그려 반직선 OX, OY와의 교점을 각각 A, B라 한다.\n❷ ‌\u0007점 P를 중심으로 하고 ❶에서 그린 원과 반지름의 길이가 같은 원을 그려 반직선 PQ와의 교점을 \nC라 한다.\n❸ 컴퍼스로 선분 AB의 길이를 잰다. \n❹ 점 C를 중심으로 하고 반지름의 길이가 ABÓ인 원을 그려 ❷에서 그린 원과의 교점을 D라 한다.\n❺ 반직선 PD를 그리면 ∠DPC가 구하는 각이다.\n1\n2\n%\n$\n❺\n1\n2\n%\n$\n❹\n0\n:\n\"\n#\nX\n❶\n1\n2\n$\n❷\n⇨\n⇨\n⇨\n⇨\n0\n:\n\"\n#\nX\n❸"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

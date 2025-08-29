@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p235_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 141쪽\n다음은 희경이네 중학교 1학년 남학생 30명의 공 던지기 기록을 조사하여 나타낸 자료\n이다. 계급의 크기를 5`m로 하여 도수분포표를 완성하시오.\n( 단위 : m )\n25\n35\n30\n33\n27\n20\n30\n35\n44\n43\n34\n35\n24\n41\n24\n35\n37\n36\n31\n28\n35\n39\n34\n31\n25\n31\n40\n25\n44\n27\n기록 ( m )\n학생 수 (명)\n합계\n30\n풀이\n기록 ( m )\n학생 수 (명)\n20이상`~`25미만\n///\n3\n25\n`~`30\n//// /\n6\n30\n`~`35\n//// ///\n8\n35\n`~`40\n//// ///\n8\n40\n`~`45\n//// \n5\n합계\n30"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

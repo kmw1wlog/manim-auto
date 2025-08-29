@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p205_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 평면도형을 직선 l을 회전축으로 하여 \n1회전 시킬 때 생기는 회전체의 부피를 구하시오.\b\n\u0016ADN\n\u0014\u0003DN\n\u0015\u0003DN\n직각삼각형을 회전시켜서 얻은 \n회전체는 원뿔이다.\n주의\n원뿔의 옆넓이를 빼먹지 않도록 \n한다.\nA\nB\nC\n5`cm\n3`cm\nl\n2. 입체도형의 겉넓이와 부피 205"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

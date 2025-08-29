@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p47_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "서로 다른 두 직선 l, m이 다른 한 직선 n과 만날 때\n⑴ ‌\u0007동위각의 크기가 같으면 두 직선 l, m은 평행하다. \n⇨ ∠a=∠b이면 lm\n⑵ ‌\u0007엇각의 크기가 같으면 두 직선 l, m은 평행하다. \n \n⇨ ∠b=∠c이면 lm\n ⑴ \n\u0019\u0011±\n\u0019\u0011±\nM\nN\n동위각\n \n⑵ \n\u0018\u0016±\n\u0018\u0016±\nM\nN\n엇각\n    ⇨ 동위각의 크기가 같으므로 lm \n  ⇨ 엇각의 크기가 같으므로 lm\nm\nl\nn\na\nc\nb\n두 직선이 평행할 조건은 무엇인가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

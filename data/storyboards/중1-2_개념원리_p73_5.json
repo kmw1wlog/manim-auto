@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p73_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 50쪽\n삼각형의 세 변의 길이가 x, x+2, x+6일 때, 다음 중 x의 값이 될 수 없는 것은?\n① 4 \n② 5 \n③ 6 \n④ 7 \n⑤ 8\n풀이\nx<x+2<x+6이므로 세 변 중 가장 긴 변의 길이는 x+6이다.\n(가장 긴 변의 길이)<(나머지 두 변의 길이의 합)이므로 \nx+6<x+(x+2)    ∴ x>4\n따라서 x의 값이 될 수 없는 것은 ①이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

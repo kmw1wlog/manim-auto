@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p130_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "~4, 6\n2\n한 원 또는 합동인 두 원에서\n⑴ 같은 크기의 중심각에 대한 현의 길이는 같다.\n⑵ 현의 길이는 중심각의 크기에 정비례하지 않는다.\n▶\n▶‌\u0007오른쪽 그림에서 △AOBª△BOC`(SAS 합동)이므로 ABÓ=BCÓ이다. \n그런데 △ABC에 대하여 \nACÓ<ABÓ+BCÓ=ABÓ+ABÓ=2ABÓ \n \n즉, ACÓ<2ABÓ이므로 한 원에서 현의 길이는 중심각의 크기에 정비례하지 않는다.\n∠AOC=2∠AOB이지만\n`ACÓ+2ABÓ\n\"\n#\n$\n0\n중심각의 크기와 현의 길이 사이에는 어떤 관계가 있는가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

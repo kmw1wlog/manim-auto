@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p90_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "2\n정답과 풀이 p.23\n12 다음 그림은 정사각형 ABCD와 정사각형 \nGCEF를 붙여 놓은 것이다. 이때 DEÓ의 길이\n는?\n8`cm\n6`cm\nF\nE\nC\nD\nG\nA\nB\n10`cm\n① 10`cm \n② 12`cm \n③ 14`cm\n④ 15`cm \n⑤ 16`cm\b\n10 오른쪽 그림과 같이 정삼\n각형 ABC의 변 BC의 \n연장선 위에 점 D를 잡고 \nADÓ를 한 변으로 하는 정\n삼각형 ADE를 그렸다. \nBCÓ=5`cm, CDÓ=6`cm\n일 때, 다음 중 옳지 않은 것은?\n① CEÓ=11`cm \n② ∠AEC=∠ADB\n③ △ABDª△ACE ④ ∠BAD=∠CAE\n⑤ △ACDª△ACE\b\n%\n\"\n&\n$\n#\n\u0016ADN\n\u0017ADN\n11 오른쪽 그림과 같이 \n△ABC의 두 변 AB, \nAC를 각각 한 변으로 \n하는 정삼각형 ADB와 \nACE를 그렸다. 다음 중 옳지 않은 것은?\n① DCÓ=BEÓ \n \n② ∠DAC=∠BAE\n③ ABÓ=ACÓ \n④ ∠ACD=∠AEB\n⑤ △ADCª△ABE\b\n#\n$\n%\n\"\n&\n08 오른쪽 그림은 삼각형 2개\n를 붙여 놓은 도형이다. \b\nBCÓ=ABÓ+1일 때, 삼각\n형 ABC와 삼각형 EBD\n의 합동 조건을 말하시오.\b\nC\nB\nA\nE\nD\n6\n3\n3\n1\n5\n09 오른쪽 그림에서 \nABÓ=ACÓ, ADÓ=AEÓ일 \n때, 다음 중 △ABE와 \n△ACD가 합동이 되는 조\n건이 아닌 것은? (정답 2개)\n① ADÓ=AEÓ \n② ABÓ=ACÓ \n③ BEÓ=CDÓ \n④ ∠B=∠C \n⑤ ∠A는 공통\b\nA\nB\nD\nE\nC\n07 다음 그림에서 ABÓEDÓ, ACÓFDÓ, BFÓ=ECÓ\n이다. △ABC와 △DEF가 합동일 때, 사용된 삼\n각형의 합동 조건을 말하시오.\b\n \nA\nD\nE\nB\nF\nC\n90 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

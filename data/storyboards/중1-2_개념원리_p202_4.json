@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p202_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 원뿔에 대하여 다음을 구하시오.\n⑴ 원뿔의 겉넓이\n⑵ 전개도에서 부채꼴의 중심각의 크기\b\n9\u0000cm\n15\u0000cm\n18p\u0000cm\nx±\n\u0013ADN\n\u0017ADN\n•\u0007원뿔의 전개도에서 \n▶\n(부채꼴의 호의 길이)\n  =(밑면인 원의 둘레의 길이)\n  (부채꼴의 반지름의 길이)\n  =(원뿔의 모선의 길이)\n•\nl\n2pr\nr\n  (부채꼴의 넓이)\n  =;2!;_(반지름의 길이)\n    _(호의 길이)\n  =;2!;_l_2pr\n  =prl\n01\n각뿔의 겉넓이\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p197_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 평면도형을 직선 l을 회전축으로 하여 \n1회전 시킬 때 생기는 회전체의 부피를 구하시오.\b\n직사각형의 한 변을 회전축으로 \n하여 1회전 시킬 때 생기는 회\n전체 ⇨ 원기둥\n2`cm\n5`cm\n6`cm\n3`cm 2`cm\nl\n08\n구멍이 뚫린 기둥의 겉넓이와 부피\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

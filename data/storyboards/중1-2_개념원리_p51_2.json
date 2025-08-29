@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p51_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 35쪽\n오른쪽 그림에서 lm일 때, ∠x의 크기를 구하시오. \n \n156ù\n60ù\nx\nl\nm\n풀이\n오른쪽 그림과 같이 두 직선 l, m에 평행한 직선 p를 그으면 엇각의 크기\n는 서로 같으므로\n∠x=24ù+60ù=84ù"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

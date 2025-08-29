@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p76_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "BCÓ의 길이와 ∠B의 크기가 주어졌을 때, △ABC가 하나로 결정되기 위해 더 \n필요한 조건을 보기에서 모두 고르시오.\b\nㄱ. ABÓ \nㄴ. ACÓ\nㄷ. ∠A \nㄹ. ∠C\n보기\n\u0016\u0011±\n#\n$\nU\n\"\n#\n$\n\"\n\u0017\u0011±\n\u0017\u0011±\n\u0018\u0011±\n\u0018\u0011±\n\u0016\u0011±\n#\n#\n$\n\"\n\"\n$\n\u0014\u0011±\n\u0014\u0011±\n\u0016ADN\n\u0016ADN\n\u0019ADN\n\u0019ADN\n#\n$\n\"\n\u0015\u0011±\n\u0017ADN\n\u0015ADN\n#\n$\n\"\n\u0015\u0011±\n\u0017ADN\n\u0015ADN\n삼각형이 하나로 정해지는 조건\n① 세 변의 길이가 주어진 경우\n② ‌\u0007두 변의 길이와 그 끼인각의 \n크기가 주어진 경우\n③ ‌\u0007한 변의 길이와 그 양 끝 각\n의 크기가 주어진 경우\n76 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

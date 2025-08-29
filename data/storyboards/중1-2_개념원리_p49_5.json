@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p49_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 33쪽\n오른쪽 그림에서 다음을 구하시오.\n⑴ ∠d의 동위각 \n⑵ ∠e의 엇각 \na\nc\ne\nd\nb\nh\nl\nk\ni\nj\nf\ng\n풀이\n오른쪽 그림과 같이 나누어 생각하면 \n⑴ ∠d의 동위각은 ∠h, ∠k이다.\n⑵ ∠e의 엇각은 ∠c이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p22_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 ∠x：∠y：∠z=3：2：7일 때, ∠x\n의 크기를 구하시오. \b\n∠x：∠y：∠z=2：3：4이면 \n∠x의 크기는 전체의 \n2\n2+3+4 =;9@;\n∠y의 크기는 전체의 \n3\n2+3+4 =;9#;\n∠z의 크기는 전체의 \n4\n2+3+4 =;9$;\nx\ny\nz\n22 I. 기본 도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

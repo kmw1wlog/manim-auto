@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p141_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 그림에서 색칠한 부분의 둘레의 길이를 구하시오.\n⑴ \n\u0015ADN\n\u0015ADN\n \n \n⑵ \n\u0019ADN\n\u0019ADN\n\"\n\f\n#\n$\n$\n$\n\u0017ADN\n\"\n\f\n#\n\u0015\u0016±\n\u0012\u0013ADN\n\u0012\u0013ADN\n\"\n#\n•\u0007곡선 부분 \n⇨ ‌\u0007원의 둘레의 길이와 부채\n꼴의 호의 길이 이용\n•\u0007직선 부분 \n⇨ ‌\u0007원의 지름의 길이와 반지\n름의 길이 이용\n2. 원과 부채꼴 141"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

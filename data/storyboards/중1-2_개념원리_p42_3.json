@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p42_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림의 전개도로 만든 정육면체에서 면 HIJK \n \n와 평행한 모서리를 모두 구하시오.\n\" *\r\u0003.\n# )\n$ (\n% '\n&\n+ -\n,\n/\n-\n,\n*\n)\n(\n#\n\"\n/ .\n'\n$\n&\n%\n+\n전개도가 주어졌을 때 \n⇨ ‌\u0007전개도로 만들어지는 입체도\n형을 그린 후 위치 관계를 파\n악한다.\n03\n일부를 잘라낸 입체도형에서의 위치 관계\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

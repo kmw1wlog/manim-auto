@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p199_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": ", 7 ~ 9\n2\nr\nr\n2pr\nl\nl\n옆면\n옆면\n원뿔의▶전개도\n밑면\n밑면\n(원뿔의 모선의 길이)=(부채꼴의 반지름의 길이)\n(밑면인 원의 둘레의 길이)=(부채꼴의 호의 길이)\n2. 입체도형의 겉넓이와 부피 199"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p203_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 127~128쪽\n다음 그림과 같은 뿔의 부피를 구하시오.\n⑴ \n \n⑵ \n8\u0000cm\n9\u0000cm\n7\u0000cm\n5\u0000cm\n9\u0000cm\n풀이\n⑴ (부피)=;3!;_( 9_7)_8=168(cmÜ`)\n⑵ (부피)=;3!;_(p_5Û`)_9=75p(cmÜ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p64_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "3. 작도와 합동\n개념원리 \n이해\n⑴ 길이가 같은 선분의 작도\n 선분 AB와 길이가 같은 선분 PQ는 다음과 같이 작도한다.\nA\nB\n❷\nP\nQ\n❸\n⇨\n❶\nA\nB\nP\n \n❶ 자로 직선을 그리고 이 직선 위에 점 P를 잡는다.\n \n❷ 컴퍼스로 ABÓ의 길이를 잰다.\n \n❸ ‌\u0007점 P를 중심으로 반지름의 길이가 ABÓ인 원을 그려 직선과의 교점을 Q라 한다. \n \n⇨ ABÓ=PQÓ\n기본 도형의 작도 핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

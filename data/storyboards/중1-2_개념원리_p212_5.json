@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p212_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 평면도형을 직선 l을 회전축으로 하여 1회전 \n시킬 때 생기는 회전체의 부피를 구하시오.\b\n\u0015\u0003DN\n\u0019\u0003DN\n\u0019\u0003DN\n지름을 축으로 하여 반원을 1회\n전 시키면 구가 되고 반지름을 \n축으로 하여 사분원을 1회전 시\n키면 반구가 된다.\n3`cm\n3`cm\nl\n212 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

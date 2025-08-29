@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p175_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 111쪽\n오른쪽 그림과 같은 직사각형을 직선 l을 회전축으로 하여 1회전 시켜 회 \n \n전체를 만든다. 그 회전체를 회전축에 수직인 평면으로 자를 때 생기는 \n단면의 넓이와 둘레의 길이를 구하시오.\n\u0016ADN\n\u0014ADN\nM\n풀이\n회전체는 오른쪽 그림과 같은 원기둥이고, 이 원기둥을 회전축\n에 수직인 평면으로 자를 때 생기는 단면은 오른쪽 그림과 같은 \n원이다.\n∴ \u0007(넓이)=p_3Û`=9p(cmÛ`)\n  (둘레의 길이)=2p_3=6p(cm)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

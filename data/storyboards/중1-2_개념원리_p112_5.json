@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p112_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 ∠A의 외각의 이등분선과 ∠C의 외각\n의 이등분선의 교점을 I라 하자. ∠AIC=70ù일 때, ∠x\n의 크기를 구하시오. \b\nY\n#\n\u0016\u0011±\n\"\n$\n%\n&\n*\nB\nB\nC C\nY\n#\n\u0018\u0011±\n\"\n$\n%\n&\n*\nY\n#\n\"\n$\n*\n∠BAC=180ù-2_, \n∠BCA=180ù-2`·\b\n \n이고, △ABC에서\n∠BAC+∠BCA\n=180ù-∠B\n이므로\n180ù-2_+180-2`·\n=180ù-∠B\n∴ _+·=90ù+;2!;∠B\n따라서 △IAC에서\n∠x=180ù-(_+·)\n   =90ù-;2!;∠B\n다른풀이\n위 공식을 이용하면\n∠x=90ù-;2!;_50ù=65ù\n112 II. 평면도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

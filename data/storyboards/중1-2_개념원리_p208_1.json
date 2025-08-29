@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p208_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "2. 입체도형의 겉넓이와 부피\n개념원리 \n이해\n반지름의 길이가 r인 구의 겉넓이를 S라 하면\n    S=4prÛ`\n설명\nr\n2r\n \n반지름의 길이가 r인 구의 겉면을 끈으로 감은 후 그 끈을 평면 위에 감아 원을 만들면 반\n지름의 길이가 2r가 된다. 즉, 반지름의 길이가 r인 구의 겉넓이는 반지름의 길이가 2r인 \n원의 넓이와 같으므로\n \n \n(구의 겉넓이)=p_(2r)Û`=4prÛ`\n 반지름의 길이가 2`cm인 구의 겉넓이는 4p_2Û`=16p(cmÛ`)\n구의 겉넓이는 어떻게 구하는가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

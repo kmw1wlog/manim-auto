@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p74_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 50쪽\n삼각형의 세 변의 길이가 5`cm, x`cm, 9`cm일 때, x의 값의 범위를 구하시오. \n풀이\nÚ ‌\u0007가장 긴 변의 길이가 x`cm일 때 \n \nx<5+9    ∴ x<14\nÛ ‌\u0007가장 긴 변의 길이가 9`cm일 때 \n9<5+x    ∴ x>4\nÚ, Û에서 4<x<14"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

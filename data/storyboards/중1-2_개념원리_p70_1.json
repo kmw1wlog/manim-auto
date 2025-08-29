@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p70_1",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "3. 작도와 합동\n개념원리 \n이해\n⑴ 삼각형의 세 변의 길이 사이의 관계 : 삼각형의 세 변의 길이를 a, b, c라 하면\n a+b>c, b+c>a, c+a>b\n ⇨ (두 변의 길이의 합)>(나머지 한 변의 길이)\n⑵ 세 변의 길이가 주어졌을 때 삼각형이 될 수 있는 조건\n \u0007(가장 긴 변의 길이)<(나머지 두 변의 길이의 합)을"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

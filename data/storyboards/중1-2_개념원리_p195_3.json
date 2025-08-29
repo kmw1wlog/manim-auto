@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p195_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 전개도로 만들어지는 \n사각기둥의 겉넓이와 부피를 구하시오. \b\n3\u0000cm\n3\u0000cm 4\u0000cm\n5\u0000cm\n3\u0000cm\n6\u0000cm\n•\u0007전개도에서 \n▶\n(옆면의 가로의 길이) ▶\n=(밑면의 둘레의 길이)\n•단위 ⇨ [\n넓이：cmÛ` ▶\n부피：cmÜ`\n06\n밑면이 부채꼴인 기둥의 겉넓이와 부피\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

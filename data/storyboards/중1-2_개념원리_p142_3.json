@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p142_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "다음 그림에서 색칠한 부분의 넓이를 구하시오.\n⑴ \n\u0015ADN\n\u0019ADN\n\u0015ADN\n \n \n⑵ \n\u0012\u0011ADN\n\u0012\u0011ADN\n\u0017ADN\n\u0017ADN\n\u0017ADN\n\u0017ADN\n⇨\n도형의 일부분을 적당히 이동하\n여 색칠한 부분의 넓이 구하기\n⇨ ‌\u0007주어진 도형의 일부분을 적\n당히 이동하여 색칠한 부분\n이 간단한 모양이 되도록 한\n다.\n07\n색칠한 부분의 넓이 (2)\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

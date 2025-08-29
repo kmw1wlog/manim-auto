@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p202_6",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림과 같은 전개도로 만들어지는 입체도형의 \n \n겉넓이를 구하시오.\b\n4`cm 4`cm\n6`cm\n•‌\u0007(각뿔의 겉넓이) \n▶\n=(밑넓이)+(옆넓이)\n•‌\u0007사각뿔의 전개도에서 ▶\n(밑넓이) ▶\n=(사각형의 넓이)\n \u0007(옆넓이) ▶\n=(삼각형의 넓이)_4\n202 III. 입체도형"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

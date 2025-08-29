@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p213_5",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "반지름의 길이가 5`cm인 구를 이 구가 꼭 맞게 들어가는 \n원기둥에 넣고 물을 가득 채운 다음 다시 구를 꺼냈을 때, \n남아 있는 물의 부피를 구하시오.\b\n(원뿔의 부피)：(구의 부피)\n：(원기둥의 부피)\n=1：2：3\n5`cm\n2. 입체도형의 겉넓이와 부피 213"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

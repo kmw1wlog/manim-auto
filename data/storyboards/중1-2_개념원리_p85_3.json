@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p85_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림에서 △ABC는 정삼각형이고, DBÓ=ECÓ일 \n때, 합동인 삼각형은 모두 몇 쌍인지 구하시오.\n△ADF와 △BED와 △CFE\n가 서로 합동임을 이용한다.\n09\n정사각형의 성질을 이용한 삼각형의 합동의 활용\n 더 다양한"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

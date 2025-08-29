@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p10_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "~4\n6\n⑴ ‌\u0007두 점 A, B 사이의 거리：두 점 A, B를 양 끝 점으로 하는 무수히 \n많은 선 중에서 길이가 가장 짧은 선은 선분 AB이다.\n 이때 선분 AB의 길이를 두 점 A, B 사이의 거리라 한다.\n▶\n▶ABÓ는 선분 AB를 나타내기도 하고, 그 선분의 길이를 나타내기도 한다.\n선분 AB의 길이가 7`cm이면 ABÓ=7 cm와 같이 나타낸다.\n⑵ 선분의 길이：두 선분 AB, CD의 길이가 같을 때, 기호로 ABÓ=CDÓ와 같이 나타낸다.\n⑶ 선분의 중점：선분 AB 위에 있는 점으로 선분 AB의 길이를 이등분 \b\n 하는 점 M을 선분 AB의 중점이라 한다.\n ⇨ AÕMÓ=MÕBÓ=;2!;ABÓ\n▶\n▶M은 Midpoint(중점)의 첫 글자이다.\n\"\n#\n두 점 \", # 사이의 거리\n\"#의 길이\n\"\n.\n#\n선분 \"#의 중점\n두 점 A, B 사이의 거리는 어떻게 정하는가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

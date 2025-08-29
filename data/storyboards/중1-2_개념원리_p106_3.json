@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p106_3",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "오른쪽 그림의 △ABC에서 ∠B의 이등분선과 ∠ACD의 이등분선의 \n교점을 E라 하면\n⇨ ∠x=;2!;∠A\n▶\n▶△ABC에서 ∠ECD=;2!;∠ACD=;2!;(∠BAC+∠ABC) \nyy ㉠\n△EBC에서 ∠ECD=∠BEC+∠EBC \n \nyy ㉡\n㉠, ㉡에서 ;2!;(∠BAC+∠ABC)=∠BEC+∠EBC\n2∠BEC=∠BAC+∠ABC-2∠EBC    ∴ ∠BEC=;2!;∠BAC\n∴ ∠x=;2!;∠A\n3. \n 모양의 도형에서 각의 크기 구하기 핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

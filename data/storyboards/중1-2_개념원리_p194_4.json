@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p194_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 123쪽\n오른쪽 그림과 같은 사각형을 밑면으로 하는 사각기둥의 높이가 \n \n10`cm일 때, 이 사각기둥에 대하여 다음을 구하시오.\n⑴ 밑넓이\n⑵ 부피\n풀이\n⑴ (밑넓이)=;2!;_8_3+;2!;_8_5=12+20=32(cmÛ`)\n⑵ 사각기둥의 높이가 10`cm이므로 \n \n(부피)=32_10=320(cmÜ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

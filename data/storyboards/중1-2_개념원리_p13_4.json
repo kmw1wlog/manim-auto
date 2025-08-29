@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p13_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 12쪽\n네 점 A, B, C, P가 오른쪽 그림과 같이 있을 때, 이 중에서\n\"\n#\n$\n1\n \n두 점을 지나는 서로 다른 직선의 개수를 구하시오.\n풀이\n직선은 PA ê, PB ê, PC ê, AB ê의 4개이다."
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

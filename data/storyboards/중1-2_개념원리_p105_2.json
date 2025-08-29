@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p105_2",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": ", 4, 7, 10\n2\n⑴ △ABC에서 ∠A, ∠B, ∠C를 △ABC의 내각이라 한다.\n⑵ ‌\u0007삼각형의 세 내각의 크기의 합은 180ù이다. \n \n즉, ∠A+∠B+∠C=180ù\n▶\n▶\u0007오른쪽 그림과 같이 △ABC의 변 BC를 연장한 직선 위에\b\n \n점 D를 잡고, BAÓCE³가 되도록 반직선 CE를 그으면 \n \n∠A=∠ACE(엇각), ∠B=∠ECD(동위각) \n \n따라서 △ABC의 세 내각의 크기의 합은 \n \n∠A+∠B+∠C=∠ACE+∠ECD+∠C=180ù \n참고\u0007삼각형의 세 내각의 크기의 합이 180ù임을 다음과 같이 세 내각을 오려 붙여서 생각할 \n수도 있다.\n \n\"\n#\n$\n⇨\n#\n\"\n$\n    ∴ ∠A+∠B+∠C=180ù\n ‌\u0007오른쪽 그림에서 ∠x의 크기는 \n \n∠x+35ù+25ù=180ù    ∴ ∠x=120ù\n#\n$\n\"\n내각\n내각\n내각\n\"\n#\n$\n%\n&\n평각의 크기는 180ù\n\u0014\u0016±\n\u0013\u0016±\nY\n삼각형의 내각의 크기의 합은 얼마인가?  핵심"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

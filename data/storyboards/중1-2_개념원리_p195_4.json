@@ -1,0 +1,32 @@
+{
+  "title": "Math Problem",
+  "slug": "중1-2_개념원리_p195_4",
+  "scenes": [
+    {
+      "title": "문제",
+      "shots": [
+        {
+          "manim_preset": "TITLE",
+          "content": "Math Problem"
+        },
+        {
+          "manim_preset": "TEXT",
+          "content": "는 RPM 중1-2 124쪽\n오른쪽 그림과 같은 입체도형에 대하여 다음을 구하시오.\n⑴ 밑넓이\n⑵ 겉넓이\n⑶ 부피 \n120±\n10\u0000cm\n5\u0000cm\n5\u0000cm\n풀이\n⑴ (밑넓이)=p_5Û`_;3!6@0);=:ª3°:p(cmÛ`)\n⑵ (옆넓이)={5+5+:Á3¼:p}_10=100+:Á;3);¼:p(cmÛ`)\n \n∴ (겉넓이)‌\u0007=(밑넓이)_2+(옆넓이) \n \n=:ª3°:p_2+{100+ 100\n3 p}=50p+100(cmÛ`)\n⑶ (부피)=(밑넓이)_(높이)=:ª3°:p_10= 250\n3 p(cmÜ`)"
+        }
+      ]
+    },
+    {
+      "title": "풀이",
+      "shots": [
+        {
+          "manim_preset": "DERIVATION",
+          "steps": [
+            {
+              "tex": "해설 준비중"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
